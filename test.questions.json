@@ -1,0 +1,6208 @@
+[{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c57"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Beginner",
+  "type": "mcq",
+  "question": "What is the output of: print(2 ** 3)",
+  "options": [
+    "5",
+    "6",
+    "8",
+    "9"
+  ],
+  "answer": [
+    "8"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c58"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Beginner",
+  "type": "true-false",
+  "question": "Python supports multiple inheritance.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c59"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Beginner",
+  "type": "fill-blank",
+  "question": "The keyword used to define a class is ______.",
+  "answer": [
+    "class"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c5a"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Beginner",
+  "type": "multi-select",
+  "question": "Which are Python data types?",
+  "options": [
+    "int",
+    "set",
+    "map",
+    "tuple"
+  ],
+  "answer": [
+    "int",
+    "set",
+    "tuple"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c5b"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Beginner",
+  "type": "code-output",
+  "question": "print(bool('False'))",
+  "options": [
+    "True",
+    "False",
+    "None",
+    "Error"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c5c"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Intermediate",
+  "type": "mcq",
+  "question": "Which collection type does not allow duplicate elements?",
+  "options": [
+    "list",
+    "set",
+    "tuple",
+    "dict"
+  ],
+  "answer": [
+    "set"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c5d"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Intermediate",
+  "type": "true-false",
+  "question": "A Python function can return multiple values.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c5e"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Intermediate",
+  "type": "fill-blank",
+  "question": "The ______ statement is used to skip the current iteration in a loop.",
+  "answer": [
+    "continue"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c5f"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Intermediate",
+  "type": "multi-select",
+  "question": "Which are valid loop constructs in Python?",
+  "options": [
+    "for",
+    "while",
+    "repeat",
+    "loop"
+  ],
+  "answer": [
+    "for",
+    "while"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c60"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Intermediate",
+  "type": "code-output",
+  "question": "print({1, 2, 3} & {2, 3, 4})",
+  "options": [
+    "{2, 3}",
+    "{1, 4}",
+    "{1, 2, 3, 4}",
+    "Error"
+  ],
+  "answer": [
+    "{2, 3}"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c61"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Advanced",
+  "type": "mcq",
+  "question": "Which of these is not a valid Python built-in function?",
+  "options": [
+    "map",
+    "filter",
+    "compose",
+    "reduce"
+  ],
+  "answer": [
+    "compose"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c62"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Advanced",
+  "type": "true-false",
+  "question": "A generator in Python is created using the `yield` keyword.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c63"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Advanced",
+  "type": "fill-blank",
+  "question": "The ______ module can be used to implement multithreading in Python.",
+  "answer": [
+    "threading"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c64"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Advanced",
+  "type": "multi-select",
+  "question": "Which are valid ways to define a function in Python?",
+  "options": [
+    "def",
+    "lambda",
+    "function",
+    "define"
+  ],
+  "answer": [
+    "def",
+    "lambda"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c65"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Advanced",
+  "type": "code-output",
+  "question": "print(''.join(reversed('abc')))",
+  "options": [
+    "abc",
+    "cba",
+    "bac",
+    "Error"
+  ],
+  "answer": [
+    "cba"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c66"
+  },
+  "domain": "Software Development",
+  "skill": "Pandas",
+  "level": "Beginner",
+  "type": "mcq",
+  "question": "Which method is used to read CSV files in Pandas?",
+  "options": [
+    "read_csv",
+    "load_csv",
+    "readFile",
+    "get_csv"
+  ],
+  "answer": [
+    "read_csv"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c67"
+  },
+  "domain": "Software Development",
+  "skill": "Pandas",
+  "level": "Beginner",
+  "type": "true-false",
+  "question": "A DataFrame is a 2-dimensional labeled data structure.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c68"
+  },
+  "domain": "Software Development",
+  "skill": "Pandas",
+  "level": "Intermediate",
+  "type": "multi-select",
+  "question": "Which operations can be used to filter data in Pandas?",
+  "options": [
+    "loc",
+    "iloc",
+    "query",
+    "select"
+  ],
+  "answer": [
+    "loc",
+    "iloc",
+    "query"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c69"
+  },
+  "domain": "Software Development",
+  "skill": "Pandas",
+  "level": "Advanced",
+  "type": "code-output",
+  "question": "pd.Series([1,2,3]).sum()",
+  "options": [
+    "6",
+    "3",
+    "[1,2,3]",
+    "Error"
+  ],
+  "answer": [
+    "6"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c6a"
+  },
+  "domain": "Software Development",
+  "skill": "Pandas",
+  "level": "Advanced",
+  "type": "fill-blank",
+  "question": "The method used to merge two DataFrames is ______.",
+  "answer": [
+    "merge"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c6b"
+  },
+  "domain": "Software Development",
+  "skill": "NumPy",
+  "level": "Beginner",
+  "type": "mcq",
+  "question": "Which function is used to create a NumPy array?",
+  "options": [
+    "array()",
+    "list()",
+    "np()",
+    "numpy.array()"
+  ],
+  "answer": [
+    "array()"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c6c"
+  },
+  "domain": "Software Development",
+  "skill": "NumPy",
+  "level": "Intermediate",
+  "type": "code-output",
+  "question": "np.array([1,2,3]) * 2",
+  "options": [
+    "[2 4 6]",
+    "[1 2 3 1 2 3]",
+    "Error",
+    "[1,4,9]"
+  ],
+  "answer": [
+    "[2 4 6]"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c6d"
+  },
+  "domain": "Software Development",
+  "skill": "NumPy",
+  "level": "Advanced",
+  "type": "multi-select",
+  "question": "Which NumPy functions are used to reshape arrays?",
+  "options": [
+    "reshape",
+    "resize",
+    "shape",
+    "flatten"
+  ],
+  "answer": [
+    "reshape",
+    "resize",
+    "flatten"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c6e"
+  },
+  "domain": "Software Development",
+  "skill": "NumPy",
+  "level": "Advanced",
+  "type": "fill-blank",
+  "question": "The method used to compute the mean in NumPy is ______.",
+  "answer": [
+    "mean"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c6f"
+  },
+  "domain": "Software Development",
+  "skill": "NumPy",
+  "level": "Advanced",
+  "type": "mcq",
+  "question": "Which of the following supports broadcasting in NumPy?",
+  "options": [
+    "np.array",
+    "np.matrix",
+    "np.broadcast",
+    "All of the above"
+  ],
+  "answer": [
+    "All of the above"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c70"
+  },
+  "domain": "Software Development",
+  "skill": "Python OOP",
+  "level": "Intermediate",
+  "type": "mcq",
+  "question": "Which method is called when an object is created?",
+  "options": [
+    "__init__",
+    "__str__",
+    "__call__",
+    "__new__"
+  ],
+  "answer": [
+    "__init__"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c71"
+  },
+  "domain": "Software Development",
+  "skill": "Python OOP",
+  "level": "Intermediate",
+  "type": "true-false",
+  "question": "Python supports abstract classes via the abc module.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c72"
+  },
+  "domain": "Software Development",
+  "skill": "datetime",
+  "level": "Beginner",
+  "type": "mcq",
+  "question": "Which function gives the current date and time?",
+  "options": [
+    "now()",
+    "today()",
+    "datetime()",
+    "current()"
+  ],
+  "answer": [
+    "now()"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c73"
+  },
+  "domain": "Software Development",
+  "skill": "itertools",
+  "level": "Advanced",
+  "type": "multi-select",
+  "question": "Which functions are in itertools?",
+  "options": [
+    "cycle",
+    "combinations",
+    "reduce",
+    "chain"
+  ],
+  "answer": [
+    "cycle",
+    "combinations",
+    "chain"
+  ]
+},
+{
+  "_id": {
+    "$oid": "685785d0c98b42541bb34c74"
+  },
+  "domain": "Software Development",
+  "skill": "Python",
+  "level": "Advanced",
+  "type": "code-output",
+  "question": "print({x: x*x for x in range(3)})",
+  "options": [
+    "{0: 0, 1: 1, 2: 4}",
+    "{1: 1, 2: 4, 3: 9}",
+    "[0,1,2]",
+    "Error"
+  ],
+  "answer": [
+    "{0: 0, 1: 1, 2: 4}"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e531"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "mcq",
+  "question": "Which keyword is used to define a class in Java?",
+  "options": [
+    "define",
+    "class",
+    "new",
+    "struct"
+  ],
+  "answer": [
+    "class"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e532"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "true-false",
+  "question": "Java is a platform-independent language.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e533"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "fill-blank",
+  "question": "The entry point for a Java program is the ______ method.",
+  "answer": [
+    "main"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e534"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "multi-select",
+  "question": "Which are primitive data types in Java?",
+  "options": [
+    "int",
+    "String",
+    "boolean",
+    "float"
+  ],
+  "answer": [
+    "int",
+    "boolean",
+    "float"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e535"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "code-output",
+  "question": "What is the output?\nSystem.out.println(5 + 3 * 2);",
+  "options": [
+    "16",
+    "11",
+    "13",
+    "10"
+  ],
+  "answer": [
+    "11"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e536"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "mcq",
+  "question": "Which of these is not a Java access modifier?",
+  "options": [
+    "public",
+    "private",
+    "protected",
+    "exposed"
+  ],
+  "answer": [
+    "exposed"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e537"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "true-false",
+  "question": "In Java, a class can implement multiple interfaces.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e538"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "fill-blank",
+  "question": "The ______ keyword is used to create an object in Java.",
+  "answer": [
+    "new"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e539"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "multi-select",
+  "question": "Which of the following can be used to create a loop in Java?",
+  "options": [
+    "for",
+    "foreach",
+    "while",
+    "do-while"
+  ],
+  "answer": [
+    "for",
+    "while",
+    "do-while"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e53a"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "code-output",
+  "question": "What is the result?\nint x = 10;\nSystem.out.println(++x);",
+  "options": [
+    "10",
+    "11",
+    "9",
+    "12"
+  ],
+  "answer": [
+    "11"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e53b"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "mcq",
+  "question": "Which Java feature allows method behavior based on the object?",
+  "options": [
+    "Inheritance",
+    "Encapsulation",
+    "Polymorphism",
+    "Abstraction"
+  ],
+  "answer": [
+    "Polymorphism"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e53c"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "true-false",
+  "question": "Java supports operator overloading.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "False"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e53d"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "fill-blank",
+  "question": "The ______ keyword is used to inherit a class in Java.",
+  "answer": [
+    "extends"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e53e"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "multi-select",
+  "question": "Which classes are part of Java Collections Framework?",
+  "options": [
+    "ArrayList",
+    "HashMap",
+    "Scanner",
+    "HashSet"
+  ],
+  "answer": [
+    "ArrayList",
+    "HashMap",
+    "HashSet"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e53f"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "code-output",
+  "question": "What will this print?\nSystem.out.println(\"Java\".charAt(2));",
+  "options": [
+    "J",
+    "a",
+    "v",
+    "Error"
+  ],
+  "answer": [
+    "v"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e540"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "mcq",
+  "question": "Which exception is unchecked in Java?",
+  "options": [
+    "IOException",
+    "SQLException",
+    "NullPointerException",
+    "FileNotFoundException"
+  ],
+  "answer": [
+    "NullPointerException"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e541"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "true-false",
+  "question": "Java uses a garbage collector to manage memory.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e542"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "fill-blank",
+  "question": "The Java Virtual Machine is commonly abbreviated as ______.",
+  "answer": [
+    "JVM"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e543"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "multi-select",
+  "question": "Which of the following are interfaces in Java?",
+  "options": [
+    "List",
+    "Set",
+    "Map",
+    "ArrayList"
+  ],
+  "answer": [
+    "List",
+    "Set",
+    "Map"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e544"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "code-output",
+  "question": "System.out.println(\"Hello\" + 1 + 2);",
+  "options": [
+    "Hello12",
+    "Hello3",
+    "1Hello2",
+    "Error"
+  ],
+  "answer": [
+    "Hello12"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e545"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "mcq",
+  "question": "What is the default value of a boolean in Java?",
+  "options": [
+    "true",
+    "false",
+    "0",
+    "null"
+  ],
+  "answer": [
+    "false"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e546"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "true-false",
+  "question": "Java supports multiple inheritance with classes.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "False"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e547"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "fill-blank",
+  "question": "Lambda expressions were introduced in Java version ______.",
+  "answer": [
+    "8"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e548"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Beginner",
+  "type": "multi-select",
+  "question": "Which are valid Java variable naming rules?",
+  "options": [
+    "Can start with $",
+    "Cannot start with digit",
+    "Can use _",
+    "Can use spaces"
+  ],
+  "answer": [
+    "Can start with $",
+    "Cannot start with digit",
+    "Can use _"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e549"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "code-output",
+  "question": "int[] nums = {1, 2, 3};\nSystem.out.println(nums.length);",
+  "options": [
+    "3",
+    "2",
+    "Error",
+    "undefined"
+  ],
+  "answer": [
+    "3"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e54a"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "mcq",
+  "question": "Which package contains the Scanner class?",
+  "options": [
+    "java.io",
+    "java.util",
+    "java.lang",
+    "java.text"
+  ],
+  "answer": [
+    "java.util"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e54b"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "true-false",
+  "question": "Interfaces can contain default methods in Java.",
+  "options": [
+    "True",
+    "False"
+  ],
+  "answer": [
+    "True"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e54c"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Intermediate",
+  "type": "fill-blank",
+  "question": "The ______ method is used to compare two strings for equality in Java.",
+  "answer": [
+    "equals"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e54d"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "multi-select",
+  "question": "Which are valid stream operations in Java 8?",
+  "options": [
+    "map",
+    "filter",
+    "collect",
+    "execute"
+  ],
+  "answer": [
+    "map",
+    "filter",
+    "collect"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857866895be34485795e54e"
+  },
+  "domain": "Software Development",
+  "skill": "Java",
+  "level": "Advanced",
+  "type": "code-output",
+  "question": "List<String> list = Arrays.asList(\"a\", \"b\");\nSystem.out.println(list.size());",
+  "options": [
+    "2",
+    "0",
+    "1",
+    "Error"
+  ],
+  "answer": [
+    "2"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cee5"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of the 'use strict' directive in JavaScript?",
+  "options": [
+    "Enables modern syntax",
+    "Enforces stricter parsing and error handling",
+    "Disables hoisting",
+    "Allows ES6 features"
+  ],
+  "answer": "Enforces stricter parsing and error handling"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cee6"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following is NOT a JavaScript data type?",
+  "options": [
+    "Undefined",
+    "Boolean",
+    "Float",
+    "Symbol"
+  ],
+  "answer": "Float"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cee7"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How can you create a deep copy of an object in JavaScript?",
+  "options": [
+    "Object.assign({}, obj)",
+    "JSON.parse(JSON.stringify(obj))",
+    "obj.slice()",
+    "Object.copy(obj)"
+  ],
+  "answer": "JSON.parse(JSON.stringify(obj))"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cee8"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What will `typeof NaN` return?",
+  "options": [
+    "'undefined'",
+    "'object'",
+    "'number'",
+    "'NaN'"
+  ],
+  "answer": "'number'"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cee9"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is a closure in JavaScript?",
+  "options": [
+    "A function having access to the parent scope",
+    "An object that closes a function",
+    "A block-scoped variable",
+    "A way to define class methods"
+  ],
+  "answer": "A function having access to the parent scope"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2ceea"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which method is used to stop an event from bubbling up the DOM tree?",
+  "options": [
+    "event.preventDefault()",
+    "event.stopPropagation()",
+    "event.block()",
+    "event.cancelBubble()"
+  ],
+  "answer": "event.stopPropagation()"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2ceeb"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the result of 0.1 + 0.2 === 0.3 in JavaScript?",
+  "options": [
+    "true",
+    "false",
+    "NaN",
+    "undefined"
+  ],
+  "answer": "false"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2ceec"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the difference between '==' and '===' in JavaScript?",
+  "options": [
+    "'==' checks value only, '===' checks value and type",
+    "'===' is faster than '=='",
+    "'==' is used for numbers only",
+    "'===' converts types automatically"
+  ],
+  "answer": "'==' checks value only, '===' checks value and type"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2ceed"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which function converts a string to an integer in JavaScript?",
+  "options": [
+    "parseString()",
+    "parseFloat()",
+    "Number()",
+    "parseInt()"
+  ],
+  "answer": "parseInt()"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2ceee"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of the `bind()` method?",
+  "options": [
+    "Invokes a function immediately",
+    "Returns a new function with bound context",
+    "Copies all properties from one object to another",
+    "Stops execution of a function"
+  ],
+  "answer": "Returns a new function with bound context"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2ceef"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How does 'setTimeout' work in JavaScript?",
+  "options": [
+    "Pauses JavaScript execution",
+    "Runs a function after a specified delay asynchronously",
+    "Runs code in parallel",
+    "Stops a loop"
+  ],
+  "answer": "Runs a function after a specified delay asynchronously"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef0"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which keyword is used to create a promise?",
+  "options": [
+    "async",
+    "promise",
+    "new Promise",
+    "await"
+  ],
+  "answer": "new Promise"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef1"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What will be the output of `[...'hello']`?",
+  "options": [
+    "['hello']",
+    "['h', 'e', 'l', 'l', 'o']",
+    "['h,e,l,l,o']",
+    "undefined"
+  ],
+  "answer": "['h', 'e', 'l', 'l', 'o']"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef2"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does the 'async' keyword do in a function declaration?",
+  "options": [
+    "Makes the function execute slower",
+    "Allows use of 'await' inside the function",
+    "Automatically handles errors",
+    "Converts function into a callback"
+  ],
+  "answer": "Allows use of 'await' inside the function"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef3"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How can you check if a variable is an array?",
+  "options": [
+    "typeof variable === 'array'",
+    "Array.isArray(variable)",
+    "variable.isArray()",
+    "variable instanceof Object"
+  ],
+  "answer": "Array.isArray(variable)"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef4"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the output of `'5' - 3` in JavaScript?",
+  "options": [
+    "2",
+    "'2'",
+    "53",
+    "NaN"
+  ],
+  "answer": "2"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef5"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does `Object.freeze()` do?",
+  "options": [
+    "Prevents object deletion",
+    "Prevents adding/removing/modifying properties",
+    "Deletes all object properties",
+    "Freezes an object to be null"
+  ],
+  "answer": "Prevents adding/removing/modifying properties"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef6"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which symbol is used to define private fields in JavaScript classes?",
+  "options": [
+    "_",
+    "$",
+    "#",
+    "*"
+  ],
+  "answer": "#"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef7"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How can you make an object iterable?",
+  "options": [
+    "By using Object.defineProperty",
+    "By adding a [Symbol.iterator] method",
+    "By calling object.iterate()",
+    "By converting it to an array"
+  ],
+  "answer": "By adding a [Symbol.iterator] method"
+},
+{
+  "_id": {
+    "$oid": "6857e4164f2511a754f2cef8"
+  },
+  "domain": "Frontend Development",
+  "skill": "Advanced JavaScript",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is a generator function?",
+  "options": [
+    "A function that auto-generates loops",
+    "A function that returns promises",
+    "A function that can pause and resume using yield",
+    "A function that runs forever"
+  ],
+  "answer": "A function that can pause and resume using yield"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3250"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is responsive web design?",
+  "options": [
+    "Designing websites for desktops only",
+    "Making websites load faster",
+    "Making web pages look good on all devices and screen sizes",
+    "Creating mobile apps"
+  ],
+  "answer": "Making web pages look good on all devices and screen sizes"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3251"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which unit is most commonly used for flexible layouts in responsive design?",
+  "options": [
+    "px",
+    "pt",
+    "%",
+    "inch"
+  ],
+  "answer": "%"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3252"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does the `viewport` meta tag do?",
+  "options": [
+    "Sets browser zoom to 100%",
+    "Defines the visible area of a web page on a device",
+    "Controls page scrolling",
+    "Enables responsive fonts"
+  ],
+  "answer": "Defines the visible area of a web page on a device"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3253"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which media query syntax targets devices with a maximum width of 768px?",
+  "options": [
+    "@media screen and (min-width: 768px)",
+    "@media screen and (max-width: 768px)",
+    "@media (768px)",
+    "@media max-width: 768px"
+  ],
+  "answer": "@media screen and (max-width: 768px)"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3254"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is a breakpoint in responsive design?",
+  "options": [
+    "A place where code breaks",
+    "A CSS error",
+    "A screen width where layout changes",
+    "A debugging tool"
+  ],
+  "answer": "A screen width where layout changes"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3255"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is NOT a responsive unit?",
+  "options": [
+    "em",
+    "rem",
+    "vw",
+    "pt"
+  ],
+  "answer": "pt"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3256"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which CSS property helps elements scale depending on screen size?",
+  "options": [
+    "position",
+    "float",
+    "flex",
+    "z-index"
+  ],
+  "answer": "flex"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3257"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How do you hide an element only on mobile devices using media queries?",
+  "options": [
+    "@media screen and (min-width: 768px) { .element { display: none; } }",
+    "@media screen and (max-width: 768px) { .element { display: none; } }",
+    "@media mobile { .element { display: none; } }",
+    "display: none on mobile;"
+  ],
+  "answer": "@media screen and (max-width: 768px) { .element { display: none; } }"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3258"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which layout technique is most commonly used for responsive design?",
+  "options": [
+    "Table layout",
+    "Fixed positioning",
+    "CSS Grid and Flexbox",
+    "Absolute positioning"
+  ],
+  "answer": "CSS Grid and Flexbox"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3259"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does `vw` stand for in CSS?",
+  "options": [
+    "Vertical width",
+    "View width",
+    "Virtual width",
+    "Viewport width"
+  ],
+  "answer": "Viewport width"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a325a"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What happens if you omit the `viewport` meta tag?",
+  "options": [
+    "The layout scales properly",
+    "The page defaults to a 980px width on mobile",
+    "The text becomes larger",
+    "The images become blurry"
+  ],
+  "answer": "The page defaults to a 980px width on mobile"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a325b"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How do you make an image responsive in HTML/CSS?",
+  "options": [
+    "Set width in px",
+    "Use `height: 100px;`",
+    "Use `width: 100%; height: auto;`",
+    "Set fixed dimensions"
+  ],
+  "answer": "Use `width: 100%; height: auto;`"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a325c"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which CSS framework is commonly used for responsive web design?",
+  "options": [
+    "jQuery",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Both Tailwind CSS and Bootstrap"
+  ],
+  "answer": "Both Tailwind CSS and Bootstrap"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a325d"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does `rem` stand for?",
+  "options": [
+    "Root em",
+    "Responsive em",
+    "Render em",
+    "Relative em"
+  ],
+  "answer": "Root em"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a325e"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which is better for responsiveness: `em` or `px`?",
+  "options": [
+    "px",
+    "em",
+    "pt",
+    "in"
+  ],
+  "answer": "em"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a325f"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is mobile-first design?",
+  "options": [
+    "Designing for desktop first",
+    "Designing the desktop and shrinking down",
+    "Designing for mobile viewports first, then scaling up",
+    "Only supporting mobile devices"
+  ],
+  "answer": "Designing for mobile viewports first, then scaling up"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3260"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is the best practice for responsive typography?",
+  "options": [
+    "Use fixed font sizes",
+    "Use relative units like `em` or `rem`",
+    "Use large font sizes",
+    "Use `px` for consistency"
+  ],
+  "answer": "Use relative units like `em` or `rem`"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3261"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How do you ensure a video is responsive?",
+  "options": [
+    "Set width and height in px",
+    "Wrap in a container and use `width: 100%; height: auto;`",
+    "Set `object-fit: cover`",
+    "Set a fixed resolution"
+  ],
+  "answer": "Wrap in a container and use `width: 100%; height: auto;`"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3262"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does `min-width` mean in media queries?",
+  "options": [
+    "Apply styles only if screen is smaller than the width",
+    "Apply styles if screen is wider than or equal to the width",
+    "Apply styles on desktop only",
+    "Apply styles only in portrait mode"
+  ],
+  "answer": "Apply styles if screen is wider than or equal to the width"
+},
+{
+  "_id": {
+    "$oid": "6857e4ea77f7e912d73a3263"
+  },
+  "domain": "Frontend Development",
+  "skill": "Responsive Design",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which property is useful for building flexible containers?",
+  "options": [
+    "display: inline",
+    "display: none",
+    "display: flex",
+    "display: absolute"
+  ],
+  "answer": "display: flex"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7a6"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is state in front-end development?",
+  "options": [
+    "A type of CSS selector",
+    "Data that determines a component’s behavior and rendering",
+    "A backend database",
+    "A debugging tool"
+  ],
+  "answer": "Data that determines a component’s behavior and rendering"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7a7"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which hook is used for managing state in a React function component?",
+  "options": [
+    "useEffect",
+    "useState",
+    "useReducer",
+    "useMemo"
+  ],
+  "answer": "useState"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7a8"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is a global state?",
+  "options": [
+    "State used in only one component",
+    "State stored in a database",
+    "State shared across multiple components",
+    "State passed through props"
+  ],
+  "answer": "State shared across multiple components"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7a9"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of these is a popular state management library in React?",
+  "options": [
+    "Axios",
+    "jQuery",
+    "Redux",
+    "React Router"
+  ],
+  "answer": "Redux"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7aa"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "In Redux, what is the role of a reducer?",
+  "options": [
+    "To fetch API data",
+    "To render components",
+    "To specify how the state changes",
+    "To style elements"
+  ],
+  "answer": "To specify how the state changes"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7ab"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is an action in Redux?",
+  "options": [
+    "A function that updates the UI",
+    "An object describing a state change",
+    "A lifecycle method",
+    "A type of hook"
+  ],
+  "answer": "An object describing a state change"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7ac"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which hook is useful for managing complex state logic in a component?",
+  "options": [
+    "useRef",
+    "useMemo",
+    "useReducer",
+    "useCallback"
+  ],
+  "answer": "useReducer"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7ad"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does Context API solve in React?",
+  "options": [
+    "Makes styling easier",
+    "Avoids prop drilling",
+    "Improves routing",
+    "Optimizes images"
+  ],
+  "answer": "Avoids prop drilling"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7ae"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is prop drilling?",
+  "options": [
+    "Passing state to nested components unnecessarily",
+    "Drilling holes in CSS",
+    "Passing props directly to the Redux store",
+    "A debugging method"
+  ],
+  "answer": "Passing state to nested components unnecessarily"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7af"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does `useContext` do in React?",
+  "options": [
+    "Creates a context",
+    "Provides global styling",
+    "Accesses context value inside a component",
+    "Updates global state"
+  ],
+  "answer": "Accesses context value inside a component"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b0"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "In Redux, what is the `store`?",
+  "options": [
+    "The UI tree",
+    "The database",
+    "The centralized place for the app state",
+    "The component tree"
+  ],
+  "answer": "The centralized place for the app state"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b1"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which middleware is commonly used in Redux for async actions?",
+  "options": [
+    "Redux Sync",
+    "Redux Logger",
+    "Redux Thunk",
+    "React Router"
+  ],
+  "answer": "Redux Thunk"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b2"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which hook provides a way to access the Redux store?",
+  "options": [
+    "useState",
+    "useStore",
+    "useSelector",
+    "useEffect"
+  ],
+  "answer": "useSelector"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b3"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the purpose of `useDispatch` in React Redux?",
+  "options": [
+    "To fetch data from API",
+    "To dispatch actions to the Redux store",
+    "To select state from the store",
+    "To connect components"
+  ],
+  "answer": "To dispatch actions to the Redux store"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b4"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is immutability in the context of state?",
+  "options": [
+    "State cannot be created",
+    "State cannot be deleted",
+    "State should not be changed directly",
+    "State is permanent"
+  ],
+  "answer": "State should not be changed directly"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b5"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which library provides atoms and selectors for state management?",
+  "options": [
+    "Redux Toolkit",
+    "Recoil",
+    "MobX",
+    "Zustand"
+  ],
+  "answer": "Recoil"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b6"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is a key benefit of centralized state management?",
+  "options": [
+    "Smaller codebase",
+    "Improved CSS performance",
+    "Easier debugging and predictability",
+    "Faster build time"
+  ],
+  "answer": "Easier debugging and predictability"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b7"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which state should be managed locally instead of globally?",
+  "options": [
+    "User authentication status",
+    "Theme preference",
+    "Form input value",
+    "Language settings"
+  ],
+  "answer": "Form input value"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b8"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which function is used to initialize state in Redux Toolkit slices?",
+  "options": [
+    "createSlice()",
+    "initializeState()",
+    "setSlice()",
+    "useSlice()"
+  ],
+  "answer": "createSlice()"
+},
+{
+  "_id": {
+    "$oid": "6857e588f3ae84a59127e7b9"
+  },
+  "domain": "Frontend Development",
+  "skill": "State Management",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does `useImmer` help with?",
+  "options": [
+    "Routing",
+    "Responsive design",
+    "Working with immutable state in a mutable way",
+    "Optimizing images"
+  ],
+  "answer": "Working with immutable state in a mutable way"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf30"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following helps in reducing the initial load time of a website?",
+  "options": [
+    "Bundling all code together",
+    "Lazy loading components",
+    "Using large images",
+    "Rendering all content at once"
+  ],
+  "answer": "Lazy loading components"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf31"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is code splitting?",
+  "options": [
+    "Splitting CSS from JavaScript",
+    "Breaking code into smaller bundles to load on demand",
+    "Splitting React components",
+    "Breaking the DOM structure"
+  ],
+  "answer": "Breaking code into smaller bundles to load on demand"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf32"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How does a Content Delivery Network (CDN) improve performance?",
+  "options": [
+    "By compressing files",
+    "By minifying JavaScript",
+    "By caching static assets closer to users",
+    "By rendering the backend faster"
+  ],
+  "answer": "By caching static assets closer to users"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf33"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does the `debounce` technique do?",
+  "options": [
+    "Fires a function repeatedly",
+    "Delays a function until a pause in events",
+    "Cancels function execution",
+    "Caches function results"
+  ],
+  "answer": "Delays a function until a pause in events"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf34"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which image format is best for high-quality photographs on the web?",
+  "options": [
+    "PNG",
+    "GIF",
+    "JPEG",
+    "SVG"
+  ],
+  "answer": "JPEG"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf35"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which tool helps analyze and improve a website’s performance?",
+  "options": [
+    "Lighthouse",
+    "Photoshop",
+    "Webpack",
+    "TypeScript"
+  ],
+  "answer": "Lighthouse"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf36"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How does `React.memo()` improve performance?",
+  "options": [
+    "It logs props",
+    "It avoids re-renders of components when props haven't changed",
+    "It forces updates",
+    "It changes props automatically"
+  ],
+  "answer": "It avoids re-renders of components when props haven't changed"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf37"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the use of `useMemo` in React?",
+  "options": [
+    "Memoizes values to avoid recalculating on every render",
+    "Memoizes functions",
+    "Handles side effects",
+    "Updates state"
+  ],
+  "answer": "Memoizes values to avoid recalculating on every render"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf38"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which HTTP header helps with browser caching?",
+  "options": [
+    "Content-Type",
+    "Expires",
+    "User-Agent",
+    "Accept-Encoding"
+  ],
+  "answer": "Expires"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf39"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is tree shaking in Webpack?",
+  "options": [
+    "Removing unused CSS",
+    "Removing unused JavaScript code",
+    "Shaking the DOM tree",
+    "Optimizing fonts"
+  ],
+  "answer": "Removing unused JavaScript code"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf3a"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What technique helps reduce the size of JavaScript files?",
+  "options": [
+    "Inflation",
+    "Minification",
+    "Enlargement",
+    "Styling"
+  ],
+  "answer": "Minification"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf3b"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the goal of lazy loading images?",
+  "options": [
+    "Prevent image download",
+    "Load images only when needed (in viewport)",
+    "Compress images",
+    "Fix layout shifts"
+  ],
+  "answer": "Load images only when needed (in viewport)"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf3c"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which tool helps bundle JavaScript files efficiently?",
+  "options": [
+    "Lighthouse",
+    "PostCSS",
+    "Webpack",
+    "Node.js"
+  ],
+  "answer": "Webpack"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf3d"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is a Service Worker used for?",
+  "options": [
+    "Updating the DOM",
+    "Caching assets and enabling offline support",
+    "Styling pages dynamically",
+    "Compressing HTTP requests"
+  ],
+  "answer": "Caching assets and enabling offline support"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf3e"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How can you improve the performance of long lists in React?",
+  "options": [
+    "Use map() inside useEffect",
+    "Use React.memo only",
+    "Use virtualization (e.g., react-window)",
+    "Disable state updates"
+  ],
+  "answer": "Use virtualization (e.g., react-window)"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf3f"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the critical rendering path?",
+  "options": [
+    "The path from JS to CSS",
+    "The sequence of steps the browser takes to render the page",
+    "The path to backend services",
+    "The user navigation path"
+  ],
+  "answer": "The sequence of steps the browser takes to render the page"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf40"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Why should you avoid inline functions inside components in React?",
+  "options": [
+    "They are easier to read",
+    "They always cause re-renders",
+    "They reduce memory usage",
+    "They slow down the browser history"
+  ],
+  "answer": "They always cause re-renders"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf41"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of these helps improve CSS performance?",
+  "options": [
+    "Using ID selectors over classes",
+    "Keeping CSS in HTML",
+    "Using shorthand properties and minimizing CSS rules",
+    "Using !important in every rule"
+  ],
+  "answer": "Using shorthand properties and minimizing CSS rules"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf42"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the purpose of `preload` and `prefetch` in HTML?",
+  "options": [
+    "To define styling",
+    "To load scripts on click",
+    "To hint the browser to load resources earlier",
+    "To prevent resource loading"
+  ],
+  "answer": "To hint the browser to load resources earlier"
+},
+{
+  "_id": {
+    "$oid": "6857e5fd53f79f9d810cdf43"
+  },
+  "domain": "Frontend Development",
+  "skill": "Performance Optimisation",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which metric measures the time from when the page starts loading to when the largest content is visible?",
+  "options": [
+    "First Input Delay",
+    "Largest Contentful Paint",
+    "Cumulative Layout Shift",
+    "Time to Interactive"
+  ],
+  "answer": "Largest Contentful Paint"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecc3"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the main purpose of front-end testing?",
+  "options": [
+    "To test server APIs",
+    "To validate UI components and user interactions",
+    "To improve SEO ranking",
+    "To check the database schema"
+  ],
+  "answer": "To validate UI components and user interactions"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecc4"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is a popular JavaScript testing framework?",
+  "options": [
+    "Laravel",
+    "Mocha",
+    "Tailwind",
+    "Bootstrap"
+  ],
+  "answer": "Mocha"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecc5"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is Jest used for in front-end development?",
+  "options": [
+    "State management",
+    "Styling components",
+    "Unit testing JavaScript code",
+    "API documentation"
+  ],
+  "answer": "Unit testing JavaScript code"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecc6"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which testing type checks if individual components or functions work correctly?",
+  "options": [
+    "Unit Testing",
+    "Integration Testing",
+    "End-to-End Testing",
+    "Snapshot Testing"
+  ],
+  "answer": "Unit Testing"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecc7"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does snapshot testing do in React?",
+  "options": [
+    "Takes screenshots of UI",
+    "Saves rendered output and compares it to detect UI changes",
+    "Tests database queries",
+    "Saves browser history"
+  ],
+  "answer": "Saves rendered output and compares it to detect UI changes"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecc8"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which tool is commonly used for end-to-end (E2E) testing in the browser?",
+  "options": [
+    "Jest",
+    "Redux",
+    "Cypress",
+    "React Router"
+  ],
+  "answer": "Cypress"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecc9"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "In testing, what is mocking?",
+  "options": [
+    "Replacing real data with fake data to test behavior",
+    "Making fun of the code",
+    "Replacing UI elements",
+    "Adding more test cases"
+  ],
+  "answer": "Replacing real data with fake data to test behavior"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15ecca"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does `describe()` do in Jest?",
+  "options": [
+    "Defines the function being tested",
+    "Groups related test cases together",
+    "Returns test status",
+    "Logs the output of a function"
+  ],
+  "answer": "Groups related test cases together"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15eccb"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which method is used in Jest to assert expected outcomes?",
+  "options": [
+    "shouldBe()",
+    "expect()",
+    "check()",
+    "testResult()"
+  ],
+  "answer": "expect()"
+},
+{
+  "_id": {
+    "$oid": "6857e65bd0d45019ae15eccc"
+  },
+  "domain": "Frontend Development",
+  "skill": "Testing",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is integration testing in the front end?",
+  "options": [
+    "Testing only styles",
+    "Testing how multiple components work together",
+    "Testing database tables",
+    "Testing terminal commands"
+  ],
+  "answer": "Testing how multiple components work together"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb084"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which keyword is used to declare a variable in JavaScript?",
+  "options": [
+    "var",
+    "let",
+    "const",
+    "All of the above"
+  ],
+  "answer": "All of the above"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb085"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the output of `typeof null`?",
+  "options": [
+    "object",
+    "null",
+    "undefined",
+    "boolean"
+  ],
+  "answer": "object"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb086"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which symbol is used for single-line comments in JavaScript?",
+  "options": [
+    "//",
+    "/*",
+    "#",
+    "<!--"
+  ],
+  "answer": "//"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb087"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which built-in method returns the string representation of a number?",
+  "options": [
+    "toString()",
+    "toFixed()",
+    "parseInt()",
+    "Stringify()"
+  ],
+  "answer": "toString()"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb088"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of these is a correct way to create a function in JavaScript?",
+  "options": [
+    "function myFunc() {}",
+    "var myFunc = function() {}",
+    "const myFunc = () => {}",
+    "All of the above"
+  ],
+  "answer": "All of the above"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb089"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does the `===` operator check?",
+  "options": [
+    "Only value equality",
+    "Only type equality",
+    "Value and type equality",
+    "Assignment"
+  ],
+  "answer": "Value and type equality"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb08a"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which method can be used to convert a JSON string into a JavaScript object?",
+  "options": [
+    "JSON.stringify()",
+    "JSON.parse()",
+    "parseJSON()",
+    "JSON.toObject()"
+  ],
+  "answer": "JSON.parse()"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb08b"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How do you write a conditional statement for executing some code if 'i' is NOT equal to 5?",
+  "options": [
+    "if (i <> 5)",
+    "if i != 5",
+    "if (i != 5)",
+    "if i =! 5 then"
+  ],
+  "answer": "if (i != 5)"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb08c"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which built-in method combines the text of two strings and returns a new string?",
+  "options": [
+    "append()",
+    "concat()",
+    "attach()",
+    "combine()"
+  ],
+  "answer": "concat()"
+},
+{
+  "_id": {
+    "$oid": "6857e84d3ff692c4b80cb08d"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which event occurs when the user clicks on an HTML element?",
+  "options": [
+    "onmouseover",
+    "onchange",
+    "onclick",
+    "onmouseclick"
+  ],
+  "answer": "onclick"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f1"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is NOT a programming paradigm?",
+  "options": [
+    "Object-Oriented",
+    "Functional",
+    "Procedural",
+    "Incremental"
+  ],
+  "answer": "Incremental"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f2"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which data structure uses First In First Out (FIFO)?",
+  "options": [
+    "Stack",
+    "Queue",
+    "Tree",
+    "Graph"
+  ],
+  "answer": "Queue"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f3"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which keyword is used to define a function in most programming languages?",
+  "options": [
+    "function",
+    "method",
+    "def",
+    "fun"
+  ],
+  "answer": "function"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f4"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is recursion in programming?",
+  "options": [
+    "When a function calls another function",
+    "When a function calls itself",
+    "When variables are reused",
+    "When code is repeated"
+  ],
+  "answer": "When a function calls itself"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f5"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the time complexity of accessing an element in an array by index?",
+  "options": [
+    "O(n)",
+    "O(log n)",
+    "O(1)",
+    "O(n log n)"
+  ],
+  "answer": "O(1)"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f6"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following is a characteristic of a stack?",
+  "options": [
+    "First In First Out",
+    "Last In First Out",
+    "Random Access",
+    "Circular Access"
+  ],
+  "answer": "Last In First Out"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f7"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which operator is typically used to compare two values for equality in many languages?",
+  "options": [
+    "=",
+    "==",
+    "===",
+    "!="
+  ],
+  "answer": "=="
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f8"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which sorting algorithm has the best average-case time complexity?",
+  "options": [
+    "Bubble Sort",
+    "Quick Sort",
+    "Insertion Sort",
+    "Selection Sort"
+  ],
+  "answer": "Quick Sort"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059f9"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which data structure is used in a depth-first search (DFS) algorithm?",
+  "options": [
+    "Queue",
+    "Heap",
+    "Stack",
+    "Linked List"
+  ],
+  "answer": "Stack"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059fa"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the main advantage of using a hash table?",
+  "options": [
+    "Maintains order of elements",
+    "Fast lookup time",
+    "Uses less memory",
+    "Sorted output"
+  ],
+  "answer": "Fast lookup time"
+},
+{
+  "_id": {
+    "$oid": "68580413c2076df04f9059fb"
+  },
+  "domain": "Backend Developer",
+  "skill": "Programming Fundamentals",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does Big-O notation describe?",
+  "options": [
+    "Size of memory required",
+    "Type of algorithm used",
+    "Upper bound of algorithm runtime in worst case",
+    "Lower bound of runtime"
+  ],
+  "answer": "Upper bound of algorithm runtime in worst case"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223e7"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is Node.js?",
+  "options": [
+    "A web browser",
+    "A JavaScript library for frontend development",
+    "A JavaScript runtime built on Chrome's V8 engine",
+    "A database management system"
+  ],
+  "answer": "A JavaScript runtime built on Chrome's V8 engine"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223e8"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which command is used to initialize a new Node.js project?",
+  "options": [
+    "node init",
+    "npm create",
+    "npm init",
+    "init project"
+  ],
+  "answer": "npm init"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223e9"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What file is commonly used to manage dependencies in a Node.js project?",
+  "options": [
+    "index.js",
+    "node_modules.js",
+    "package.json",
+    "config.json"
+  ],
+  "answer": "package.json"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223ea"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which module is used to create a web server in Node.js?",
+  "options": [
+    "url",
+    "fs",
+    "http",
+    "events"
+  ],
+  "answer": "http"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223eb"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which method is used to read files asynchronously in Node.js?",
+  "options": [
+    "fs.readFile()",
+    "fs.read()",
+    "fs.open()",
+    "fs.getFile()"
+  ],
+  "answer": "fs.readFile()"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223ec"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does the 'require' function do in Node.js?",
+  "options": [
+    "Starts a server",
+    "Installs a package",
+    "Loads modules",
+    "Deletes files"
+  ],
+  "answer": "Loads modules"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223ed"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which global object in Node.js is used to handle events?",
+  "options": [
+    "events",
+    "emitter",
+    "EventEmitter",
+    "eventHandler"
+  ],
+  "answer": "EventEmitter"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223ee"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which method is used to avoid callback hell in Node.js?",
+  "options": [
+    "Chaining setTimeout",
+    "Using deeply nested callbacks",
+    "Using Promises or async/await",
+    "Calling require recursively"
+  ],
+  "answer": "Using Promises or async/await"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223ef"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the role of the 'cluster' module in Node.js?",
+  "options": [
+    "It handles HTTPS requests",
+    "It allows for multithreading by forking processes",
+    "It improves logging functionality",
+    "It reads files in chunks"
+  ],
+  "answer": "It allows for multithreading by forking processes"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223f0"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following correctly describes the event loop in Node.js?",
+  "options": [
+    "It blocks code execution until all operations complete",
+    "It handles asynchronous operations using a single-threaded model",
+    "It is a separate thread in Node.js",
+    "It directly handles database connections"
+  ],
+  "answer": "It handles asynchronous operations using a single-threaded model"
+},
+{
+  "_id": {
+    "$oid": "68580434e2f382e09d9223f1"
+  },
+  "domain": "Backend Developer",
+  "skill": "Node.js Basics",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which built-in module in Node.js is used for working with file paths?",
+  "options": [
+    "url",
+    "http",
+    "path",
+    "fs"
+  ],
+  "answer": "path"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e28"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is a database?",
+  "options": [
+    "A programming language",
+    "A tool for designing websites",
+    "An organized collection of data",
+    "A server framework"
+  ],
+  "answer": "An organized collection of data"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e29"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is a relational database?",
+  "options": [
+    "MongoDB",
+    "Firebase",
+    "MySQL",
+    "Redis"
+  ],
+  "answer": "MySQL"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e2a"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which language is used to query relational databases?",
+  "options": [
+    "HTML",
+    "CSS",
+    "SQL",
+    "JSON"
+  ],
+  "answer": "SQL"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e2b"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does CRUD stand for?",
+  "options": [
+    "Create, Read, Update, Delete",
+    "Compile, Run, Upload, Deploy",
+    "Connect, Refresh, Update, Download",
+    "Create, Run, Undo, Debug"
+  ],
+  "answer": "Create, Read, Update, Delete"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e2c"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which SQL keyword is used to fetch data?",
+  "options": [
+    "FETCH",
+    "SELECT",
+    "READ",
+    "GET"
+  ],
+  "answer": "SELECT"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e2d"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is a primary key?",
+  "options": [
+    "A random identifier",
+    "A field that links two tables",
+    "A unique identifier for each record in a table",
+    "A type of SQL function"
+  ],
+  "answer": "A unique identifier for each record in a table"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e2e"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which SQL clause is used to filter results?",
+  "options": [
+    "ORDER BY",
+    "WHERE",
+    "FILTER",
+    "GROUP BY"
+  ],
+  "answer": "WHERE"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e2f"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following is a NoSQL database?",
+  "options": [
+    "PostgreSQL",
+    "Oracle",
+    "MongoDB",
+    "SQLite"
+  ],
+  "answer": "MongoDB"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e30"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does normalization do in databases?",
+  "options": [
+    "Increases redundancy",
+    "Slows down queries",
+    "Reduces data duplication and improves structure",
+    "Combines all data into one table"
+  ],
+  "answer": "Reduces data duplication and improves structure"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e31"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does the JOIN clause do in SQL?",
+  "options": [
+    "Deletes tables",
+    "Combines rows from two or more tables based on a related column",
+    "Sorts data",
+    "Creates new databases"
+  ],
+  "answer": "Combines rows from two or more tables based on a related column"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e32"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which command is used to permanently remove a table in SQL?",
+  "options": [
+    "DELETE",
+    "DROP",
+    "REMOVE",
+    "CLEAR"
+  ],
+  "answer": "DROP"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e33"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of an index in a database?",
+  "options": [
+    "To increase storage size",
+    "To speed up query performance",
+    "To prevent access",
+    "To back up data"
+  ],
+  "answer": "To speed up query performance"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e34"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "In SQL, what is a foreign key?",
+  "options": [
+    "A key from another database",
+    "A reference to the primary key of another table",
+    "A secret key",
+    "An external file"
+  ],
+  "answer": "A reference to the primary key of another table"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e35"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which MongoDB command is used to insert a document?",
+  "options": [
+    "db.insertOne()",
+    "db.add()",
+    "db.create()",
+    "db.push()"
+  ],
+  "answer": "db.insertOne()"
+},
+{
+  "_id": {
+    "$oid": "685804a479e6d9d91e666e36"
+  },
+  "domain": "Backend Developer",
+  "skill": "Databases 101",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of transactions in databases?",
+  "options": [
+    "To generate user reports",
+    "To improve performance only",
+    "To ensure data integrity and rollback in case of failure",
+    "To create indexes"
+  ],
+  "answer": "To ensure data integrity and rollback in case of failure"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff369"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does API stand for?",
+  "options": [
+    "Application Programming Interface",
+    "Advanced Protocol Interface",
+    "Application Protocol Integration",
+    "Automated Programming Instruction"
+  ],
+  "answer": "Application Programming Interface"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff36a"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which protocol is most commonly used for REST APIs?",
+  "options": [
+    "SMTP",
+    "FTP",
+    "HTTP",
+    "SSH"
+  ],
+  "answer": "HTTP"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff36b"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the purpose of a RESTful API?",
+  "options": [
+    "To render HTML on the browser",
+    "To provide a standardized way for systems to communicate",
+    "To connect databases directly",
+    "To compress image files"
+  ],
+  "answer": "To provide a standardized way for systems to communicate"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff36c"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which HTTP method is used to retrieve data from an API?",
+  "options": [
+    "POST",
+    "DELETE",
+    "GET",
+    "PUT"
+  ],
+  "answer": "GET"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff36d"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which format is commonly used for sending and receiving API data?",
+  "options": [
+    "XML",
+    "CSV",
+    "JSON",
+    "HTML"
+  ],
+  "answer": "JSON"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff36e"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which HTTP method is typically used to update existing data in an API?",
+  "options": [
+    "POST",
+    "GET",
+    "PUT",
+    "OPTIONS"
+  ],
+  "answer": "PUT"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff36f"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the correct status code for a successful resource creation?",
+  "options": [
+    "200 OK",
+    "201 Created",
+    "204 No Content",
+    "400 Bad Request"
+  ],
+  "answer": "201 Created"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff370"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does REST stand for?",
+  "options": [
+    "Rapid Execution Software Transfer",
+    "Representational State Transfer",
+    "Remote Synchronous Testing",
+    "Resource Secure Transmission"
+  ],
+  "answer": "Representational State Transfer"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff371"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which HTTP status code represents a client error?",
+  "options": [
+    "500",
+    "200",
+    "400",
+    "301"
+  ],
+  "answer": "400"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff372"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which HTTP header is used to specify the format of the request body?",
+  "options": [
+    "Accept-Encoding",
+    "Authorization",
+    "Content-Type",
+    "Cache-Control"
+  ],
+  "answer": "Content-Type"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff373"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the main difference between PUT and PATCH requests?",
+  "options": [
+    "PUT deletes a resource, PATCH adds new data",
+    "PUT replaces the resource, PATCH updates part of it",
+    "PUT encrypts data, PATCH does not",
+    "PATCH sends data in XML only"
+  ],
+  "answer": "PUT replaces the resource, PATCH updates part of it"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff374"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is OpenAPI (formerly Swagger) used for?",
+  "options": [
+    "Testing frontend components",
+    "Generating unit test cases",
+    "Documenting and testing APIs",
+    "Compressing HTTP requests"
+  ],
+  "answer": "Documenting and testing APIs"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff375"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is rate limiting in APIs?",
+  "options": [
+    "Limiting the number of APIs that can be deployed",
+    "Restricting how many requests a user can make in a time period",
+    "Reducing bandwidth usage",
+    "Caching results permanently"
+  ],
+  "answer": "Restricting how many requests a user can make in a time period"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff376"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which tool can simulate API requests for testing purposes?",
+  "options": [
+    "Photoshop",
+    "Postman",
+    "Node.js",
+    "Redis"
+  ],
+  "answer": "Postman"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff377"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is an API key?",
+  "options": [
+    "A database password",
+    "An encrypted cookie",
+    "A token used to authenticate and identify the client",
+    "An HTTP header"
+  ],
+  "answer": "A token used to authenticate and identify the client"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff378"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is CORS in the context of APIs?",
+  "options": [
+    "Cross-Origin Resource Sharing",
+    "Client Origin Resource Service",
+    "Content Optimization for Responsive Systems",
+    "Code Output Rendering Syntax"
+  ],
+  "answer": "Cross-Origin Resource Sharing"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff379"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which HTTP method is **not** idempotent?",
+  "options": [
+    "GET",
+    "DELETE",
+    "PUT",
+    "POST"
+  ],
+  "answer": "POST"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff37a"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does a 404 status code mean in an API response?",
+  "options": [
+    "Request was successful",
+    "Resource not found",
+    "Authentication failed",
+    "Too many requests"
+  ],
+  "answer": "Resource not found"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff37b"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "How do you send data in a POST request?",
+  "options": [
+    "In the URL path",
+    "As query parameters only",
+    "In the request body",
+    "Using headers"
+  ],
+  "answer": "In the request body"
+},
+{
+  "_id": {
+    "$oid": "68580535aee88108d6aff37c"
+  },
+  "domain": "Backend Developer",
+  "skill": "API Development",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of versioning an API (e.g., /api/v1)?",
+  "options": [
+    "To update databases automatically",
+    "To allow backward compatibility and updates",
+    "To secure API endpoints",
+    "To reduce performance"
+  ],
+  "answer": "To allow backward compatibility and updates"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff08fe"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the purpose of authentication?",
+  "options": [
+    "To track user behavior",
+    "To prevent users from logging out",
+    "To verify the identity of a user or system",
+    "To compress API responses"
+  ],
+  "answer": "To verify the identity of a user or system"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff08ff"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which HTTP header is typically used to send authentication credentials?",
+  "options": [
+    "Accept",
+    "Authorization",
+    "Content-Type",
+    "Access-Control-Allow-Origin"
+  ],
+  "answer": "Authorization"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0900"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of these is a common method of user authentication?",
+  "options": [
+    "GET requests",
+    "Cookies",
+    "JWT (JSON Web Token)",
+    "HTML forms"
+  ],
+  "answer": "JWT (JSON Web Token)"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0901"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does 'login' mean in authentication?",
+  "options": [
+    "Storing session tokens",
+    "Submitting credentials for identity verification",
+    "Closing a user session",
+    "Generating random user IDs"
+  ],
+  "answer": "Submitting credentials for identity verification"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0902"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which one of these is NOT a secure way to store passwords?",
+  "options": [
+    "Using bcrypt hash",
+    "Storing as plain text",
+    "Using salted hash",
+    "Using PBKDF2"
+  ],
+  "answer": "Storing as plain text"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0903"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the typical structure of a JWT?",
+  "options": [
+    "user:pass:token",
+    "token-id-signature",
+    "header.payload.signature",
+    "username.password.token"
+  ],
+  "answer": "header.payload.signature"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0904"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the purpose of the 'exp' field in a JWT?",
+  "options": [
+    "To store password hash",
+    "To define expiration time of the token",
+    "To encrypt the payload",
+    "To reference a database user"
+  ],
+  "answer": "To define expiration time of the token"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0905"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following is a stateless authentication method?",
+  "options": [
+    "Sessions with cookies",
+    "API key with Redis session",
+    "JWT token-based authentication",
+    "OAuth with local storage"
+  ],
+  "answer": "JWT token-based authentication"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0906"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Why is salting used in password hashing?",
+  "options": [
+    "To shorten the hash output",
+    "To improve token generation",
+    "To prevent hash collisions and rainbow table attacks",
+    "To convert strings to numbers"
+  ],
+  "answer": "To prevent hash collisions and rainbow table attacks"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0907"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the main purpose of session tokens?",
+  "options": [
+    "To fetch user data",
+    "To compress HTTP responses",
+    "To track and validate authenticated users",
+    "To reload cached content"
+  ],
+  "answer": "To track and validate authenticated users"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0908"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following is commonly used to hash passwords securely in Node.js?",
+  "options": [
+    "bcrypt",
+    "jwt-decode",
+    "sha256 without salt",
+    "MD5"
+  ],
+  "answer": "bcrypt"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0909"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which protocol does OAuth 2.0 use?",
+  "options": [
+    "FTP",
+    "SSH",
+    "HTTP/HTTPS",
+    "SMTP"
+  ],
+  "answer": "HTTP/HTTPS"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff090a"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does OAuth 2.0 primarily solve?",
+  "options": [
+    "Database migration",
+    "Password encryption",
+    "Secure third-party access delegation",
+    "File storage"
+  ],
+  "answer": "Secure third-party access delegation"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff090b"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What’s a refresh token used for in authentication?",
+  "options": [
+    "To reset the user password",
+    "To get a new access token without re-authenticating",
+    "To logout a user",
+    "To store session cookies"
+  ],
+  "answer": "To get a new access token without re-authenticating"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff090c"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is multi-factor authentication (MFA)?",
+  "options": [
+    "Using more than one HTTP method",
+    "Verifying with two or more types of credentials",
+    "Sending OTPs only",
+    "Using OAuth and JWT together"
+  ],
+  "answer": "Verifying with two or more types of credentials"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff090d"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following is a vulnerability if tokens are stored in localStorage?",
+  "options": [
+    "They are not accessible in Node.js",
+    "They are vulnerable to XSS attacks",
+    "They are automatically encrypted",
+    "They use more memory"
+  ],
+  "answer": "They are vulnerable to XSS attacks"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff090e"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the 'aud' claim in a JWT?",
+  "options": [
+    "Audience — intended recipient of the token",
+    "Author — user who created the token",
+    "Audit trail of logins",
+    "Authentication timestamp"
+  ],
+  "answer": "Audience — intended recipient of the token"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff090f"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How do you prevent brute-force attacks on login endpoints?",
+  "options": [
+    "Enable CORS",
+    "Disable HTTPS",
+    "Implement rate limiting and account lockout",
+    "Hash user emails"
+  ],
+  "answer": "Implement rate limiting and account lockout"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0910"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which status code indicates unauthorized access in HTTP?",
+  "options": [
+    "401",
+    "200",
+    "403",
+    "404"
+  ],
+  "answer": "401"
+},
+{
+  "_id": {
+    "$oid": "685808936fadec7257ff0911"
+  },
+  "domain": "Backend Developer",
+  "skill": "Authentication",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of the 'scope' field in an OAuth token?",
+  "options": [
+    "To describe token format",
+    "To define user interface theme",
+    "To specify permissions or access levels",
+    "To determine expiration time"
+  ],
+  "answer": "To specify permissions or access levels"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccaa"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does SQL stand for?",
+  "options": [
+    "Sequential Query Language",
+    "Structured Query Language",
+    "Server-side Query Logic",
+    "Standard Query Language"
+  ],
+  "answer": "Structured Query Language"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccab"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which SQL statement is used to retrieve data from a database?",
+  "options": [
+    "GET",
+    "FETCH",
+    "SELECT",
+    "READ"
+  ],
+  "answer": "SELECT"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccac"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which clause is used to filter records in SQL?",
+  "options": [
+    "WHERE",
+    "ORDER BY",
+    "GROUP BY",
+    "FILTER"
+  ],
+  "answer": "WHERE"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccad"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which keyword is used to sort the result-set in SQL?",
+  "options": [
+    "GROUP BY",
+    "SORT",
+    "ORDER BY",
+    "ARRANGE BY"
+  ],
+  "answer": "ORDER BY"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccae"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which SQL command is used to insert new data into a table?",
+  "options": [
+    "ADD",
+    "INSERT INTO",
+    "APPEND",
+    "CREATE RECORD"
+  ],
+  "answer": "INSERT INTO"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccaf"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does the `JOIN` operation do in SQL?",
+  "options": [
+    "Deletes rows from a table",
+    "Combines rows from two or more tables based on a related column",
+    "Creates a new table",
+    "Splits one column into many"
+  ],
+  "answer": "Combines rows from two or more tables based on a related column"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb0"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which type of join returns only matching records from both tables?",
+  "options": [
+    "LEFT JOIN",
+    "RIGHT JOIN",
+    "INNER JOIN",
+    "FULL OUTER JOIN"
+  ],
+  "answer": "INNER JOIN"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb1"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which function is used to count the number of rows returned by a query?",
+  "options": [
+    "SUM()",
+    "AVG()",
+    "COUNT()",
+    "TOTAL()"
+  ],
+  "answer": "COUNT()"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb2"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does `NULL` represent in SQL?",
+  "options": [
+    "Zero",
+    "Empty string",
+    "Unknown or missing value",
+    "False value"
+  ],
+  "answer": "Unknown or missing value"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb3"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which clause groups rows that have the same values?",
+  "options": [
+    "GROUP BY",
+    "ORDER BY",
+    "JOIN",
+    "HAVING"
+  ],
+  "answer": "GROUP BY"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb4"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is a subquery in SQL?",
+  "options": [
+    "A query that updates a table",
+    "A query nested inside another query",
+    "A query that deletes records",
+    "A query that creates a table"
+  ],
+  "answer": "A query nested inside another query"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb5"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which constraint ensures that a column cannot have NULL values?",
+  "options": [
+    "CHECK",
+    "NOT NULL",
+    "DEFAULT",
+    "UNIQUE"
+  ],
+  "answer": "NOT NULL"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb6"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which statement is used to remove a table and its data permanently?",
+  "options": [
+    "DELETE",
+    "REMOVE",
+    "DROP",
+    "TRUNCATE"
+  ],
+  "answer": "DROP"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb7"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which clause filters groups created by GROUP BY?",
+  "options": [
+    "WHERE",
+    "HAVING",
+    "ORDER BY",
+    "LIMIT"
+  ],
+  "answer": "HAVING"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb8"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which type of index improves query performance by allowing binary search on a column?",
+  "options": [
+    "Text index",
+    "B-tree index",
+    "Hash index",
+    "Full-text index"
+  ],
+  "answer": "B-tree index"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccb9"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which command is used to change the structure of an existing table?",
+  "options": [
+    "MODIFY TABLE",
+    "UPDATE",
+    "ALTER TABLE",
+    "RENAME"
+  ],
+  "answer": "ALTER TABLE"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccba"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does `LIMIT` do in a SQL query?",
+  "options": [
+    "Restricts access to a database",
+    "Restricts the number of rows returned",
+    "Limits column width",
+    "Limits file size"
+  ],
+  "answer": "Restricts the number of rows returned"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccbb"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which normal form eliminates partial dependencies?",
+  "options": [
+    "1NF",
+    "2NF",
+    "3NF",
+    "BCNF"
+  ],
+  "answer": "2NF"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccbc"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which SQL function returns the current date and time?",
+  "options": [
+    "CURRENT_TIME()",
+    "NOW()",
+    "TIME()",
+    "GETDATE()"
+  ],
+  "answer": "NOW()"
+},
+{
+  "_id": {
+    "$oid": "685809064025f85bb786ccbd"
+  },
+  "domain": "Backend Developer",
+  "skill": "SQL Databases",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is a primary key?",
+  "options": [
+    "A field used to sort records",
+    "A field that can have duplicate values",
+    "A unique identifier for a record in a table",
+    "A foreign key from another table"
+  ],
+  "answer": "A unique identifier for a record in a table"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cf8"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is a microservice?",
+  "options": [
+    "A small class in object-oriented programming",
+    "A small piece of frontend code",
+    "An independently deployable service that focuses on a specific business function",
+    "A plugin for a monolithic app"
+  ],
+  "answer": "An independently deployable service that focuses on a specific business function"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cf9"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is a key characteristic of microservices?",
+  "options": [
+    "Tightly coupled components",
+    "Single shared database",
+    "Loose coupling and high cohesion",
+    "Centralized control"
+  ],
+  "answer": "Loose coupling and high cohesion"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cfa"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which communication method is commonly used in microservices?",
+  "options": [
+    "In-memory calls",
+    "Remote Procedure Calls (RPC) or REST APIs",
+    "Database queries",
+    "Shared memory"
+  ],
+  "answer": "Remote Procedure Calls (RPC) or REST APIs"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cfb"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How are microservices typically deployed?",
+  "options": [
+    "As a single application",
+    "Together in one VM",
+    "Independently using containers or VMs",
+    "As part of the frontend code"
+  ],
+  "answer": "Independently using containers or VMs"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cfc"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the purpose of an API Gateway in microservices architecture?",
+  "options": [
+    "Manages service dependencies",
+    "Handles inter-service messaging",
+    "Acts as a single entry point for client requests",
+    "Stores microservice data"
+  ],
+  "answer": "Acts as a single entry point for client requests"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cfd"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following is a major challenge in microservices architecture?",
+  "options": [
+    "Loose coupling",
+    "Horizontal scaling",
+    "Distributed data management and consistency",
+    "Service independence"
+  ],
+  "answer": "Distributed data management and consistency"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cfe"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which pattern ensures that a failed service doesn't crash the entire system?",
+  "options": [
+    "Service Discovery",
+    "Circuit Breaker",
+    "Gateway Aggregation",
+    "Load Balancer"
+  ],
+  "answer": "Circuit Breaker"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9cff"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is service discovery in the context of microservices?",
+  "options": [
+    "Finding bugs in services",
+    "Locating available services and their instances dynamically",
+    "Tracking service logs",
+    "Manually listing services in a config file"
+  ],
+  "answer": "Locating available services and their instances dynamically"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9d00"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following tools is commonly used for container orchestration in microservices?",
+  "options": [
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "Apache"
+  ],
+  "answer": "Kubernetes"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9d01"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "How do microservices typically manage their own data?",
+  "options": [
+    "By using a shared monolithic database",
+    "By connecting to each other’s databases",
+    "By owning a separate schema in the same database",
+    "By maintaining their own databases independently"
+  ],
+  "answer": "By maintaining their own databases independently"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9d02"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which architectural pattern can be used to avoid cascading failures in microservices?",
+  "options": [
+    "Observer Pattern",
+    "Saga Pattern",
+    "Singleton Pattern",
+    "Adapter Pattern"
+  ],
+  "answer": "Saga Pattern"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9d03"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which approach is used in microservices for asynchronous communication?",
+  "options": [
+    "Direct API calls",
+    "Shared memory access",
+    "Message queues or event streaming",
+    "Synchronous polling"
+  ],
+  "answer": "Message queues or event streaming"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9d04"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is a sidecar pattern in microservices?",
+  "options": [
+    "A helper service embedded in client code",
+    "A standalone service for managing databases",
+    "A co-deployed helper process that manages communication, logging, or monitoring",
+    "An isolated front-end gateway"
+  ],
+  "answer": "A co-deployed helper process that manages communication, logging, or monitoring"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9d05"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Why is observability critical in microservices?",
+  "options": [
+    "To enhance SEO",
+    "To track frontend bugs",
+    "To monitor, trace, and debug distributed services",
+    "To scale vertically"
+  ],
+  "answer": "To monitor, trace, and debug distributed services"
+},
+{
+  "_id": {
+    "$oid": "6858095db8558c07d4ec9d06"
+  },
+  "domain": "Backend Developer",
+  "skill": "Microservices",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following is a suitable solution for distributed configuration management in microservices?",
+  "options": [
+    "Cron Jobs",
+    "GitHub",
+    "Spring Cloud Config",
+    "Redis"
+  ],
+  "answer": "Spring Cloud Config"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af60e"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the main purpose of caching in backend systems?",
+  "options": [
+    "To improve frontend layout",
+    "To compress server code",
+    "To store frequently accessed data for faster retrieval",
+    "To encrypt user data"
+  ],
+  "answer": "To store frequently accessed data for faster retrieval"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af60f"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is a common in-memory caching system?",
+  "options": [
+    "MySQL",
+    "Redis",
+    "MongoDB",
+    "PostgreSQL"
+  ],
+  "answer": "Redis"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af610"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What type of data is most suitable for caching?",
+  "options": [
+    "Sensitive user data",
+    "Frequently changing data",
+    "Static or infrequently changing data",
+    "Private session tokens"
+  ],
+  "answer": "Static or infrequently changing data"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af611"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is a cache hit?",
+  "options": [
+    "When data is missing from the cache",
+    "When data is retrieved from the cache",
+    "When data is deleted from cache",
+    "When cache exceeds its memory limit"
+  ],
+  "answer": "When data is retrieved from the cache"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af612"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which caching strategy involves storing data on the first request and reusing it until expiration?",
+  "options": [
+    "Write-through",
+    "Lazy loading (Cache-aside)",
+    "Read-through",
+    "Time-to-live (TTL)"
+  ],
+  "answer": "Lazy loading (Cache-aside)"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af613"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does TTL (Time To Live) mean in caching?",
+  "options": [
+    "The time after which a cache server restarts",
+    "The time after which cached data is considered stale",
+    "The time after which data is encrypted",
+    "The timeout for a backend request"
+  ],
+  "answer": "The time after which cached data is considered stale"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af614"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which HTTP header is commonly used to control browser caching?",
+  "options": [
+    "Content-Type",
+    "ETag",
+    "Cache-Control",
+    "Authorization"
+  ],
+  "answer": "Cache-Control"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af615"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is a cache miss?",
+  "options": [
+    "When cache is unavailable",
+    "When requested data is not found in the cache",
+    "When data is retrieved too quickly",
+    "When the client fails to send a valid request"
+  ],
+  "answer": "When requested data is not found in the cache"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af616"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the difference between write-through and write-back caching?",
+  "options": [
+    "Write-back updates the cache immediately, write-through delays it",
+    "Write-through writes to both cache and DB, write-back writes to cache and delays DB",
+    "Write-through is faster",
+    "They are the same"
+  ],
+  "answer": "Write-through writes to both cache and DB, write-back writes to cache and delays DB"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af617"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which eviction policy removes the least recently used data when cache is full?",
+  "options": [
+    "FIFO",
+    "LRU",
+    "MRU",
+    "Random"
+  ],
+  "answer": "LRU"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af618"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is cache invalidation?",
+  "options": [
+    "Encrypting data in cache",
+    "Removing outdated or incorrect cache entries",
+    "Refreshing the database",
+    "Rebooting the cache server"
+  ],
+  "answer": "Removing outdated or incorrect cache entries"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af619"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which approach ensures strong consistency between cache and database?",
+  "options": [
+    "Write-back caching",
+    "Manual invalidation",
+    "Write-through caching",
+    "Lazy loading"
+  ],
+  "answer": "Write-through caching"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af61a"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following tools supports distributed caching?",
+  "options": [
+    "MongoDB",
+    "Redis Cluster",
+    "MySQL",
+    "Nginx"
+  ],
+  "answer": "Redis Cluster"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af61b"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Why might stale-while-revalidate be preferred over immediate invalidation?",
+  "options": [
+    "It delays caching decisions",
+    "It allows serving old content while updating cache in the background",
+    "It increases database load",
+    "It caches only form submissions"
+  ],
+  "answer": "It allows serving old content while updating cache in the background"
+},
+{
+  "_id": {
+    "$oid": "68580d05768bde5fdf4af61c"
+  },
+  "domain": "Backend Developer",
+  "skill": "Caching",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is cache poisoning?",
+  "options": [
+    "A technique to increase cache lifespan",
+    "An attack where invalid data is injected into the cache",
+    "A way to clear the cache",
+    "A method of cache compression"
+  ],
+  "answer": "An attack where invalid data is injected into the cache"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf1371029fd"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does CI/CD stand for?",
+  "options": [
+    "Continuous Integration / Continuous Deployment",
+    "Control Integration / Code Delivery",
+    "Code Injection / Code Debugging",
+    "Central Infrastructure / Central Distribution"
+  ],
+  "answer": "Continuous Integration / Continuous Deployment"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf1371029fe"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which platform is commonly used for deploying backend applications?",
+  "options": [
+    "Figma",
+    "Postman",
+    "Heroku",
+    "MongoDB"
+  ],
+  "answer": "Heroku"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf1371029ff"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the purpose of Docker?",
+  "options": [
+    "To test APIs",
+    "To manage CSS files",
+    "To containerize applications for consistent deployment",
+    "To store databases"
+  ],
+  "answer": "To containerize applications for consistent deployment"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a00"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which tool is used to automate infrastructure provisioning?",
+  "options": [
+    "Nginx",
+    "Terraform",
+    "Node.js",
+    "Figma"
+  ],
+  "answer": "Terraform"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a01"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the use of a reverse proxy like Nginx?",
+  "options": [
+    "To write frontend code",
+    "To serve images only",
+    "To route client requests to backend servers",
+    "To convert HTML to JSON"
+  ],
+  "answer": "To route client requests to backend servers"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a02"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following is a popular CI/CD tool?",
+  "options": [
+    "VS Code",
+    "GitHub Actions",
+    "Postman",
+    "React"
+  ],
+  "answer": "GitHub Actions"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a03"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which configuration file is typically used to define Docker containers?",
+  "options": [
+    "dockerfile.json",
+    "Dockerfile",
+    "docker-compose.env",
+    "containers.yml"
+  ],
+  "answer": "Dockerfile"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a04"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does `kubectl` help manage?",
+  "options": [
+    "Docker images",
+    "Node.js versions",
+    "Kubernetes clusters",
+    "CI/CD pipelines"
+  ],
+  "answer": "Kubernetes clusters"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a05"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which file typically defines GitHub Actions workflows?",
+  "options": [
+    "github-actions.yml",
+    ".github/workflows/main.yml",
+    "ci-config.json",
+    "workflow.js"
+  ],
+  "answer": ".github/workflows/main.yml"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a06"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Why is environment variable management important in deployments?",
+  "options": [
+    "To control user sessions",
+    "To switch between frontend designs",
+    "To securely manage credentials and configuration settings",
+    "To manage test results"
+  ],
+  "answer": "To securely manage credentials and configuration settings"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a07"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does blue-green deployment refer to?",
+  "options": [
+    "Color-coding microservices",
+    "Switching traffic between two production environments for zero downtime",
+    "Using colorful UI themes during deployment",
+    "Testing API colors in UI"
+  ],
+  "answer": "Switching traffic between two production environments for zero downtime"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a08"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which tool is primarily used for orchestrating containerized applications?",
+  "options": [
+    "Docker",
+    "Jenkins",
+    "Kubernetes",
+    "Webpack"
+  ],
+  "answer": "Kubernetes"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a09"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does infrastructure as code (IaC) enable?",
+  "options": [
+    "Automatic database queries",
+    "Writing HTML using backend",
+    "Managing infrastructure using code and version control",
+    "Encrypting CI pipelines"
+  ],
+  "answer": "Managing infrastructure using code and version control"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a0a"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the benefit of containerization?",
+  "options": [
+    "Increases file size",
+    "Runs apps with their dependencies in isolated environments",
+    "Requires more memory",
+    "Blocks HTTP requests"
+  ],
+  "answer": "Runs apps with their dependencies in isolated environments"
+},
+{
+  "_id": {
+    "$oid": "68580e20acc8bcf137102a0b"
+  },
+  "domain": "Backend Developer",
+  "skill": "Deployment and DevOps",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which command is used to build a Docker image?",
+  "options": [
+    "docker start",
+    "docker build",
+    "docker create",
+    "docker run"
+  ],
+  "answer": "docker build"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facede"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does HTML stand for?",
+  "options": [
+    "Hyper Tool Markup Language",
+    "Hyperlinks and Text Markup Language",
+    "Home Tool Markup Language",
+    "HyperText Markup Language"
+  ],
+  "answer": "HyperText Markup Language"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facedf"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which HTML tag is used to define a paragraph?",
+  "options": [
+    "<div>",
+    "<para>",
+    "<p>",
+    "<section>"
+  ],
+  "answer": "<p>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee0"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the correct way to create a hyperlink in HTML?",
+  "options": [
+    "<link href='url'>Link</link>",
+    "<a>url</a>",
+    "<a href='url'>Link</a>",
+    "<url>Link</url>"
+  ],
+  "answer": "<a href='url'>Link</a>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee1"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which tag is used to insert an image in HTML?",
+  "options": [
+    "<img>",
+    "<image>",
+    "<src>",
+    "<pic>"
+  ],
+  "answer": "<img>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee2"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What is the purpose of the 'alt' attribute in an <img> tag?",
+  "options": [
+    "To change image size",
+    "To style the image",
+    "To provide alternate text if image fails to load",
+    "To add a caption below the image"
+  ],
+  "answer": "To provide alternate text if image fails to load"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee3"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which tag is used to define a table row in HTML?",
+  "options": [
+    "<td>",
+    "<tr>",
+    "<th>",
+    "<table-row>"
+  ],
+  "answer": "<tr>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee4"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which HTML5 tag is used to define navigation links?",
+  "options": [
+    "<navigate>",
+    "<menu>",
+    "<nav>",
+    "<link>"
+  ],
+  "answer": "<nav>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee5"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which tag is used to embed a video in HTML?",
+  "options": [
+    "<video>",
+    "<media>",
+    "<vid>",
+    "<mp4>"
+  ],
+  "answer": "<video>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee6"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which tag is used to define a form in HTML?",
+  "options": [
+    "<form>",
+    "<input>",
+    "<field>",
+    "<submit>"
+  ],
+  "answer": "<form>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee7"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which attribute is used to uniquely identify an HTML element?",
+  "options": [
+    "class",
+    "name",
+    "id",
+    "key"
+  ],
+  "answer": "id"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee8"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which HTML tag is used for semantic grouping of content?",
+  "options": [
+    "<section>",
+    "<div>",
+    "<article>",
+    "Both <section> and <article>"
+  ],
+  "answer": "Both <section> and <article>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228facee9"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of the 'data-*' attribute in HTML?",
+  "options": [
+    "To add class selectors",
+    "To store extra private data for scripts",
+    "To insert JavaScript directly",
+    "To link CSS"
+  ],
+  "answer": "To store extra private data for scripts"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228faceea"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which tag is used to define a self-contained piece of content in HTML5?",
+  "options": [
+    "<div>",
+    "<aside>",
+    "<article>",
+    "<header>"
+  ],
+  "answer": "<article>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228faceeb"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following tags is deprecated in HTML5?",
+  "options": [
+    "<b>",
+    "<i>",
+    "<center>",
+    "<em>"
+  ],
+  "answer": "<center>"
+},
+{
+  "_id": {
+    "$oid": "68591e09482c868228faceec"
+  },
+  "domain": "Frontend Development",
+  "skill": "HTML",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which HTML element is used to define metadata about the document?",
+  "options": [
+    "<meta>",
+    "<info>",
+    "<data>",
+    "<description>"
+  ],
+  "answer": "<meta>"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23029"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What does CSS stand for?",
+  "options": [
+    "Creative Style Sheets",
+    "Computer Style Sheets",
+    "Cascading Style Sheets",
+    "Colorful Style Sheets"
+  ],
+  "answer": "Cascading Style Sheets"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b2302a"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which HTML tag is used to link an external CSS file?",
+  "options": [
+    "<css>",
+    "<style>",
+    "<link>",
+    "<stylesheet>"
+  ],
+  "answer": "<link>"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b2302b"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How do you apply a class style to an element?",
+  "options": [
+    "class='classname'",
+    "css='classname'",
+    "id='classname'",
+    "style='classname'"
+  ],
+  "answer": "class='classname'"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b2302c"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which CSS property controls text size?",
+  "options": [
+    "font-style",
+    "text-size",
+    "font-size",
+    "text-style"
+  ],
+  "answer": "font-size"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b2302d"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which selector targets all `<p>` elements inside a `<div>`?",
+  "options": [
+    "div > p",
+    "div.p",
+    "div + p",
+    "p > div"
+  ],
+  "answer": "div > p"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b2302e"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which property is used to change the background color?",
+  "options": [
+    "color",
+    "bgcolor",
+    "background-color",
+    "background"
+  ],
+  "answer": "background-color"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b2302f"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "How can you make a list appear horizontally?",
+  "options": [
+    "display: block",
+    "list-style: none",
+    "display: inline",
+    "display: flex"
+  ],
+  "answer": "display: flex"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23030"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which unit is relative to the root font size?",
+  "options": [
+    "em",
+    "%",
+    "rem",
+    "vw"
+  ],
+  "answer": "rem"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23031"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "How do you make an element fixed at the top of the page?",
+  "options": [
+    "position: absolute",
+    "position: static",
+    "position: fixed; top: 0",
+    "float: top"
+  ],
+  "answer": "position: fixed; top: 0"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23032"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which CSS feature allows responsive design?",
+  "options": [
+    "Variables",
+    "Media Queries",
+    "Transitions",
+    "Keyframes"
+  ],
+  "answer": "Media Queries"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23033"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which property is used to create animations?",
+  "options": [
+    "transition",
+    "animation",
+    "transform",
+    "keyframe"
+  ],
+  "answer": "animation"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23034"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does `z-index` control?",
+  "options": [
+    "Font thickness",
+    "Scroll speed",
+    "Stacking order of elements",
+    "Image zoom"
+  ],
+  "answer": "Stacking order of elements"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23035"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following is a valid CSS variable syntax?",
+  "options": [
+    "--main-color: red;",
+    "$main-color: red;",
+    "@main-color: red;",
+    "var-main: red;"
+  ],
+  "answer": "--main-color: red;"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23036"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which layout system uses rows and columns and requires a container?",
+  "options": [
+    "Flexbox",
+    "Float",
+    "CSS Grid",
+    "Bootstrap Grid"
+  ],
+  "answer": "Bootstrap Grid"
+},
+{
+  "_id": {
+    "$oid": "68591ed38294cca368b23037"
+  },
+  "domain": "Frontend Development",
+  "skill": "CSS",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How can you apply a style only to a screen wider than 768px?",
+  "options": [
+    "@media (min-width: 768px) { ... }",
+    "@screen > 768px { ... }",
+    "@media screen-size: large { ... }",
+    "@media width > 768px { ... }"
+  ],
+  "answer": "@media (min-width: 768px) { ... }"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886dd5"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which of the following is the correct syntax to print a message in the console?",
+  "options": [
+    "print('Hello')",
+    "console.print('Hello')",
+    "echo('Hello')",
+    "console.log('Hello')"
+  ],
+  "answer": "console.log('Hello')"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886dd6"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "How do you create a variable in JavaScript?",
+  "options": [
+    "variable name = value;",
+    "v name = value;",
+    "var name = value;",
+    "int name = value;"
+  ],
+  "answer": "var name = value;"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886dd7"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which keyword is used to declare a constant in JavaScript?",
+  "options": [
+    "var",
+    "let",
+    "const",
+    "define"
+  ],
+  "answer": "const"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886dd8"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the output of `typeof 'Hello'`?",
+  "options": [
+    "string",
+    "text",
+    "character",
+    "word"
+  ],
+  "answer": "string"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886dd9"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which method converts a string to an integer in JavaScript?",
+  "options": [
+    "parseInt()",
+    "parseFloat()",
+    "Number.parse()",
+    "int()"
+  ],
+  "answer": "parseInt()"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886dda"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What will `3 + '5'` evaluate to in JavaScript?",
+  "options": [
+    "8",
+    "'8'",
+    "'35'",
+    "NaN"
+  ],
+  "answer": "'35'"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886ddb"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which operator is used to check both value and type?",
+  "options": [
+    "==",
+    "===",
+    "!=",
+    "="
+  ],
+  "answer": "==="
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886ddc"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following is a correct way to define a function?",
+  "options": [
+    "function myFunc[]",
+    "function = myFunc()",
+    "function myFunc() {}",
+    "def myFunc() {}"
+  ],
+  "answer": "function myFunc() {}"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886ddd"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which object method removes the last item from an array?",
+  "options": [
+    "shift()",
+    "unshift()",
+    "pop()",
+    "splice()"
+  ],
+  "answer": "pop()"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886dde"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is a closure in JavaScript?",
+  "options": [
+    "A CSS style",
+    "A function that has access to its parent scope",
+    "An event handler",
+    "A built-in array method"
+  ],
+  "answer": "A function that has access to its parent scope"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886ddf"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which keyword is used to handle exceptions in JavaScript?",
+  "options": [
+    "catch",
+    "throw",
+    "try",
+    "All of the above"
+  ],
+  "answer": "All of the above"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886de0"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What will `typeof NaN` return?",
+  "options": [
+    "'NaN'",
+    "'undefined'",
+    "'number'",
+    "'null'"
+  ],
+  "answer": "'number'"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886de1"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What does the `this` keyword refer to in a regular function?",
+  "options": [
+    "The global object",
+    "The parent object",
+    "The DOM",
+    "The current function"
+  ],
+  "answer": "The global object"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886de2"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which of the following is NOT a JavaScript data type?",
+  "options": [
+    "Undefined",
+    "Boolean",
+    "Float",
+    "Symbol"
+  ],
+  "answer": "Float"
+},
+{
+  "_id": {
+    "$oid": "685921a672146f7f07886de3"
+  },
+  "domain": "Frontend Development",
+  "skill": "JavaScript Basic",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How do you check if a variable is an array?",
+  "options": [
+    "typeof variable === 'array'",
+    "variable.isArray()",
+    "Array.isArray(variable)",
+    "variable instanceof array"
+  ],
+  "answer": "Array.isArray(variable)"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce1"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is React primarily used for?",
+  "options": [
+    "Styling web pages",
+    "Managing databases",
+    "Building user interfaces",
+    "Making HTTP requests"
+  ],
+  "answer": "Building user interfaces"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce2"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "Which method is used to create components in React?",
+  "options": [
+    "React.createApp()",
+    "React.makeComponent()",
+    "React.createElement()",
+    "React.Component()"
+  ],
+  "answer": "React.createElement()"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce3"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "JSX is a syntax extension for which language?",
+  "options": [
+    "CSS",
+    "JavaScript",
+    "HTML",
+    "JSON"
+  ],
+  "answer": "JavaScript"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce4"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "beginner",
+  "type": "mcq",
+  "question": "What is the correct way to create a functional component in React?",
+  "options": [
+    "function App() { return <h1>Hello</h1>; }",
+    "class App extends Component {}",
+    "React.component(App)",
+    "new Component(App)"
+  ],
+  "answer": "function App() { return <h1>Hello</h1>; }"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce5"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which hook is used to handle state in functional components?",
+  "options": [
+    "useEffect()",
+    "useState()",
+    "useContext()",
+    "useRef()"
+  ],
+  "answer": "useState()"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce6"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does the `useEffect` hook do?",
+  "options": [
+    "Handles form input",
+    "Performs side effects in components",
+    "Manages global state",
+    "Returns a memoized function"
+  ],
+  "answer": "Performs side effects in components"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce7"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which prop is used to render a list in React?",
+  "options": [
+    "renderList",
+    "key",
+    "id",
+    "list"
+  ],
+  "answer": "key"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce8"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "Which of the following best describes props in React?",
+  "options": [
+    "Mutable data",
+    "Global state",
+    "Read-only data passed to components",
+    "Internal state of a component"
+  ],
+  "answer": "Read-only data passed to components"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ce9"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "intermediate",
+  "type": "mcq",
+  "question": "What does the `key` prop do in React?",
+  "options": [
+    "Assigns an ID to the component",
+    "Helps React identify which items have changed",
+    "Triggers re-rendering",
+    "Used for styling"
+  ],
+  "answer": "Helps React identify which items have changed"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5cea"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the purpose of React.memo?",
+  "options": [
+    "To memoize state",
+    "To prevent unnecessary re-rendering of a component",
+    "To handle form input",
+    "To create a custom hook"
+  ],
+  "answer": "To prevent unnecessary re-rendering of a component"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ceb"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which hook allows access to context values in React?",
+  "options": [
+    "useReducer",
+    "useRef",
+    "useContext",
+    "useCallback"
+  ],
+  "answer": "useContext"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5cec"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "What is the main use of the `useRef` hook?",
+  "options": [
+    "To manage side effects",
+    "To access the DOM directly",
+    "To update the component state",
+    "To manage global state"
+  ],
+  "answer": "To access the DOM directly"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5ced"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which function is used to create a context in React?",
+  "options": [
+    "React.useContext()",
+    "createContext()",
+    "useContext()",
+    "ContextProvider()"
+  ],
+  "answer": "createContext()"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5cee"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "How does React handle updates efficiently?",
+  "options": [
+    "By using the shadow DOM",
+    "By comparing the entire DOM",
+    "By using the virtual DOM",
+    "By refreshing the whole page"
+  ],
+  "answer": "By using the virtual DOM"
+},
+{
+  "_id": {
+    "$oid": "6859230faf16cbf316ae5cef"
+  },
+  "domain": "Frontend Development",
+  "skill": "React",
+  "level": "advanced",
+  "type": "mcq",
+  "question": "Which lifecycle method is called after the component is rendered for the first time (in class components)?",
+  "options": [
+    "componentWillMount",
+    "componentDidMount",
+    "render",
+    "shouldComponentUpdate"
+  ],
+  "answer": "componentDidMount"
+}]

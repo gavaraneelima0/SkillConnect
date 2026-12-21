@@ -1,0 +1,212 @@
+[
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is React primarily used for?",
+    "options": [
+      "Styling web pages",
+      "Managing databases",
+      "Building user interfaces",
+      "Making HTTP requests"
+    ],
+    "answer": "Building user interfaces"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "Which method is used to create components in React?",
+    "options": [
+      "React.createApp()",
+      "React.makeComponent()",
+      "React.createElement()",
+      "React.Component()"
+    ],
+    "answer": "React.createElement()"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "JSX is a syntax extension for which language?",
+    "options": [
+      "CSS",
+      "JavaScript",
+      "HTML",
+      "JSON"
+    ],
+    "answer": "JavaScript"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "beginner",
+    "type": "mcq",
+    "question": "What is the correct way to create a functional component in React?",
+    "options": [
+      "function App() { return <h1>Hello</h1>; }",
+      "class App extends Component {}",
+      "React.component(App)",
+      "new Component(App)"
+    ],
+    "answer": "function App() { return <h1>Hello</h1>; }"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which hook is used to handle state in functional components?",
+    "options": [
+      "useEffect()",
+      "useState()",
+      "useContext()",
+      "useRef()"
+    ],
+    "answer": "useState()"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What does the `useEffect` hook do?",
+    "options": [
+      "Handles form input",
+      "Performs side effects in components",
+      "Manages global state",
+      "Returns a memoized function"
+    ],
+    "answer": "Performs side effects in components"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which prop is used to render a list in React?",
+    "options": [
+      "renderList",
+      "key",
+      "id",
+      "list"
+    ],
+    "answer": "key"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "Which of the following best describes props in React?",
+    "options": [
+      "Mutable data",
+      "Global state",
+      "Read-only data passed to components",
+      "Internal state of a component"
+    ],
+    "answer": "Read-only data passed to components"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "intermediate",
+    "type": "mcq",
+    "question": "What does the `key` prop do in React?",
+    "options": [
+      "Assigns an ID to the component",
+      "Helps React identify which items have changed",
+      "Triggers re-rendering",
+      "Used for styling"
+    ],
+    "answer": "Helps React identify which items have changed"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the purpose of React.memo?",
+    "options": [
+      "To memoize state",
+      "To prevent unnecessary re-rendering of a component",
+      "To handle form input",
+      "To create a custom hook"
+    ],
+    "answer": "To prevent unnecessary re-rendering of a component"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which hook allows access to context values in React?",
+    "options": [
+      "useReducer",
+      "useRef",
+      "useContext",
+      "useCallback"
+    ],
+    "answer": "useContext"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "What is the main use of the `useRef` hook?",
+    "options": [
+      "To manage side effects",
+      "To access the DOM directly",
+      "To update the component state",
+      "To manage global state"
+    ],
+    "answer": "To access the DOM directly"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which function is used to create a context in React?",
+    "options": [
+      "React.useContext()",
+      "createContext()",
+      "useContext()",
+      "ContextProvider()"
+    ],
+    "answer": "createContext()"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "How does React handle updates efficiently?",
+    "options": [
+      "By using the shadow DOM",
+      "By comparing the entire DOM",
+      "By using the virtual DOM",
+      "By refreshing the whole page"
+    ],
+    "answer": "By using the virtual DOM"
+  },
+  {
+    "domain": "Frontend Development",
+    "skill": "React",
+    "level": "advanced",
+    "type": "mcq",
+    "question": "Which lifecycle method is called after the component is rendered for the first time (in class components)?",
+    "options": [
+      "componentWillMount",
+      "componentDidMount",
+      "render",
+      "shouldComponentUpdate"
+    ],
+    "answer": "componentDidMount"
+  }
+]
