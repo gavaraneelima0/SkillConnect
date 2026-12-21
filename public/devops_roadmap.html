@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Engineer Roadmap | SkillConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --deep-blue: #0f172a;
+            --card-dark: #1e293b;
+            --light-text: #f8fafc;
+            --muted-text: #94a3b8;
+            --devops-primary: #8b5cf6;
+            --devops-secondary: #7c3aed;
+            --cloud-primary: #0ea5e9;
+            --automation-primary: #10b981;
+            --monitoring-primary: #f59e0b;
+            --accent: #a78bfa;
+            --success: #10b981;
+            --error: #ef4444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        body {
+            background-color: var(--deep-blue);
+            color: var(--light-text);
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(139, 92, 246, 0.3);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--devops-primary), var(--cloud-primary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .back-link {
+            color: var(--muted-text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--devops-primary);
+        }
+
+        /* Main Content */
+        .roadmap-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .roadmap-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .roadmap-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(to right, var(--devops-primary), var(--cloud-primary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .roadmap-subtitle {
+            color: var(--muted-text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Progress Meter */
+        .progress-section {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .progress-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .progress-percent {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--devops-primary);
+        }
+
+        .speedmeter {
+            width: 100%;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .speedmeter-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--devops-primary), var(--cloud-primary));
+            border-radius: 10px;
+            width: 0%;
+            transition: width 0.5s ease-out;
+        }
+
+        .motivation {
+            text-align: center;
+            font-style: italic;
+            color: var(--muted-text);
+            margin-top: 1rem;
+            min-height: 24px;
+        }
+
+        /* Levels */
+        .levels-container {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .level {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .level-header {
+            background: linear-gradient(90deg, rgba(139, 92, 246, 0.1), transparent);
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .level-header:hover {
+            background: linear-gradient(90deg, rgba(139, 92, 246, 0.2), transparent);
+        }
+
+        .level-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(139, 92, 246, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--devops-primary);
+            font-size: 1.25rem;
+        }
+
+        .level-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .level-content {
+            padding: 1.5rem;
+            display: none;
+        }
+
+        .level.active .level-content {
+            display: block;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s;
+        }
+
+        .skill-card.devops {
+            border-left: 4px solid var(--devops-primary);
+        }
+
+        .skill-card.cloud {
+            border-left: 4px solid var(--cloud-primary);
+        }
+
+        .skill-card.automation {
+            border-left: 4px solid var(--automation-primary);
+        }
+
+        .skill-card.monitoring {
+            border-left: 4px solid var(--monitoring-primary);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .skill-card.devops:hover {
+            border-color: var(--devops-primary);
+            box-shadow: 0 10px 20px rgba(139, 92, 246, 0.1);
+        }
+
+        .skill-card.cloud:hover {
+            border-color: var(--cloud-primary);
+            box-shadow: 0 10px 20px rgba(14, 165, 233, 0.1);
+        }
+
+        .skill-card.automation:hover {
+            border-color: var(--automation-primary);
+            box-shadow: 0 10px 20px rgba(16, 185, 129, 0.1);
+        }
+
+        .skill-card.monitoring:hover {
+            border-color: var(--monitoring-primary);
+            box-shadow: 0 10px 20px rgba(245, 158, 11, 0.1);
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .skill-score {
+            font-weight: 700;
+        }
+
+        .skill-card.devops .skill-score {
+            color: var(--devops-primary);
+        }
+
+        .skill-card.cloud .skill-score {
+            color: var(--cloud-primary);
+        }
+
+        .skill-card.automation .skill-score {
+            color: var(--automation-primary);
+        }
+
+        .skill-card.monitoring .skill-score {
+            color: var(--monitoring-primary);
+        }
+
+        .skill-progress {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .skill-progress-fill {
+            height: 100%;
+            width: 0%;
+        }
+
+        .skill-card.devops .skill-progress-fill {
+            background: linear-gradient(90deg, var(--devops-primary), var(--accent));
+        }
+
+        .skill-card.cloud .skill-progress-fill {
+            background: linear-gradient(90deg, var(--cloud-primary), #7dd3fc);
+        }
+
+        .skill-card.automation .skill-progress-fill {
+            background: linear-gradient(90deg, var(--automation-primary), #34d399);
+        }
+
+        .skill-card.monitoring .skill-progress-fill {
+            background: linear-gradient(90deg, var(--monitoring-primary), #fbbf24);
+        }
+
+        .take-test {
+            background: rgba(139, 92, 246, 0.1);
+            color: var(--devops-primary);
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: block;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .skill-card.devops .take-test {
+            background: rgba(139, 92, 246, 0.1);
+            color: var(--devops-primary);
+        }
+
+        .skill-card.cloud .take-test {
+            background: rgba(14, 165, 233, 0.1);
+            color: var(--cloud-primary);
+        }
+
+        .skill-card.automation .take-test {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--automation-primary);
+        }
+
+        .skill-card.monitoring .take-test {
+            background: rgba(245, 158, 11, 0.1);
+            color: var(--monitoring-primary);
+        }
+
+        .take-test:hover {
+            opacity: 0.8;
+        }
+
+        /* Courses Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 600px;
+            padding: 2rem;
+            border: 1px solid var(--devops-primary);
+            position: relative;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: var(--muted-text);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--devops-primary);
+        }
+
+        .course-list {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .course-item {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            border-left: 3px solid var(--devops-primary);
+        }
+
+        .course-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .course-platform {
+            color: var(--muted-text);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .course-link {
+            display: inline-block;
+            margin-top: 0.5rem;
+            color: var(--devops-primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: opacity 0.2s;
+        }
+
+        .course-link:hover {
+            opacity: 0.8;
+        }
+
+        /* Test Modal */
+        .test-modal {
+            display: none;
+            /* Same as courses modal */
+        }
+
+        .test-content {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 600px;
+            padding: 2rem;
+            border: 1px solid var(--devops-primary);
+        }
+
+        .test-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--devops-primary);
+        }
+
+        .test-question {
+            margin-bottom: 1.5rem;
+        }
+
+        .test-options {
+            display: grid;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .test-option {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            padding: 0.75rem 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .test-option:hover {
+            background: rgba(139, 92, 246, 0.1);
+            border-color: var(--devops-primary);
+        }
+
+        .test-option.selected {
+            background: rgba(139, 92, 246, 0.2);
+            border-color: var(--devops-primary);
+        }
+
+        .test-navigation {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .test-btn {
+            background: var(--devops-primary);
+            color: var(--deep-blue);
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .test-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .roadmap-container {
+                padding: 1.5rem;
+            }
+            
+            .roadmap-title {
+                font-size: 2rem;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar {
+                padding: 1rem;
+            }
+            
+            .roadmap-header {
+                margin-bottom: 2rem;
+            }
+            
+            .progress-section {
+                padding: 1.5rem;
+            }
+            
+            .level-header {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-server"></i>
+            <span>SkillConnect</span>
+        </div>
+        <a href="learner_dashboard.html" class="back-link">
+            <i class="fas fa-arrow-left"></i>
+            <span>Back to Dashboard</span>
+        </a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="roadmap-container">
+        <div class="roadmap-header">
+            <h1 class="roadmap-title">DevOps Engineer Roadmap</h1>
+            <p class="roadmap-subtitle">Master the tools and practices needed to become a professional DevOps engineer through this structured learning path</p>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <div class="progress-header">
+                <h2 class="progress-title">Your DevOps Mastery</h2>
+                <div class="progress-percent" id="overallProgress">0%</div>
+            </div>
+            <div class="speedmeter">
+                <div class="speedmeter-fill" id="speedmeterFill"></div>
+            </div>
+            <div class="motivation" id="motivationText">Take your first test to begin your journey!</div>
+        </div>
+
+        <!-- Levels -->
+        <div class="levels-container">
+            <!-- Foundation Level -->
+            <div class="level active" id="foundationLevel">
+                <div class="level-header" onclick="toggleLevel('foundationLevel')">
+                    <div class="level-icon">1</div>
+                    <h3 class="level-title">Foundation Level</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Linux Fundamentals -->
+                        <div class="skill-card devops" onclick="showCourses('linux')">
+                            <div class="skill-header">
+                                <div class="skill-name">Linux Fundamentals</div>
+                                <div class="skill-score" id="linuxScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="linuxProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('linux'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Git & Version Control -->
+                        <div class="skill-card devops" onclick="showCourses('git')">
+                            <div class="skill-header">
+                                <div class="skill-name">Git & Version Control</div>
+                                <div class="skill-score" id="gitScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="gitProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('git'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Networking Basics -->
+                        <div class="skill-card devops" onclick="showCourses('networking')">
+                            <div class="skill-header">
+                                <div class="skill-name">Networking Basics</div>
+                                <div class="skill-score" id="networkingScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="networkingProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('networking'); event.stopPropagation();">Take Test</button>
+                        </div>
+
+                        <!-- Scripting (Bash/Python) -->
+                        <div class="skill-card automation" onclick="showCourses('scripting')">
+                            <div class="skill-header">
+                                <div class="skill-name">Scripting (Bash/Python)</div>
+                                <div class="skill-score" id="scriptingScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="scriptingProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('scripting'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CI/CD & Automation -->
+            <div class="level" id="automationLevel">
+                <div class="level-header" onclick="toggleLevel('automationLevel')">
+                    <div class="level-icon">2</div>
+                    <h3 class="level-title">CI/CD & Automation</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- CI/CD Pipelines -->
+                        <div class="skill-card automation" onclick="showCourses('ci-cd')">
+                            <div class="skill-header">
+                                <div class="skill-name">CI/CD Pipelines</div>
+                                <div class="skill-score" id="ciScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="ciProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('ci-cd'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Jenkins -->
+                        <div class="skill-card automation" onclick="showCourses('jenkins')">
+                            <div class="skill-header">
+                                <div class="skill-name">Jenkins</div>
+                                <div class="skill-score" id="jenkinsScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="jenkinsProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('jenkins'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- GitHub Actions -->
+                        <div class="skill-card automation" onclick="showCourses('github-actions')">
+                            <div class="skill-header">
+                                <div class="skill-name">GitHub Actions</div>
+                                <div class="skill-score" id="githubActionsScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="githubActionsProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('github-actions'); event.stopPropagation();">Take Test</button>
+                        </div>
+
+                        <!-- Infrastructure as Code -->
+                        <div class="skill-card automation" onclick="showCourses('iac')">
+                            <div class="skill-header">
+                                <div class="skill-name">Infrastructure as Code</div>
+                                <div class="skill-score" id="iacScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="iacProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('iac'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Containerization & Orchestration -->
+            <div class="level" id="containerLevel">
+                <div class="level-header" onclick="toggleLevel('containerLevel')">
+                    <div class="level-icon">3</div>
+                    <h3 class="level-title">Containerization & Orchestration</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Docker -->
+                        <div class="skill-card devops" onclick="showCourses('docker')">
+                            <div class="skill-header">
+                                <div class="skill-name">Docker</div>
+                                <div class="skill-score" id="dockerScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="dockerProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('docker'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Kubernetes -->
+                        <div class="skill-card devops" onclick="showCourses('kubernetes')">
+                            <div class="skill-header">
+                                <div class="skill-name">Kubernetes</div>
+                                <div class="skill-score" id="kubernetesScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="kubernetesProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('kubernetes'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Helm -->
+                        <div class="skill-card devops" onclick="showCourses('helm')">
+                            <div class="skill-header">
+                                <div class="skill-name">Helm</div>
+                                <div class="skill-score" id="helmScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="helmProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('helm'); event.stopPropagation();">Take Test</button>
+                        </div>
+
+                        <!-- Terraform -->
+                        <div class="skill-card automation" onclick="showCourses('terraform')">
+                            <div class="skill-header">
+                                <div class="skill-name">Terraform</div>
+                                <div class="skill-score" id="terraformScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="terraformProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('terraform'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cloud Platforms -->
+            <div class="level" id="cloudLevel">
+                <div class="level-header" onclick="toggleLevel('cloudLevel')">
+                    <div class="level-icon">4</div>
+                    <h3 class="level-title">Cloud Platforms</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- AWS -->
+                        <div class="skill-card cloud" onclick="showCourses('aws')">
+                            <div class="skill-header">
+                                <div class="skill-name">AWS</div>
+                                <div class="skill-score" id="awsScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="awsProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('aws'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Azure -->
+                        <div class="skill-card cloud" onclick="showCourses('azure')">
+                            <div class="skill-header">
+                                <div class="skill-name">Azure</div>
+                                <div class="skill-score" id="azureScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="azureProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('azure'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- GCP -->
+                        <div class="skill-card cloud" onclick="showCourses('gcp')">
+                            <div class="skill-header">
+                                <div class="skill-name">Google Cloud</div>
+                                <div class="skill-score" id="gcpScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="gcpProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('gcp'); event.stopPropagation();">Take Test</button>
+                        </div>
+
+                        <!-- Serverless -->
+                        <div class="skill-card cloud" onclick="showCourses('serverless')">
+                            <div class="skill-header">
+                                <div class="skill-name">Serverless</div>
+                                <div class="skill-score" id="serverlessScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="serverlessProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('serverless'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Monitoring & Security -->
+            <div class="level" id="monitoringLevel">
+                <div class="level-header" onclick="toggleLevel('monitoringLevel')">
+                    <div class="level-icon">5</div>
+                    <h3 class="level-title">Monitoring & Security</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Prometheus & Grafana -->
+                        <div class="skill-card monitoring" onclick="showCourses('monitoring')">
+                            <div class="skill-header">
+                                <div class="skill-name">Prometheus & Grafana</div>
+                                <div class="skill-score" id="monitoringScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="monitoringProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('monitoring'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- ELK Stack -->
+                        <div class="skill-card monitoring" onclick="showCourses('elk')">
+                            <div class="skill-header">
+                                <div class="skill-name">ELK Stack</div>
+                                <div class="skill-score" id="elkScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="elkProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('elk'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Security Best Practices -->
+                        <div class="skill-card monitoring" onclick="showCourses('security')">
+                            <div class="skill-header">
+                                <div class="skill-name">Security Best Practices</div>
+                                <div class="skill-score" id="securityScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="securityProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('security'); event.stopPropagation();">Take Test</button>
+                        </div>
+
+                        <!-- Incident Management -->
+                        <div class="skill-card monitoring" onclick="showCourses('incident')">
+                            <div class="skill-header">
+                                <div class="skill-name">Incident Management</div>
+                                <div class="skill-score" id="incidentScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="incidentProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('incident'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Courses Modal -->
+    <div class="modal" id="coursesModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('coursesModal')">&times;</button>
+            <h3 class="modal-title" id="coursesModalTitle">Recommended Courses</h3>
+            <div class="course-list" id="courseList">
+                <!-- Courses will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Test Modal -->
+    <div class="modal" id="testModal">
+        <div class="test-content">
+            <button class="modal-close" onclick="closeModal('testModal')">&times;</button>
+            <h3 class="test-title" id="testTitle">Linux Test</h3>
+            <div id="testContainer">
+                <!-- Test content will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+         document.addEventListener('DOMContentLoaded', () => {
+  const email = sessionStorage.getItem("learnerEmail");
+
+  if (!email) {
+    alert('Please log in first.');
+    window.location.href = 'learner_login.html';
+    return;
+  }
+});
+        // Data for courses and tests
+        const coursesData = {
+            'linux': [
+                { title: 'Linux for Beginners', platform: 'YouTube', link: 'https://youtube.com/linux-for-beginners' },
+                { title: 'Linux Command Line Basics', platform: 'Udemy (Free)', link: 'https://udemy.com/linux-command-line' },
+                { title: 'Linux Administration Bootcamp', platform: 'Pluralsight', link: 'https://pluralsight.com/linux-admin' }
+            ],
+            'git': [
+                { title: 'Git & GitHub Crash Course', platform: 'YouTube', link: 'https://youtube.com/git-crash-course' },
+                { title: 'Version Control with Git', platform: 'Udacity (Free)', link: 'https://udacity.com/git-course' },
+                { title: 'Git Complete: The definitive guide', platform: 'Udemy (Free)', link: 'https://udemy.com/git-complete' }
+            ],
+            'networking': [
+                { title: 'Networking Fundamentals', platform: 'YouTube', link: 'https://youtube.com/networking-fundamentals' },
+                { title: 'Computer Networking Course', platform: 'freeCodeCamp', link: 'https://freecodecamp.org/networking-course' },
+                { title: 'Introduction to Networking', platform: 'Coursera', link: 'https://coursera.org/networking-intro' }
+            ],
+            'scripting': [
+                { title: 'Bash Scripting Crash Course', platform: 'YouTube', link: 'https://youtube.com/bash-scripting' },
+                { title: 'Python for DevOps', platform: 'Udemy (Free)', link: 'https://udemy.com/python-for-devops' },
+                { title: 'Automation with Shell Scripting', platform: 'Pluralsight', link: 'https://pluralsight.com/shell-scripting' }
+            ],
+            'ci-cd': [
+                { title: 'CI/CD Pipeline Tutorial', platform: 'YouTube', link: 'https://youtube.com/ci-cd-tutorial' },
+                { title: 'GitHub Actions Crash Course', platform: 'freeCodeCamp', link: 'https://freecodecamp.org/github-actions' },
+                { title: 'Jenkins for Developers', platform: 'Udemy (Free)', link: 'https://udemy.com/jenkins-for-developers' }
+            ],
+            'jenkins': [
+                { title: 'Jenkins Tutorial for Beginners', platform: 'YouTube', link: 'https://youtube.com/jenkins-tutorial' },
+                { title: 'Mastering Jenkins', platform: 'Udemy (Free)', link: 'https://udemy.com/mastering-jenkins' },
+                { title: 'Jenkins: The Definitive Guide', platform: 'Pluralsight', link: 'https://pluralsight.com/jenkins-guide' }
+            ],
+            'github-actions': [
+                { title: 'GitHub Actions Tutorial', platform: 'YouTube', link: 'https://youtube.com/github-actions' },
+                { title: 'GitHub Actions: Complete Guide', platform: 'Udemy (Free)', link: 'https://udemy.com/github-actions' },
+                { title: 'Automating with GitHub Actions', platform: 'Pluralsight', link: 'https://pluralsight.com/github-actions' }
+            ],
+            'iac': [
+                { title: 'Infrastructure as Code Explained', platform: 'YouTube', link: 'https://youtube.com/iac-explained' },
+                { title: 'Terraform for Beginners', platform: 'freeCodeCamp', link: 'https://freecodecamp.org/terraform' },
+                { title: 'Infrastructure as Code Fundamentals', platform: 'Pluralsight', link: 'https://pluralsight.com/iac-fundamentals' }
+            ],
+            'docker': [
+                { title: 'Docker for Beginners', platform: 'YouTube', link: 'https://youtube.com/docker-for-beginners' },
+                { title: 'Docker Mastery', platform: 'Udemy (Free)', link: 'https://udemy.com/docker-mastery' },
+                { title: 'Getting Started with Docker', platform: 'Pluralsight', link: 'https://pluralsight.com/docker-getting-started' }
+            ],
+            'kubernetes': [
+                { title: 'Kubernetes Crash Course', platform: 'YouTube', link: 'https://youtube.com/kubernetes-crash-course' },
+                { title: 'Kubernetes for Absolute Beginners', platform: 'Udemy (Free)', link: 'https://udemy.com/kubernetes-beginners' },
+                { title: 'Certified Kubernetes Administrator', platform: 'Linux Foundation', link: 'https://training.linuxfoundation.org/cka' }
+            ],
+            'helm': [
+                { title: 'Helm Tutorial for Beginners', platform: 'YouTube', link: 'https://youtube.com/helm-tutorial' },
+                { title: 'Helm: The Complete Guide', platform: 'Udemy (Free)', link: 'https://udemy.com/helm-complete' },
+                { title: 'Managing Kubernetes with Helm', platform: 'Pluralsight', link: 'https://pluralsight.com/kubernetes-helm' }
+            ],
+            'terraform': [
+                { title: 'Terraform Crash Course', platform: 'YouTube', link: 'https://youtube.com/terraform-crash-course' },
+                { title: 'HashiCorp Certified: Terraform Associate', platform: 'Udemy (Free)', link: 'https://udemy.com/terraform-certified' },
+                { title: 'Infrastructure Automation with Terraform', platform: 'Pluralsight', link: 'https://pluralsight.com/terraform-automation' }
+            ],
+            'aws': [
+                { title: 'AWS for Beginners', platform: 'YouTube', link: 'https://youtube.com/aws-for-beginners' },
+                { title: 'AWS Certified DevOps Engineer', platform: 'Udemy (Free)', link: 'https://udemy.com/aws-devops' },
+                { title: 'AWS Fundamentals', platform: 'AWS Training', link: 'https://aws.amazon.com/training' }
+            ],
+            'azure': [
+                { title: 'Azure DevOps Tutorial', platform: 'YouTube', link: 'https://youtube.com/azure-devops' },
+                { title: 'Microsoft Certified: Azure DevOps Engineer', platform: 'Microsoft Learn', link: 'https://learn.microsoft.com/azure-devops' },
+                { title: 'Azure Administration Guide', platform: 'Pluralsight', link: 'https://pluralsight.com/azure-admin' }
+            ],
+            'gcp': [
+                { title: 'Google Cloud for DevOps', platform: 'YouTube', link: 'https://youtube.com/gcp-devops' },
+                { title: 'Google Cloud Professional DevOps Engineer', platform: 'Coursera', link: 'https://coursera.org/gcp-devops' },
+                { title: 'GCP Fundamentals', platform: 'Google Cloud Training', link: 'https://cloud.google.com/training' }
+            ],
+            'serverless': [
+                { title: 'Serverless Computing Explained', platform: 'YouTube', link: 'https://youtube.com/serverless-explained' },
+                { title: 'Serverless Framework Crash Course', platform: 'freeCodeCamp', link: 'https://freecodecamp.org/serverless' },
+                { title: 'Building Serverless Applications', platform: 'Pluralsight', link: 'https://pluralsight.com/serverless-apps' }
+            ],
+            'monitoring': [
+                { title: 'Prometheus & Grafana Tutorial', platform: 'YouTube', link: 'https://youtube.com/prometheus-grafana' },
+                { title: 'Monitoring with Prometheus', platform: 'Udemy (Free)', link: 'https://udemy.com/prometheus-monitoring' },
+                { title: 'Observability in DevOps', platform: 'Pluralsight', link: 'https://pluralsight.com/devops-observability' }
+            ],
+            'elk': [
+                { title: 'ELK Stack Tutorial', platform: 'YouTube', link: 'https://youtube.com/elk-stack' },
+                { title: 'Elasticsearch Complete Guide', platform: 'Udemy (Free)', link: 'https://udemy.com/elasticsearch-guide' },
+                { title: 'Log Management with ELK', platform: 'Pluralsight', link: 'https://pluralsight.com/elk-logging' }
+            ],
+            'security': [
+                { title: 'DevSecOps Fundamentals', platform: 'YouTube', link: 'https://youtube.com/devsecops' },
+                { title: 'Security in DevOps', platform: 'Udemy (Free)', link: 'https://udemy.com/devops-security' },
+                { title: 'Implementing Security in CI/CD', platform: 'Pluralsight', link: 'https://pluralsight.com/ci-cd-security' }
+            ],
+            'incident': [
+                { title: 'Incident Management Best Practices', platform: 'YouTube', link: 'https://youtube.com/incident-management' },
+                { title: 'SRE Fundamentals', platform: 'Coursera', link: 'https://coursera.org/sre-fundamentals' },
+                { title: 'Managing Production Incidents', platform: 'Pluralsight', link: 'https://pluralsight.com/production-incidents' }
+            ]
+        };
+
+
+        // Local storage functions
+        function getScores() {
+            const scores = localStorage.getItem('devopsScores');
+            return scores ? JSON.parse(scores) : {};
+        }
+
+        function saveScores(scores) {
+            localStorage.setItem('devopsScores', JSON.stringify(scores));
+        }
+
+        // Update progress displays
+        function updateProgress() {
+            const scores = getScores();
+            let totalScore = 0;
+            let skillCount = 0;
+            
+            // Update each skill's progress
+            for (const skill in scores) {
+                const score = scores[skill];
+                document.getElementById(`${skill}Score`).textContent = `${score}%`;
+                document.getElementById(`${skill}Progress`).style.width = `${score}%`;
+                totalScore += score;
+                skillCount++;
+            }
+            
+            // Calculate and update overall progress
+            const overallScore = skillCount > 0 ? Math.round(totalScore / skillCount) : 0;
+            document.getElementById('overallProgress').textContent = `${overallScore}%`;
+            document.getElementById('speedmeterFill').style.width = `${overallScore}%`;
+            
+            // Update motivation text
+            updateMotivation(overallScore);
+        }
+
+        // Update motivation text based on score
+        function updateMotivation(score) {
+            const motivationText = document.getElementById('motivationText');
+            let text = '';
+            
+            if (score === 0) {
+                text = "Take your first test to begin your journey!";
+            } else if (score < 30) {
+                text = "You're off to a good start! Keep learning and practicing.";
+            } else if (score < 60) {
+                text = "Great progress! You're on your way to becoming a DevOps pro.";
+            } else if (score < 80) {
+                text = "Impressive work! You've mastered many key concepts.";
+            } else {
+                text = "Amazing! You're becoming a DevOps expert. Keep it up!";
+            }
+            
+            motivationText.textContent = text;
+        }
+
+        // Toggle level visibility
+        function toggleLevel(levelId) {
+            const level = document.getElementById(levelId);
+            level.classList.toggle('active');
+        }
+
+        // Show courses modal
+        function showCourses(skill) {
+            const modal = document.getElementById('coursesModal');
+            const title = document.getElementById('coursesModalTitle');
+            const courseList = document.getElementById('courseList');
+            
+            // Set title
+            const skillName = document.querySelector(`.skill-card[onclick="showCourses('${skill}')"] .skill-name`).textContent;
+            title.textContent = `Top Courses for ${skillName}`;
+            
+            // Clear previous courses
+            courseList.innerHTML = '';
+            
+            // Add courses to modal
+            coursesData[skill].forEach(course => {
+                const courseItem = document.createElement('div');
+                courseItem.className = 'course-item';
+                courseItem.innerHTML = `
+                    <h4 class="course-title">${course.title}</h4>
+                    <div class="course-platform">
+                        <i class="fas fa-laptop"></i>
+                        <span>${course.platform}</span>
+                    </div>
+                    <a href="${course.link}" target="_blank" class="course-link">
+                        View Course <i class="fas fa-external-link-alt"></i>
+                    </a>
+                `;
+                courseList.appendChild(courseItem);
+            });
+            
+            // Show modal
+            modal.style.display = 'flex';
+        }
+
+        // Start test
+        async function startTest(skill) {
+    const modal = document.getElementById('testModal');
+    const testTitle = document.getElementById('testTitle');
+    const testContainer = document.getElementById('testContainer');
+    const domain = "Web Development";
+    const email = sessionStorage.getItem("learnerEmail");
+    testTitle.textContent = `${skill} Test`;
+    testContainer.innerHTML = "Loading questions...";
+
+    const res = await fetch(`/api/questions?domain=${domain}&skill=${skill}&email=${email}`);
+    const questions = await res.json();
+
+    if (!Array.isArray(questions) || questions.length === 0) {
+        testContainer.innerHTML = "No questions available for this skill.";
+        return;
+    }
+
+    let currentQuestion = 0;
+    const selectedAnswers = new Array(questions.length).fill(null);
+
+    function displayQuestion(index) {
+        const question = questions[index];
+        testContainer.innerHTML = '';
+
+        const questionEl = document.createElement('div');
+        questionEl.className = 'test-question';
+        questionEl.textContent = question.question;
+        testContainer.appendChild(questionEl);
+
+        const optionsEl = document.createElement('div');
+        optionsEl.className = 'test-options';
+
+        if (question.type === 'fill-blank') {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.className = 'test-option';
+            input.placeholder = 'Type your answer here...';
+            input.value = selectedAnswers[index] || '';
+            input.addEventListener('input', () => selectedAnswers[index] = input.value.trim());
+            optionsEl.appendChild(input);
+        } else {
+            question.options.forEach((option, i) => {
+                const optionEl = document.createElement('div');
+                optionEl.className = 'test-option';
+                optionEl.textContent = option;
+                if (selectedAnswers[index] === i) optionEl.classList.add('selected');
+                optionEl.addEventListener('click', () => {
+                    selectedAnswers[index] = i;
+                    optionsEl.querySelectorAll('.test-option').forEach(el => el.classList.remove('selected'));
+                    optionEl.classList.add('selected');
+                });
+                optionsEl.appendChild(optionEl);
+            });
+        }
+
+        testContainer.appendChild(optionsEl);
+
+        const navEl = document.createElement('div');
+        navEl.className = 'test-navigation';
+
+        const prevBtn = document.createElement('button');
+        prevBtn.className = 'test-btn';
+        prevBtn.textContent = 'Previous';
+        prevBtn.disabled = index === 0;
+        prevBtn.addEventListener('click', () => displayQuestion(index - 1));
+
+        const nextBtn = document.createElement('button');
+        nextBtn.className = 'test-btn';
+        nextBtn.textContent = index === questions.length - 1 ? 'Submit' : 'Next';
+        nextBtn.addEventListener('click', async () => {
+            if (question.type !== 'fill-blank' && selectedAnswers[index] === null) {
+                alert('Please select an answer');
+                return;
+            }
+
+            if (index === questions.length - 1) {
+    let score = 0;
+    questions.forEach((q, i) => {
+        const correct = q.answer;
+        const userAnswer = selectedAnswers[i];
+
+        if (q.type === 'fill-blank') {
+            if (
+                typeof correct === 'string' &&
+                typeof userAnswer === 'string' &&
+                correct.toLowerCase().trim() === userAnswer.toLowerCase().trim()
+            ) {
+                score++;
+            }
+        } else if (Array.isArray(correct)) {
+            // For multi-select or checkbox-type answers
+            if (correct.includes(q.options[userAnswer])) {
+                score++;
+            }
+        } else {
+            // For single-choice MCQs
+            if (q.options[userAnswer] === correct) {
+                score++;
+            }
+        }
+    });
+
+
+
+                const percentage = Math.round((score / questions.length) * 100);
+                alert(`You scored ${percentage}% on the ${skill} test!`);
+                const scores = getScores();
+                scores[skill.toLowerCase()] = percentage;
+                saveScores(scores);
+                updateProgress();
+                closeModal('testModal');
+
+                await fetch('/api/test-submission', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        email,
+                        domain,
+                        skill,
+                        score,
+                        total: questions.length,
+                        answers: selectedAnswers,
+                        timestamp: new Date().toISOString()
+                    })
+                });
+
+                await fetch(`/api/learner/${email}/update-skill`, {
+  method: 'PUT',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ skill, domain, percentage, verified: percentage >=0 })
+});
+
+            } else {
+                displayQuestion(index + 1);
+            }
+        });
+
+        navEl.appendChild(prevBtn);
+        navEl.appendChild(nextBtn);
+        testContainer.appendChild(navEl);
+    }
+
+    displayQuestion(currentQuestion);
+    modal.style.display = 'flex';
+}
+
+
+        // Close modal
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            updateProgress();
+            
+            // Close modals when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target.classList.contains('modal')) {
+                    e.target.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

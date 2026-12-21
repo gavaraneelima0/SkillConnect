@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Learner Profile | SkillConnect</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --dark-bg: #0f172a;
+      --card-bg: #1e293b;
+      --text-light: #e2e8f0;
+      --text-muted: #94a3b8;
+      --primary-gradient: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+      --secondary-gradient: linear-gradient(135deg, #60a5fa 0%, #818cf8 100%);
+      --accent: #38bdf8;
+    }
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+   
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--dark-bg);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    .percentage-box {
+    display: inline-block;
+    min-width: 40px;
+    padding: 2px 6px;
+    background-color: #0f172a;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 14px;
+}
+
+    header {
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(10px);
+     
+      width: 100%;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+   
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      margin: 0 auto;
+    }
+   
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      background: var(--primary-gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+   
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+   
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+   
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+   
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--text-light);
+    }
+
+    .profile-container {
+      background-color: var(--card-bg);
+      max-width: 1250px;
+      margin: 6rem auto 2rem;
+      padding: 2rem;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .profile-header {
+      text-align: center;
+      position: relative;
+      margin-bottom: 2rem;
+    }
+
+    .settings-btn {
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-size: 1.25rem;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .settings-btn:hover {
+      transform: rotate(90deg);
+    }
+
+    .profile-pic-container {
+      margin: 1.5rem auto;
+      position: relative;
+      width: 120px;
+      height: 120px;
+    }
+
+    .profile-pic {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      box-shadow: 0 5px 20px rgba(56, 189, 248, 0.3);
+    }
+
+    .change-pic-btn {
+      position: absolute;
+      bottom: 5px;
+      right: 5px;
+      background: var(--primary-gradient);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s;
+    }
+
+    .change-pic-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 3px 10px rgba(59, 130, 246, 0.5);
+    }
+
+    .profile-section {
+      background-color: var(--dark-bg);
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: all 0.3s;
+    }
+
+    .profile-section:hover {
+      border-color: rgba(59, 130, 246, 0.3);
+    }
+
+    .profile-section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+      color: var(--text-light);
+      background: linear-gradient(to right, #a5b4fc, #38bdf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .item-content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.language-proficiency select {
+  pointer-events: auto;
+}
+.item-content {
+  flex: 1;
+}
+
+
+    ul.skills, ul.certifications, ul.languages, ul.education, ul.experience {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul.skills li, ul.certifications li, ul.languages li, ul.education li, ul.experience li {
+      background-color: var(--dark-bg);
+      margin: 0.75rem 0;
+      padding: 1rem;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      transition: all 0.3s;
+    }
+
+    ul.skills li:hover, ul.certifications li:hover, ul.languages li:hover,
+    ul.education li:hover, ul.experience li:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      border-color: rgba(59, 130, 246, 0.3);
+    }
+
+    .item-content {
+      flex-grow: 1;
+      color: var(--text-light);
+    }
+
+    .delete-btn {
+      background: none;
+      border: none;
+      color: #ff4081;
+      cursor: pointer;
+      margin-left: 1rem;
+      font-size: 1rem;
+      transition: all 0.3s;
+    }
+
+    .delete-btn:hover {
+      transform: scale(1.2);
+    }
+
+    .add-item-container {
+      display: flex;
+      margin-top: 1.5rem;
+      gap: 0.75rem;
+    }
+
+    .add-item-input {
+      flex-grow: 1;
+      background-color: var(--dark-bg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      color: var(--text-light);
+      font-family: 'Inter', sans-serif;
+      transition: all 0.3s;
+    }
+
+    .add-item-input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+    }
+
+    .add-item-btn {
+      background: var(--primary-gradient);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 0.75rem 1.5rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s;
+      white-space: nowrap;
+    }
+
+    .add-item-btn:hover {
+      background: var(--secondary-gradient);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(59, 130, 246, 0.3);
+    }
+
+    /* About Me Section */
+    .about-me {
+      background-color: var(--dark-bg);
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .about-me h3 {
+      display: flex;
+      align-items: center;
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: var(--text-light);
+    }
+
+    .about-me h3 i {
+      margin-right: 0.75rem;
+      color: var(--accent);
+    }
+
+    .about-me textarea {
+      width: 100%;
+      height: 120px;
+      background-color: var(--dark-bg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 1rem;
+      color: var(--text-light);
+      resize: none;
+      font-family: 'Inter', sans-serif;
+      transition: all 0.3s;
+    }
+
+    .about-me textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+    }
+
+    .about-buttons {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.75rem;
+    }
+    #aboutMeDisplay {
+  padding: 0.75rem 1rem;
+  font-size: 1.1rem;
+  color: var(--text-light);
+  background: none;
+  border: none;
+  text-align: center;
+  font-style: italic;
+  line-height: 1.6;
+  border-radius: 8px;
+}
+
+
+    .save-btn, .clear-btn, .edit-btn {
+      border: none;
+      border-radius: 8px;
+      padding: 0.75rem 1.5rem;
+      font-size: 0.9rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .save-btn {
+      background: var(--primary-gradient);
+      color: white;
+    }
+
+    .save-btn:hover {
+      background: var(--secondary-gradient);
+      transform: translateY(-2px);
+    }
+
+    .clear-btn {
+      background: #ff4081;
+      color: white;
+    }
+
+    .clear-btn:hover {
+      background: #e53935;
+      transform: translateY(-2px);
+    }
+
+    .edit-btn {
+      background: var(--primary-gradient);
+      color: white;
+      margin-top: 1rem;
+    }
+
+    .edit-btn:hover {
+      background: var(--secondary-gradient);
+      transform: translateY(-2px);
+    }
+
+    .bio-display {
+      background-color: var(--dark-bg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 1rem;
+      min-height: 120px;
+      white-space: pre-wrap;
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    /* Skill percentage */
+    .skill-percentage {
+      display: flex;
+      align-items: center;
+      margin-left: 1rem;
+    }
+
+    .skill-percentage span {
+      color: var(--text-muted);
+      margin-right: 0.5rem;
+    }
+
+    .skill-percentage input {
+      width: 60px;
+      background-color: var(--dark-bg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      padding: 0.5rem;
+      color: var(--text-light);
+      text-align: center;
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Certification styles */
+    .certification-details {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .certification-row {
+      display: flex;
+      margin-bottom: 0.75rem;
+      align-items: center;
+    }
+
+    .certification-label {
+      width: 120px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .certification-value {
+      flex-grow: 1;
+    }
+
+    .certificate-link {
+      color: var(--accent);
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .certificate-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Education form */
+    .education-form {
+      background-color: var(--dark-bg);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .education-form table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .education-form th, .education-form td {
+      padding: 0.75rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .education-form th {
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .education-form input {
+      width: 100%;
+      background-color: var(--dark-bg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      padding: 0.75rem;
+      color: var(--text-light);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .education-buttons {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 1rem;
+      gap: 0.75rem;
+    }
+
+    /* Language proficiency */
+    /* Remove border and style select to look like a button */
+select {
+    appearance: none; /* Removes default styling */
+    -webkit-appearance: none; /* For Safari */
+    -moz-appearance: none; /* For Firefox */
+    border: none;
+    background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%); /* Button color - change as needed */
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    outline: none;
+    transition: background-color 0.3s;
+}
+
+/* Add hover effect */
+select:hover {
+    background-color: #0069d9; /* Darker shade for hover */
+}
+
+/* Style the dropdown arrow */
+select {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 16px;
+    padding-right: 32px; /* Make space for the arrow */
+}
+
+/* Remove focus outline (optional) */
+select:focus {
+    box-shadow: 0 0 0 2px rgba(0,123,255,.25);
+}
+
+    /* Modals */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.8);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: blur(5px);
+    }
+
+    .modal-content {
+      background-color: var(--card-bg);
+      padding: 2rem;
+      border-radius: 16px;
+      width: 90%;
+      max-width: 500px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .modal-header h2 {
+      color: var(--text-light);
+      font-size: 1.5rem;
+      background: linear-gradient(to right, #a5b4fc, #38bdf8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .close-btn:hover {
+      color: #ff4081;
+      transform: rotate(90deg);
+    }
+
+    .settings-option {
+      margin-bottom: 1.5rem;
+    }
+
+    .settings-option label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .settings-option select {
+      width: 100%;
+      padding: 0.75rem;
+      background-color: var(--dark-bg);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      color: var(--text-light);
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Certificate preview modal */
+    .certificate-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.9);
+      z-index: 1001;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .certificate-modal-content {
+      max-width: 90%;
+      max-height: 90%;
+      position: relative;
+    }
+
+    .certificate-modal-content img {
+      max-width: 100%;
+      max-height: 90vh;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .close-certificate {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      color: white;
+      font-size: 2rem;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .close-certificate:hover {
+      color: #ff4081;
+      transform: scale(1.2);
+    }
+
+    /* View button */
+    .view-btn {
+      background: var(--primary-gradient);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 0.5rem 1rem;
+      margin-left: 1rem;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    .view-btn:hover {
+      background: var(--secondary-gradient);
+      transform: translateY(-2px);
+    }
+
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      .profile-container {
+        margin: 5rem auto 1rem;
+        padding: 1.5rem;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--card-bg);
+        padding: 1.5rem;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        gap: 1rem;
+      }
+     
+      .nav-links.active {
+        display: flex;
+      }
+     
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .profile-section {
+        padding: 1.25rem;
+      }
+
+      .certification-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      .certification-label {
+        width: 100%;
+      }
+
+      .education-form table {
+        display: block;
+        overflow-x: auto;
+      }
+
+      .modal-content {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">SkillConnect</div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="home.html" class="cta-button" style="padding: 0.5rem 1.5rem; font-weight: bold;">Log out</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="profile-container">
+    <div class="profile-header">
+      <button class="settings-btn" onclick="openSettings()" aria-label="Settings">
+        <i class="fas fa-cog"></i>
+      </button>
+      <h1 style="background: linear-gradient(to right, #e0e7ff, #a5b4fc); -webkit-background-clip: text; background-clip: text; color: transparent;">Learner Profile</h1>
+
+      <!-- Profile Picture -->
+      <div class="profile-pic-container">
+        <img id="profilePic" class="profile-pic" src="" alt="Profile Picture">
+        <button class="change-pic-btn" onclick="document.getElementById('profilePicInput').click()" aria-label="Change profile picture">
+          <i class="fas fa-camera"></i>
+        </button>
+        <input type="file" id="profilePicInput" accept="image/png, image/jpeg" style="display: none;" />
+      </div>
+
+     
+    <!-- About Me Section -->
+    
+    <div class="about-me">
+  <h3><i class="fas fa-user"></i> About Me</h3>
+
+  <p id="bioDisplay" style="display: block;">Your bio will appear here.</p>
+  <textarea id="bioTextarea" style="display: none;"></textarea>
+
+  <div class="about-buttons">
+    <button id="bioEditBtn" class="add-item-btn" onclick="toggleBioEditMode()">Edit</button>
+    <button id="bioSaveBtn" class="add-item-btn" onclick="editBio()" style="display: none;">Save</button>
+  </div>
+</div>
+
+
+
+
+    <!-- Skills Section -->
+    <div class="profile-section">
+      <h2><i class="fas fa-code"></i> Skills</h2>
+      <ul class="skills" id="skillsList">
+        <!-- Skills will be added dynamically here -->
+      </ul>
+      <div class="add-item-container">
+        <input type="text" class="add-item-input" id="newSkillInput" placeholder="Add a new skill">
+        <button class="add-item-btn" onclick="addSkill()"><i class="fas fa-plus"></i> Add</button>
+      </div>
+    </div>
+
+    <!-- Certifications Section -->
+    <div class="profile-section">
+      <h2><i class="fas fa-certificate"></i> Certifications</h2>
+      <ul class="certifications" id="certificationsList">
+        <!-- Certifications will be added dynamically here -->
+      </ul>
+      <div class="add-item-container">
+        <button class="add-item-btn" onclick="showCertificationForm()"><i class="fas fa-plus"></i> Add Certification</button>
+      </div>
+    </div>
+
+    <!-- Languages Section -->
+  <div class="profile-section">
+  <h2><i class="fas fa-language"></i> Languages</h2>
+  <ul class="languages" id="languagesList"></ul>
+
+  <div class="add-item-container">
+    <input type="text" class="add-item-input" id="newLanguageInput" placeholder="Add a new language">
+    <select class="button-select" id="languageProficiency">
+      <option value="beginner">Beginner</option>
+      <option value="intermediate">Intermediate</option>
+      <option value="advanced">Advanced</option>
+      <option value="native">Native</option>
+    </select>
+    <button class="add-item-btn" onclick="addLanguage()"><i class="fas fa-plus"></i> Add</button>
+  </div>
+</div>
+
+
+
+    <!-- Education Section -->
+    <div class="profile-section">
+      <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+      <ul class="education" id="educationList">
+        <!-- Education will be added dynamically here -->
+      </ul>
+      <div class="add-item-container">
+        <button class="add-item-btn" onclick="showEducationForm()"><i class="fas fa-plus"></i> Add Education</button>
+      </div>
+    </div>
+
+   <!-- Experience Section -->
+<div class="profile-section">
+  <h2><i class="fas fa-briefcase"></i> Experience</h2>
+  <ul class="experience" id="experienceList"></ul>
+  <div class="add-item-container">
+    <input type="text" class="add-item-input" id="newExperienceInput" placeholder="Add experience (e.g., Web Developer at ABC Corp)">
+    <button class="add-item-btn" onclick="addExperience()"><i class="fas fa-plus"></i> Add</button>
+  </div>
+</div>
+
+
+  <!-- Settings Modal -->
+  <div class="modal" id="settingsModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Profile Settings</h2>
+        <button class="close-btn" onclick="closeSettings()" aria-label="Close settings">&times;</button>
+      </div>
+      <div class="settings-option">
+        <label for="themeSelect">Color Theme</label>
+        <select id="themeSelect">
+          <option value="dark-blue">Dark Blue</option>
+          <option value="dark-purple">Dark Purple</option>
+          <option value="dark-green">Dark Green</option>
+        </select>
+      </div>
+      <div class="settings-option">
+        <label for="layoutSelect">Layout Style</label>
+        <select id="layoutSelect">
+          <option value="single-column">Single Column</option>
+          <option value="two-column">Two Column</option>
+        </select>
+      </div>
+      <div class="about-buttons">
+        <button class="save-btn" onclick="saveSettings()"><i class="fas fa-save"></i> Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certification Form Modal -->
+  <div class="modal" id="certificationModal">
+    <form id="certificateForm" enctype="multipart/form-data">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Add Certification</h2>
+        <button class="close-btn" type="button" onclick="closeCertificationForm()" aria-label="Close certification form">&times;</button>
+      </div>
+      <div class="certification-details">
+        <div class="certification-row">
+          <div class="certification-label">Title:</div>
+          <div class="certification-value">
+            <input type="text" id="certificationTitle" class="add-item-input" placeholder="Certification title" required>
+          </div>
+        </div>
+        <div class="certification-row">
+          <div class="certification-label">Issued by:</div>
+          <div class="certification-value">
+            <input type="text" id="certificationIssuer" class="add-item-input" placeholder="Issuing organization" required>
+          </div>
+        </div>
+        <div class="certification-row">
+          <div class="certification-label">Date:</div>
+          <div class="certification-value">
+            <input type="date" id="certificationDate" class="add-item-input">
+          </div>
+        </div>
+        <div class="certification-row">
+          <div class="certification-label">Certificate:</div>
+          <div class="certification-value">
+            <input type="file" id="certificateFileInput" accept="image/png, image/jpeg, application/pdf" style="display: none;">
+            <button class="add-item-btn" type="button" onclick="document.getElementById('certificateFileInput').click()"><i class="fas fa-upload"></i> Upload Certificate</button>
+            <span id="certificateFileName" style="margin-left: 10px;"></span>
+          </div>
+        </div>
+      </div>
+      <div class="about-buttons" style="margin-top: 20px;">
+        <button type="submit" class="save-btn"><i class="fas fa-save"></i> Save Certification</button>
+        <button type="button" class="clear-btn" onclick="closeCertificationForm()">Cancel</button>
+      </div>
+    </div>
+    </form>
+  </div>
+
+  <!-- Education Form Modal -->
+  <div class="modal" id="educationModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Add Education</h2>
+        <button class="close-btn" onclick="closeEducationForm()" aria-label="Close education form">&times;</button>
+      </div>
+      <div class="education-form">
+        <table>
+          <tr>
+            <th>Institute Name</th>
+            <th>Qualification</th>
+            <th>Year of Passing</th>
+            <th>Percentage/CGPA</th>
+          </tr>
+          <tr>
+            <td><input type="text" id="instituteName" placeholder="Institute name"></td>
+            <td><input type="text" id="qualification" placeholder="Degree/Diploma"></td>
+            <td><input type="text" id="yearOfPassing" placeholder="Year"></td>
+            <td><input type="text" id="grade" placeholder="Percentage or CGPA"></td>
+          </tr>
+        </table>
+        <div class="education-buttons">
+          <button class="save-btn" onclick="saveEducation()"><i class="fas fa-save"></i> Save Education</button>
+          <button class="clear-btn" onclick="closeEducationForm()">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate Preview Modal -->
+  <div class="certificate-modal" id="certificateModal">
+    <span class="close-certificate" onclick="closeCertificatePreview()" aria-label="Close certificate preview">&times;</span>
+    <div class="certificate-modal-content">
+      <img id="certificatePreview" src="" alt="Certificate Preview">
+    </div>
+  </div>
+
+  <script>
+    console.log("API Base URL:", window.location.origin);
+
+    // Assumes learnerEmail is already fetched from sessionStorage
+    let learnerEmail = sessionStorage.getItem("learnerEmail");
+    let learnerProfile = {}; // Centralized learner data
+    let bioTextarea, bioDisplay, editBioBtn, bioButtons;
+
+    document.addEventListener("DOMContentLoaded", () => {
+      // Define DOM elements inside the scope
+      bioTextarea = document.getElementById("bioTextarea");
+      bioDisplay = document.getElementById("bioDisplay");
+      editBioBtn = document.getElementById("editBioBtn");
+      bioButtons = document.getElementById("bioButtons");
+
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const navLinks = document.getElementById('navLinks');
+
+      mobileMenuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        const isExpanded = navLinks.classList.contains('active');
+        mobileMenuBtn.setAttribute('aria-expanded', isExpanded);
+        mobileMenuBtn.innerHTML = isExpanded ?
+          '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+      });
+
+    function toggleBioEditMode() {
+  const bioDisplay = document.getElementById('bioDisplay');
+  const bioTextarea = document.getElementById('bioTextarea');
+  const editBtn = document.getElementById('bioEditBtn');
+  const saveBtn = document.getElementById('bioSaveBtn');
+
+  if (!bioDisplay || !bioTextarea || !editBtn || !saveBtn) {
+    console.warn("Bio elements not found in DOM");
+    return;
+  }
+
+  const isEditing = bioTextarea.style.display === 'block';
+
+  if (isEditing) {
+    bioTextarea.style.display = 'none';
+    bioDisplay.style.display = 'block';
+    saveBtn.style.display = 'none';
+    editBtn.style.display = 'inline-block';
+  } else {
+    bioTextarea.style.display = 'block';
+    bioDisplay.style.display = 'none';
+    saveBtn.style.display = 'inline-block';
+    editBtn.style.display = 'none';
+    bioTextarea.value = learnerProfile.about || '';
+  }
+}window.toggleBioEditMode=toggleBioEditMode;
+
+
+
+      // ✅ Fix: now bioTextarea and bioDisplay are in scope
+      function saveBio() {
+  const display = document.getElementById("aboutMeDisplay");
+  const input = document.getElementById("aboutMeInput");
+  const saveBtn = document.getElementById("saveBioBtn");
+  const editBtn = document.getElementById("editBioBtn");
+
+  if (!display || !input || !saveBtn || !editBtn) {
+    console.error("Bio elements not found in DOM");
+    return;
+  }
+
+  const newBio = input.value.trim();
+  display.textContent = newBio;
+  learnerProfile.about = newBio; // Optional: update your local object
+  saveProfile(); // Your existing function
+
+  input.style.display = "none";
+  display.style.display = "block";
+  editBtn.style.display = "inline-block";
+  saveBtn.style.display = "none";
+}
+    window.saveBio = saveBio;
+
+      // Hook the save button (assuming it has id="saveBioBtn")
+      document.getElementById("saveBioBtn")?.addEventListener("click", saveBio);
+      document.getElementById("editBioBtn")?.addEventListener("click", () => toggleBioEditMode(true));
+     
+      // Profile picture upload
+     
+
+      // Certificate file input
+      document.getElementById("certificateFileInput")?.addEventListener("change", function() {
+        const fileName = this.files[0]?.name || "No file selected";
+        document.getElementById("certificateFileName").textContent = fileName;
+      });
+
+      init(); // Load learner data
+    });
+// Fetch and initialize
+async function init() {
+  if (!learnerEmail) {
+    alert("Please log in.");
+    window.location.href = "learner_login.html";
+    return;
+  }
+
+      try {
+        const res = await fetch(`/api/learner/${learnerEmail}`);
+        learnerProfile = await res.json();
+        learnerProfile.certs = learnerProfile.certs || [];
+
+        // Populate bio
+        if (learnerProfile.about) {
+          bioTextarea.value = learnerProfile.about;
+          bioDisplay.textContent = learnerProfile.about;
+          toggleBioEditMode(false);
+        }
+
+        // After fetching learnerProfile
+        if (learnerProfile.profilePicUrl) {
+          document.getElementById('profilePic').src = learnerProfile.profilePicUrl;
+        } else {
+          document.getElementById('profilePic').src = "learner.png"; // fallback local image
+        }
+
+        // Calculate and display profile completion
+        updateProfileCompletion();
+
+        // Populate skills
+        if (Array.isArray(learnerProfile.skills)) {
+    const list = document.getElementById('skillsList');
+    list.innerHTML = "";
+    learnerProfile.skills.forEach((skill, idx) => {
+        const item = document.createElement('li');
+        item.innerHTML = `
+            <div class="item-content" contenteditable="true" onblur="updateSkill(${idx}, this.textContent)">${skill.name}</div>
+            <div class="skill-percentage">
+                <span class="percentage-box">${skill.percentage || 0}%</span>
+            </div>
+            <button class="delete-btn" onclick="deleteSkill(${idx})"><i class="fas fa-times"></i></button>
+        `;
+        list.appendChild(item);
+    });
+}
+
+        // Populate education
+        if (Array.isArray(learnerProfile.education)) {
+          const list = document.getElementById('educationList');
+          list.innerHTML = "";
+          learnerProfile.education.forEach((entry, idx) => {
+            const item = document.createElement('li');
+            item.innerHTML = `
+              <div class="item-content">
+                <strong>${entry.level}</strong> at ${entry.institute} (${entry.yearPassing}) - ${entry.percentage}
+              </div>
+              <button class="delete-btn" onclick="deleteEducation(${idx})"><i class="fas fa-times"></i></button>
+            `;
+            list.appendChild(item);
+          });
+        }
+
+        // Populate certifications
+        if (Array.isArray(learnerProfile.certs)) {
+          const list = document.getElementById('certificationsList');
+          list.innerHTML = "";
+          learnerProfile.certs.forEach((cert, idx) => {
+            const item = document.createElement('li');
+            item.innerHTML = `
+              <div class="item-content">
+                <strong>${cert.title}</strong> by ${cert.issuer} (${new Date(cert.date).toLocaleDateString()})
+                <button class="view-btn" onclick="previewCertificate('${cert.file}')">
+                  <i class="fas fa-eye"></i> View
+                </button>
+              </div>
+              <button class="delete-btn" onclick="deleteCertificate(${idx})"><i class="fas fa-times"></i></button>
+            `;
+            list.appendChild(item);
+          });
+        }
+
+        // Populate languages
+      if (Array.isArray(learnerProfile.languages)) {
+  // Fix: ensure all entries have a `level`
+  learnerProfile.languages = learnerProfile.languages.map(lang => {
+    if (!lang.proficiency) {
+      lang.proficiency = "Unknown"; // Or default: beginner/intermediate
+    }
+    return lang;
+  });
+
+  console.log("Rendering languages:", learnerProfile.languages); // Updated array with levels
+
+  const list = document.getElementById('languagesList');
+  list.innerHTML = "";
+  learnerProfile.languages.forEach((lang, idx) => {
+    const item = document.createElement('li');
+    item.innerHTML = `
+     <div class="item-content-wrapper">
+  <div class="item-content" contenteditable="true" onblur="updateLanguage(${idx}, this.textContent)">
+    ${lang.name}
+  </div>
+  <div class="language-proficiency">
+    <span class="proficiency-box">${lang.proficiency}</span>
+  </div>
+</div>
+
+      <button class="delete-btn" onclick="deleteLanguage(${idx})"><i class="fas fa-times"></i></button>
+    `;
+    list.appendChild(item);
+  });
+        }
+
+        // Populate experience
+        if (Array.isArray(learnerProfile.work)) {
+          const list = document.getElementById('experienceList');
+          list.innerHTML = "";
+          learnerProfile.work.forEach((exp, idx) => {
+            const item = document.createElement('li');
+            item.innerHTML = `
+              <div class="item-content">${exp}</div>
+              <button class="delete-btn" onclick="deleteItem('experienceList', ${idx})"><i class="fas fa-times"></i></button>
+            `;
+            list.appendChild(item);
+          });
+        }
+      } catch (err) {
+        console.error("Failed to load learner profile:", err);
+      }
+    
+      function renderList(listId) {
+  const list = document.getElementById(listId);
+  if (!list) return;
+
+  list.innerHTML = '';
+  const items = learnerProfile[listId] || [];
+
+  items.forEach((item, index) => {
+    const li = document.createElement('li');
+    li.innerHTML = `
+      <div class="item-content">${item}</div>
+      <button class="delete-btn" onclick="deleteItem('${listId}', ${index})">
+        <i class="fas fa-times"></i>
+      </button>
+    `;
+    list.appendChild(li);
+  });
+  function renderExperience() {
+  const list = document.getElementById('experienceList');
+  list.innerHTML = "";
+  if (Array.isArray(learnerProfile.work)) {
+    learnerProfile.work.forEach((exp, idx) => {
+      const item = document.createElement('li');
+      item.innerHTML = `
+        <div class="item-content">${exp}</div>
+        <button class="delete-btn" onclick="deleteExperience(${idx})"><i class="fas fa-times"></i></button>
+      `;
+      list.appendChild(item);
+    });
+    
+  }
+  renderExperience();
+
+}
+
+}
+
+    // Calculate profile completion percentage
+    function updateProfileCompletion() {
+      let completedFields = 0;
+      const totalFields = 7; // Adjust based on your fields
+     
+      if (learnerProfile.about) completedFields++;
+      if (learnerProfile.profilePicUrl) completedFields++;
+      if (learnerProfile.skills?.length) completedFields++;
+      if (learnerProfile.certs?.length) completedFields++;
+      if (learnerProfile.languages?.length) completedFields++;
+      if (learnerProfile.education?.length) completedFields++;
+      if (learnerProfile.work?.length) completedFields++;
+     
+    }
+
+    // --- 👤 Profile Picture Upload ---
+    function changeProfilePic(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+
+  reader.onload = async function (e) {
+    const base64String = e.target.result;  // ✅ Define it here!
+
+    // Preview update
+    document.getElementById('profilePic').src = base64String;
+
+    try {
+      const email = learnerProfile.email;
+
+      const res = await fetch(`/api/learner/${email}/uploadProfilePic`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ imageBase64: base64String }) // ✅ use it here
+      });
+
+      const data = await res.json();
+      console.log("Upload success:", data);
+    } catch (error) {
+      console.error("Upload error:", error);
+    }
+  };
+
+  reader.readAsDataURL(file);  // 🔁 This triggers reader.onload
+}
+
+  document.getElementById("profilePicInput")?.addEventListener("change", async function () {
+  const file = this.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = async function () {
+    const base64String = reader.result;
+
+    // Set preview image
+    const preview = document.getElementById("profilePic");
+    if (preview) preview.src = base64String;
+
+    const learnerEmail = sessionStorage.getItem("learnerEmail");
+    if (!learnerEmail) return alert("No email in session");
+
+    try {
+      console.log("Sending imageBase64:", base64String.slice(0, 100) + "...");
+      const res = await fetch(`/api/learner/${learnerEmail}/uploadProfilePic`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ imageBase64: base64String })
+      });
+
+      if (!res.ok) {
+        const errorText = await res.text();
+        throw new Error(errorText);
+      }
+
+      const data = await res.json();
+      console.log("Upload success:", data);
+    } catch (err) {
+      console.error("Upload error:", err);
+      alert("Failed to upload profile picture.");
+    }
+  };
+
+  reader.readAsDataURL(file);
+});
+
+
+    // --- 📜 Certificate Upload ---
+    async function handleCertificateSubmit(e) {
+      e.preventDefault();
+      const title = document.getElementById("certificationTitle").value.trim();
+      const issuer = document.getElementById("certificationIssuer").value.trim();
+      const date = document.getElementById("certificationDate").value;
+      const file = document.getElementById("certificateFileInput").files[0];
+
+      if (!title || !issuer || !date || !file) {
+        alert("All fields including certificate file are required.");
+        return;
+      }
+
+      const formData = new FormData();
+      formData.append('title', title);
+      formData.append('issuer', issuer);
+      formData.append('date', date);
+      formData.append('certificate', file);
+
+      const email = sessionStorage.getItem("learnerEmail");
+      try {
+        const res = await fetch(`/api/learner/${email}/uploadCertificate`, {
+          method: 'POST',
+          body: formData
+        });
+
+        const result = await res.json();
+        if (res.ok) {
+          alert("Certificate uploaded successfully!");
+          closeCertificationForm();
+          init(); // Refresh the list
+        } else {
+          alert(result.error || "Upload failed");
+        }
+      } catch (err) {
+        console.error("Certificate upload error:", err);
+        alert("Something went wrong during upload.");
+      }
+    }
+     document.getElementById("certificateForm")?.addEventListener("submit", handleCertificateSubmit);
+
+
+    // Save to MongoDB
+  function saveProfile() {
+  const email = learnerProfile.email;
+  fetch(`/api/learner/${email}`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(learnerProfile)
+  })
+  .then(res => res.json())
+  .then(data => {
+    console.log('Profile saved:', data);
+  })
+  .catch(err => {
+    console.error('Failed to save profile', err);
+  });
+}
+
+window.saveProfile=saveProfile;
+
+function addExperience() {
+  const input = document.getElementById('newExperienceInput');
+  const value = input.value.trim();
+  if (!value) return;
+
+  learnerProfile.work = learnerProfile.work || [];
+  learnerProfile.work.push(value);
+  input.value = '';
+  saveProfile();
+  renderExperience();
+}window.addExperience=addExperience;
+
+function deleteExperience(index) {
+  if (!confirm("Are you sure you want to delete this experience?")) return;
+  learnerProfile.work.splice(index, 1);
+  saveProfile();
+  renderExperience();
+}window.deleteExperience=deleteExperience;
+
+
+
+    // --- 🛠️ Profile Functions ---
+    function openSettings() {
+      document.getElementById('settingsModal').style.display = 'flex';
+    } window.openSettings = openSettings;
+
+    function closeSettings() {
+      document.getElementById('settingsModal').style.display = 'none';
+    }
+    window.closeSettings = closeSettings;
+
+    function saveSettings() {
+      const theme = document.getElementById('themeSelect').value;
+      const layout = document.getElementById('layoutSelect').value;
+      // Implement theme/layout change logic here
+      alert(`Settings saved: Theme - ${theme}, Layout - ${layout}`);
+      closeSettings();
+    }window.saveSettings = saveSettings;
+
+    function showCertificationForm() {
+      document.getElementById('certificationModal').style.display = 'flex';
+    }
+    window.showCertificationForm = showCertificationForm;
+
+
+    function closeCertificationForm() {
+      document.getElementById("certificationModal").style.display = "none";
+      document.getElementById("certificateForm").reset();
+      document.getElementById("certificateFileName").textContent = "";
+    }
+     window.closeCertificationForm = closeCertificationForm;
+
+    function showEducationForm() {
+      document.getElementById('educationModal').style.display = 'flex';
+    }window.showEducationForm = showEducationForm;
+
+    function closeEducationForm() {
+      document.getElementById("educationModal").style.display = "none";
+      document.getElementById("instituteName").value = "";
+      document.getElementById("qualification").value = "";
+      document.getElementById("yearOfPassing").value = "";
+      document.getElementById("grade").value = "";
+    } window.closeEducationForm = closeEducationForm;
+
+    function previewCertificate(fileUrl) {
+      const modal = document.getElementById("certificateModal");
+     
+      if (fileUrl.endsWith(".pdf")) {
+        document.getElementById("certificateModal").innerHTML = `
+          <span class="close-certificate" onclick="closeCertificatePreview()">&times;</span>
+          <iframe src="${fileUrl}" width="100%" height="500px"></iframe>
+        `;
+      } else {
+        document.getElementById("certificateModal").innerHTML = `
+          <span class="close-certificate" onclick="closeCertificatePreview()">&times;</span>
+          <img src="${fileUrl}" alt="Certificate" style="width: 100%; max-height: 500px; object-fit: contain;" />
+        `;
+      }
+
+      modal.style.display = "flex";
+    }
+    window.previewCertificate = previewCertificate;
+    
+}
+
+    function closeCertificatePreview() {
+      document.getElementById("certificateModal").style.display = "none";
+    }   window.closeCertificatePreview = closeCertificatePreview;
+
+    function editBio() {
+  const bioTextarea = document.getElementById('bioTextarea');
+  const bioDisplay = document.getElementById('bioDisplay');
+
+  if (!bioTextarea || !bioDisplay) {
+    console.error("Bio input/display not found.");
+    return;
+  }
+
+  const newBio = bioTextarea.value.trim();
+  learnerProfile.about= newBio;
+
+  bioDisplay.textContent = newBio;
+  toggleBioEditMode(); // return to view mode
+  saveProfile();
+}
+
+
+    window.editBio = editBio;
+   
+ 
+
+    function clearBio() {
+      if (confirm("Are you sure you want to clear your bio?")) {
+        document.getElementById('bioTextarea').value = '';
+      }
+    } window.clearBio = clearBio;
+
+    // --- 🛠️ CRUD Operations ---
+    function addSkill() {
+      const inputElement = document.getElementById('newSkillInput');
+      const skillText = inputElement.value.trim();
+      if (!skillText) return;
+     
+      learnerProfile.skills = learnerProfile.skills || [];
+      learnerProfile.skills.push({ name: skillText, percentage: 50 });
+      inputElement.value = '';
+      saveProfile();
+      init();
+    }
+
+    function updateSkill(index, name) {
+      if (!learnerProfile.skills?.[index]) return;
+      learnerProfile.skills[index].name = name.trim();
+      saveProfile();
+    }
+
+    function updateSkillLevel(index, percentage) {
+      if (!learnerProfile.skills?.[index]) return;
+      learnerProfile.skills[index].percentage = parseInt(percentage);
+      saveProfile();
+    }
+
+    function deleteSkill(index) {
+      if (!confirm("Are you sure you want to delete this skill?")) return;
+      learnerProfile.skills.splice(index, 1);
+      saveProfile();
+      init();
+    }
+
+    function addLanguage() {
+  const inputElement = document.getElementById('newLanguageInput');
+  const proficiencySelect = document.getElementById('languageProficiency');
+
+  const languageText = inputElement.value.trim();
+  const proficiency = proficiencySelect.value;
+
+  if (!languageText || !proficiency) return;
+
+  learnerProfile.languages = learnerProfile.languages || [];
+
+  learnerProfile.languages.push({
+    name: languageText,
+    proficiency: proficiency
+  });
+
+  console.log("Languages after add:", learnerProfile.languages);
+
+  inputElement.value = '';
+  proficiencySelect.value = 'beginner'; // reset select
+  saveProfile();
+  init();
+}
+
+
+
+
+
+    function updateLanguage(index, name) {
+      if (!learnerProfile.languages?.[index]) return;
+      learnerProfile.languages[index].name = name.trim();
+      saveProfile();
+    }
+
+    function updateLanguageLevel(index, level) {
+      if (!learnerProfile.languages?.[index]) return;
+      learnerProfile.languages[index].proficiency = level;
+      saveProfile();
+    }
+
+    function deleteLanguage(index) {
+      if (!confirm("Are you sure you want to delete this language?")) return;
+      learnerProfile.languages.splice(index, 1);
+      saveProfile();
+      init();
+    }
+
+    function saveEducation() {
+      const institute = document.getElementById('instituteName')?.value.trim();
+      const level = document.getElementById('qualification')?.value.trim();
+      const yearPassing = document.getElementById('yearOfPassing')?.value.trim();
+      const percentage = document.getElementById('grade')?.value.trim();
+
+      if (!institute || !level || !yearPassing || !percentage) {
+        alert("Please fill in all fields");
+        return;
+      }
+
+      const eduObj = { institute, level, yearPassing, percentage };
+      learnerProfile.education = learnerProfile.education || [];
+      learnerProfile.education.push(eduObj);
+      saveProfile();
+      closeEducationForm();
+      init();
+    }
+
+    function deleteEducation(index) {
+      if (!confirm("Are you sure you want to delete this education entry?")) return;
+      learnerProfile.education.splice(index, 1);
+      saveProfile();
+      init();
+    }
+
+    async function deleteCertificate(index) {
+  const cert = learnerProfile.certs?.[index];
+  if (!cert) {
+    console.error("Certificate not found at index", index);
+    alert("Certificate not found.");
+    return;
+  }
+
+  // Sanitize file path
+  const fileUrl = cert.file?.trim();  // remove trailing spaces/comma
+  const filename = fileUrl.split("/").pop().replace(/,+$/, "");  // remove trailing commas
+
+  if (!confirm("Are you sure you want to delete this certificate?")) return;
+
+  try {
+    const res = await fetch(`/api/learner/${learnerEmail}/deleteCertificate/${filename}`, {
+      method: "DELETE"
+    });
+
+    const result = await res.json();
+    if (res.ok) {
+      alert("Certificate deleted.");
+      init(); // Refresh UI
+    } else {
+      alert(result.error || "Failed to delete certificate");
+    }
+  } catch (err) {
+    console.error("Delete error:", err);
+    alert("Something went wrong");
+  }
+}
+
+    window.deleteCertificate = deleteCertificate;
+
+    function addItem(listId, inputId) {
+      const input = document.getElementById(inputId);
+      const text = input?.value.trim();
+
+      if (!text) {
+        alert("Please enter some text.");
+        return;
+      }
+
+      // Initialize the array if it doesn't exist
+      if (!learnerProfile[listId]) {
+        learnerProfile[listId] = [];
+      }
+
+      // Add the new item
+      learnerProfile[listId].push(text);
+
+      // Save profile
+      saveProfile();
+
+      // Clear the input
+      input.value = '';
+
+      // Re-render the list
+      init();
+    }
+    document.addEventListener('keydown', function (e) {
+  const isEditable = e.target.isContentEditable;
+  if (isEditable && e.key === 'Enter') {
+    e.preventDefault(); // Prevent newline
+    e.target.blur();    // Trigger onblur to save changes
+  }
+});
+
+
+    function deleteItem(listId, index) {
+      if (!learnerProfile[listId]?.[index]) return;
+     
+      if (!confirm("Are you sure you want to delete this item?")) return;
+     
+      learnerProfile[listId].splice(index, 1);
+      saveProfile();
+      init();
+    }
+
+    // Expose functions to global scope
+    window.addSkill = addSkill;
+    window.updateSkill = updateSkill;
+    window.updateSkillLevel = updateSkillLevel;
+    window.deleteSkill = deleteSkill;
+    window.addLanguage = addLanguage;
+    window.updateLanguage = updateLanguage;
+    window.updateLanguageLevel = updateLanguageLevel;
+    window.deleteLanguage = deleteLanguage;
+    window.saveEducation = saveEducation;
+    window.deleteEducation = deleteEducation;
+    window.addItem = addItem;
+    window.deleteItem = deleteItem;
+  </script>
+</body>
+</html>

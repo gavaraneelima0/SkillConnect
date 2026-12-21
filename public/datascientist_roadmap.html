@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Data Scientist Roadmap | SkillConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --deep-blue: #0f172a;
+            --card-dark: #1e293b;
+            --light-text: #f8fafc;
+            --muted-text: #94a3b8;
+            --ai-primary: #61dafb;
+            --ai-secondary: #4b9fe0;
+            --accent: #38bdf8;
+            --success: #10b981;
+            --error: #ef4444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        body {
+            background-color: var(--deep-blue);
+            color: var(--light-text);
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--ai-primary), var(--accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .back-link {
+            color: var(--muted-text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--ai-primary);
+        }
+
+        /* Main Content */
+        .roadmap-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .roadmap-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .roadmap-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(to right, var(--ai-primary), var(--ai-secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .roadmap-subtitle {
+            color: var(--muted-text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Progress Meter */
+        .progress-section {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .progress-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .progress-percent {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--ai-primary);
+        }
+
+        .speedmeter {
+            width: 100%;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .speedmeter-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--ai-primary), var(--ai-secondary));
+            border-radius: 10px;
+            width: 0%;
+            transition: width 0.5s ease-out;
+        }
+
+        .motivation {
+            text-align: center;
+            font-style: italic;
+            color: var(--muted-text);
+            margin-top: 1rem;
+            min-height: 24px;
+        }
+
+        /* Levels */
+        .levels-container {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .level {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .level-header {
+            background: linear-gradient(90deg, rgba(16, 185, 129, 0.1), transparent);
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .level-header:hover {
+            background: linear-gradient(90deg, rgba(16, 185, 129, 0.2), transparent);
+        }
+
+        .level-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(16, 185, 129, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--ai-primary);
+            font-size: 1.25rem;
+        }
+
+        .level-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .level-content {
+            padding: 1.5rem;
+            display: none;
+        }
+
+        .level.active .level-content {
+            display: block;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s;
+        }
+
+        .skill-card:hover {
+            border-color: var(--ai-primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(16, 185, 129, 0.1);
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .skill-score {
+            font-weight: 700;
+            color: var(--ai-primary);
+        }
+
+        .skill-progress {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .skill-progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--ai-primary), var(--ai-secondary));
+            width: 0%;
+        }
+
+        .take-test {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--ai-primary);
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: block;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .take-test:hover {
+            background: rgba(16, 185, 129, 0.2);
+        }
+
+        /* Courses Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 600px;
+            padding: 2rem;
+            border: 1px solid var(--ai-primary);
+            position: relative;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: var(--muted-text);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--ai-primary);
+        }
+
+        .course-list {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .course-item {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            border-left: 3px solid var(--ai-primary);
+        }
+
+        .course-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .course-platform {
+            color: var(--muted-text);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .course-link {
+            display: inline-block;
+            margin-top: 0.5rem;
+            color: var(--ai-primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: opacity 0.2s;
+        }
+
+        .course-link:hover {
+            opacity: 0.8;
+        }
+
+        /* Test Modal */
+        .test-modal {
+            display: none;
+            /* Same as courses modal */
+        }
+
+        .test-content {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 600px;
+            padding: 2rem;
+            border: 1px solid var(--ai-primary);
+        }
+
+        .test-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--ai-primary);
+        }
+
+        .test-question {
+            margin-bottom: 1.5rem;
+        }
+
+        .test-options {
+            display: grid;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .test-option {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            padding: 0.75rem 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .test-option:hover {
+            background: rgba(16, 185, 129, 0.1);
+            border-color: var(--ai-primary);
+        }
+
+        .test-option.selected {
+            background: rgba(16, 185, 129, 0.2);
+            border-color: var(--ai-primary);
+        }
+
+        .test-navigation {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .test-btn {
+            background: var(--ai-primary);
+            color: var(--deep-blue);
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .test-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .roadmap-container {
+                padding: 1.5rem;
+            }
+            
+            .roadmap-title {
+                font-size: 2rem;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar {
+                padding: 1rem;
+            }
+            
+            .roadmap-header {
+                margin-bottom: 2rem;
+            }
+            
+            .progress-section {
+                padding: 1.5rem;
+            }
+            
+            .level-header {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-brain"></i>
+            <span>SkillConnect</span>
+        </div>
+        <a href="learner_dashboard.html" class="back-link">
+            <i class="fas fa-arrow-left"></i>
+            <span>Back to Dashboard</span>
+        </a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="roadmap-container">
+        <div class="roadmap-header">
+            <h1 class="roadmap-title">AI & Data Scientist Roadmap</h1>
+            <p class="roadmap-subtitle">Master the skills needed to become a professional AI/ML Engineer or Data Scientist through this structured learning path</p>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <div class="progress-header">
+                <h2 class="progress-title">Your AI & Data Science Mastery</h2>
+                <div class="progress-percent" id="overallProgress">0%</div>
+            </div>
+            <div class="speedmeter">
+                <div class="speedmeter-fill" id="speedmeterFill"></div>
+            </div>
+            <div class="motivation" id="motivationText">Take your first test to begin your journey!</div>
+        </div>
+
+        <!-- Levels -->
+        <div class="levels-container">
+            <!-- Beginner Level -->
+            <div class="level active" id="beginnerLevel">
+                <div class="level-header" onclick="toggleLevel('beginnerLevel')">
+                    <div class="level-icon">1</div>
+                    <h3 class="level-title">Foundations</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Python Programming -->
+                        <div class="skill-card" onclick="showCourses('python')">
+                            <div class="skill-header">
+                                <div class="skill-name">Python Programming</div>
+                                <div class="skill-score" id="pythonScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="pythonProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('python'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Statistics & Probability -->
+                        <div class="skill-card" onclick="showCourses('statistics')">
+                            <div class="skill-header">
+                                <div class="skill-name">Statistics & Probability</div>
+                                <div class="skill-score" id="statisticsScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="statisticsProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('statistics'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Data Analysis -->
+                        <div class="skill-card" onclick="showCourses('data-analysis')">
+                            <div class="skill-header">
+                                <div class="skill-name">Data Analysis</div>
+                                <div class="skill-score" id="dataAnalysisScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="dataAnalysisProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('data-analysis'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intermediate Level -->
+            <div class="level" id="intermediateLevel">
+                <div class="level-header" onclick="toggleLevel('intermediateLevel')">
+                    <div class="level-icon">2</div>
+                    <h3 class="level-title">Core Skills</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Machine Learning -->
+                        <div class="skill-card" onclick="showCourses('machine-learning')">
+                            <div class="skill-header">
+                                <div class="skill-name">Machine Learning</div>
+                                <div class="skill-score" id="machineLearningScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="machineLearningProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('machine-learning'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Data Visualization -->
+                        <div class="skill-card" onclick="showCourses('data-visualization')">
+                            <div class="skill-header">
+                                <div class="skill-name">Data Visualization</div>
+                                <div class="skill-score" id="dataVizScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="dataVizProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('data-visualization'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- SQL & Databases -->
+                        <div class="skill-card" onclick="showCourses('sql')">
+                            <div class="skill-header">
+                                <div class="skill-name">SQL & Databases</div>
+                                <div class="skill-score" id="sqlScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="sqlProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('sql'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Level -->
+            <div class="level" id="advancedLevel">
+                <div class="level-header" onclick="toggleLevel('advancedLevel')">
+                    <div class="level-icon">3</div>
+                    <h3 class="level-title">Advanced Topics</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Deep Learning -->
+                        <div class="skill-card" onclick="showCourses('deep-learning')">
+                            <div class="skill-header">
+                                <div class="skill-name">Deep Learning</div>
+                                <div class="skill-score" id="deepLearningScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="deepLearningProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('deep-learning'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- NLP -->
+                        <div class="skill-card" onclick="showCourses('nlp')">
+                            <div class="skill-header">
+                                <div class="skill-name">Natural Language Processing</div>
+                                <div class="skill-score" id="nlpScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="nlpProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('nlp'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Big Data -->
+                        <div class="skill-card" onclick="showCourses('big-data')">
+                            <div class="skill-header">
+                                <div class="skill-name">Big Data Technologies</div>
+                                <div class="skill-score" id="bigDataScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="bigDataProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('big-data'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Courses Modal -->
+    <div class="modal" id="coursesModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('coursesModal')">&times;</button>
+            <h3 class="modal-title" id="coursesModalTitle">Recommended Courses</h3>
+            <div class="course-list" id="courseList">
+                <!-- Courses will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Test Modal -->
+    <div class="modal" id="testModal">
+        <div class="test-content">
+            <button class="modal-close" onclick="closeModal('testModal')">&times;</button>
+            <h3 class="test-title" id="testTitle">Python Test</h3>
+            <div id="testContainer">
+                <!-- Test content will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+         document.addEventListener('DOMContentLoaded', () => {
+  const email = sessionStorage.getItem("learnerEmail");
+
+  if (!email) {
+    alert('Please log in first.');
+    window.location.href = 'learner_login.html';
+    return;
+  }
+});
+        // Data for courses and tests
+        const coursesData = {
+            'python': [
+                { title: 'Python for Data Science and Machine Learning', platform: 'Udemy', link: 'https://udemy.com/python-data-science-machine-learning' },
+                { title: 'Python for Everybody', platform: 'Coursera', link: 'https://coursera.org/python-for-everybody' },
+                { title: 'Learn Python 3', platform: 'Codecademy', link: 'https://codecademy.com/learn/python-3' }
+            ],
+            'statistics': [
+                { title: 'Statistics for Data Science', platform: 'Khan Academy', link: 'https://khanacademy.org/statistics-data-science' },
+                { title: 'Intro to Statistics', platform: 'Udacity', link: 'https://udacity.com/intro-to-statistics' },
+                { title: 'Probability and Statistics', platform: 'MIT OpenCourseWare', link: 'https://ocw.mit.edu/probability-statistics' }
+            ],
+            'data-analysis': [
+                { title: 'Data Analysis with Python', platform: 'freeCodeCamp', link: 'https://freecodecamp.org/data-analysis-python' },
+                { title: 'Python for Data Analysis', platform: 'DataCamp', link: 'https://datacamp.com/python-data-analysis' },
+                { title: 'Pandas for Data Analysis', platform: 'Real Python', link: 'https://realpython.com/pandas-data-analysis' }
+            ],
+            'machine-learning': [
+                { title: 'Machine Learning by Andrew Ng', platform: 'Coursera', link: 'https://coursera.org/machine-learning' },
+                { title: 'Practical Machine Learning', platform: 'Kaggle', link: 'https://kaggle.com/learn/practical-machine-learning' },
+                { title: 'Scikit-Learn Mastery', platform: 'Udemy', link: 'https://udemy.com/scikit-learn-mastery' }
+            ],
+            'data-visualization': [
+                { title: 'Data Visualization with Python', platform: 'freeCodeCamp', link: 'https://freecodecamp.org/data-visualization-python' },
+                { title: 'Matplotlib and Seaborn', platform: 'DataCamp', link: 'https://datacamp.com/matplotlib-seaborn' },
+                { title: 'Interactive Visualizations', platform: 'Plotly', link: 'https://plotly.com/interactive-visualizations' }
+            ],
+            'sql': [
+                { title: 'SQL for Data Science', platform: 'Coursera', link: 'https://coursera.org/sql-data-science' },
+                { title: 'Advanced SQL', platform: 'Mode Analytics', link: 'https://mode.com/sql-tutorial' },
+                { title: 'PostgreSQL for Data Science', platform: 'Udemy', link: 'https://udemy.com/postgresql-data-science' }
+            ],
+            'deep-learning': [
+                { title: 'Deep Learning Specialization', platform: 'Coursera', link: 'https://coursera.org/deep-learning-specialization' },
+                { title: 'Fast.ai Practical Deep Learning', platform: 'fast.ai', link: 'https://course.fast.ai' },
+                { title: 'PyTorch for Deep Learning', platform: 'Udemy', link: 'https://udemy.com/pytorch-deep-learning' }
+            ],
+            'nlp': [
+                { title: 'Natural Language Processing with Python', platform: 'Udemy', link: 'https://udemy.com/nlp-python' },
+                { title: 'NLP with Deep Learning', platform: 'Stanford Online', link: 'https://online.stanford.edu/nlp-deep-learning' },
+                { title: 'Hugging Face Transformers', platform: 'Hugging Face', link: 'https://huggingface.co/course' }
+            ],
+            'big-data': [
+                { title: 'Big Data with Spark', platform: 'Databricks', link: 'https://databricks.com/learn' },
+                { title: 'Hadoop Fundamentals', platform: 'Pluralsight', link: 'https://pluralsight.com/hadoop-fundamentals' },
+                { title: 'Data Engineering on Google Cloud', platform: 'Coursera', link: 'https://coursera.org/google-cloud-data-engineering' }
+            ]
+        };
+
+
+        // Local storage functions
+        function getScores() {
+            const scores = localStorage.getItem('aiDataScienceScores');
+            return scores ? JSON.parse(scores) : {};
+        }
+
+        function saveScores(scores) {
+            localStorage.setItem('aiDataScienceScores', JSON.stringify(scores));
+        }
+
+        // Update progress displays
+        function updateProgress() {
+            const scores = getScores();
+            let totalScore = 0;
+            let skillCount = 0;
+            
+            // Update each skill's progress
+            for (const skill in scores) {
+                const score = scores[skill];
+                document.getElementById(`${skill}Score`).textContent = `${score}%`;
+                document.getElementById(`${skill}Progress`).style.width = `${score}%`;
+                totalScore += score;
+                skillCount++;
+            }
+            
+            // Calculate and update overall progress
+            const overallScore = skillCount > 0 ? Math.round(totalScore / skillCount) : 0;
+            document.getElementById('overallProgress').textContent = `${overallScore}%`;
+            document.getElementById('speedmeterFill').style.width = `${overallScore}%`;
+            
+            // Update motivation text
+            updateMotivation(overallScore);
+        }
+
+        // Update motivation text based on score
+        function updateMotivation(score) {
+            const motivationText = document.getElementById('motivationText');
+            let text = '';
+            
+            if (score === 0) {
+                text = "Take your first test to begin your journey!";
+            } else if (score < 30) {
+                text = "You're building strong foundations! Keep learning and practicing.";
+            } else if (score < 60) {
+                text = "Great progress! You're developing valuable data science skills.";
+            } else if (score < 80) {
+                text = "Impressive work! You're becoming proficient in AI and data science.";
+            } else {
+                text = "Amazing! You're developing expert-level skills. Keep it up!";
+            }
+            
+            motivationText.textContent = text;
+        }
+
+        // Toggle level visibility
+        function toggleLevel(levelId) {
+            const level = document.getElementById(levelId);
+            level.classList.toggle('active');
+        }
+
+        // Show courses modal
+        function showCourses(skill) {
+            const modal = document.getElementById('coursesModal');
+            const title = document.getElementById('coursesModalTitle');
+            const courseList = document.getElementById('courseList');
+            
+            // Set title
+            const skillName = document.querySelector(`.skill-card[onclick="showCourses('${skill}')"] .skill-name`).textContent;
+            title.textContent = `Top Courses for ${skillName}`;
+            
+            // Clear previous courses
+            courseList.innerHTML = '';
+            
+            // Add courses to modal
+            coursesData[skill].forEach(course => {
+                const courseItem = document.createElement('div');
+                courseItem.className = 'course-item';
+                courseItem.innerHTML = `
+                    <h4 class="course-title">${course.title}</h4>
+                    <div class="course-platform">
+                        <i class="fas fa-laptop"></i>
+                        <span>${course.platform}</span>
+                    </div>
+                    <a href="${course.link}" target="_blank" class="course-link">
+                        View Course <i class="fas fa-external-link-alt"></i>
+                    </a>
+                `;
+                courseList.appendChild(courseItem);
+            });
+            
+            // Show modal
+            modal.style.display = 'flex';
+        }
+
+        // Start test
+       async function startTest(skill) {
+    const modal = document.getElementById('testModal');
+    const testTitle = document.getElementById('testTitle');
+    const testContainer = document.getElementById('testContainer');
+    const domain = "Web Development";
+    const email = sessionStorage.getItem("learnerEmail");
+    testTitle.textContent = `${skill} Test`;
+    testContainer.innerHTML = "Loading questions...";
+
+    const res = await fetch(`/api/questions?domain=${domain}&skill=${skill}&email=${email}`);
+    const questions = await res.json();
+
+    if (!Array.isArray(questions) || questions.length === 0) {
+        testContainer.innerHTML = "No questions available for this skill.";
+        return;
+    }
+
+    let currentQuestion = 0;
+    const selectedAnswers = new Array(questions.length).fill(null);
+
+    function displayQuestion(index) {
+        const question = questions[index];
+        testContainer.innerHTML = '';
+
+        const questionEl = document.createElement('div');
+        questionEl.className = 'test-question';
+        questionEl.textContent = question.question;
+        testContainer.appendChild(questionEl);
+
+        const optionsEl = document.createElement('div');
+        optionsEl.className = 'test-options';
+
+        if (question.type === 'fill-blank') {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.className = 'test-option';
+            input.placeholder = 'Type your answer here...';
+            input.value = selectedAnswers[index] || '';
+            input.addEventListener('input', () => selectedAnswers[index] = input.value.trim());
+            optionsEl.appendChild(input);
+        } else {
+            question.options.forEach((option, i) => {
+                const optionEl = document.createElement('div');
+                optionEl.className = 'test-option';
+                optionEl.textContent = option;
+                if (selectedAnswers[index] === i) optionEl.classList.add('selected');
+                optionEl.addEventListener('click', () => {
+                    selectedAnswers[index] = i;
+                    optionsEl.querySelectorAll('.test-option').forEach(el => el.classList.remove('selected'));
+                    optionEl.classList.add('selected');
+                });
+                optionsEl.appendChild(optionEl);
+            });
+        }
+
+        testContainer.appendChild(optionsEl);
+
+        const navEl = document.createElement('div');
+        navEl.className = 'test-navigation';
+
+        const prevBtn = document.createElement('button');
+        prevBtn.className = 'test-btn';
+        prevBtn.textContent = 'Previous';
+        prevBtn.disabled = index === 0;
+        prevBtn.addEventListener('click', () => displayQuestion(index - 1));
+
+        const nextBtn = document.createElement('button');
+        nextBtn.className = 'test-btn';
+        nextBtn.textContent = index === questions.length - 1 ? 'Submit' : 'Next';
+        nextBtn.addEventListener('click', async () => {
+            if (question.type !== 'fill-blank' && selectedAnswers[index] === null) {
+                alert('Please select an answer');
+                return;
+            }
+
+            if (index === questions.length - 1) {
+    let score = 0;
+    questions.forEach((q, i) => {
+        const correct = q.answer;
+        const userAnswer = selectedAnswers[i];
+
+        if (q.type === 'fill-blank') {
+            if (
+                typeof correct === 'string' &&
+                typeof userAnswer === 'string' &&
+                correct.toLowerCase().trim() === userAnswer.toLowerCase().trim()
+            ) {
+                score++;
+            }
+        } else if (Array.isArray(correct)) {
+            // For multi-select or checkbox-type answers
+            if (correct.includes(q.options[userAnswer])) {
+                score++;
+            }
+        } else {
+            // For single-choice MCQs
+            if (q.options[userAnswer] === correct) {
+                score++;
+            }
+        }
+    });
+
+
+
+                const percentage = Math.round((score / questions.length) * 100);
+                alert(`You scored ${percentage}% on the ${skill} test!`);
+                const scores = getScores();
+                scores[skill.toLowerCase()] = percentage;
+                saveScores(scores);
+                updateProgress();
+                closeModal('testModal');
+
+                await fetch('/api/test-submission', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        email,
+                        domain,
+                        skill,
+                        score,
+                        total: questions.length,
+                        answers: selectedAnswers,
+                        timestamp: new Date().toISOString()
+                    })
+                });
+
+                await fetch(`/api/learner/${email}/update-skill`, {
+  method: 'PUT',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ skill, domain, percentage, verified: percentage >=0 })
+});
+
+            } else {
+                displayQuestion(index + 1);
+            }
+        });
+
+        navEl.appendChild(prevBtn);
+        navEl.appendChild(nextBtn);
+        testContainer.appendChild(navEl);
+    }
+
+    displayQuestion(currentQuestion);
+    modal.style.display = 'flex';
+}
+
+
+        // Close modal
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            updateProgress();
+            
+            // Close modals when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target.classList.contains('modal')) {
+                    e.target.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

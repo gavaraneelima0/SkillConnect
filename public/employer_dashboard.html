@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Dashboard - SkillConnect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --deep-blue: #0f172a;
+            --card-dark: #1e293b;
+            --light-text: #f8fafc;
+            --muted-text: #94a3b8;
+            --learner-primary: #6366f1;
+            --learner-secondary: #8b5cf6;
+            --accent: #38bdf8;
+            --success: #10b981;
+            --error: #ef4444;
+            --warning: #f59e0b;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        body {
+            background-color: var(--deep-blue);
+            color: var(--light-text);
+            line-height: 1.6;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(99, 102, 241, 0.15) 0%, transparent 30%),
+                radial-gradient(circle at 80% 70%, rgba(56, 189, 248, 0.15) 0%, transparent 30%);
+        }
+        
+        /* Header */
+        .header {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(8px);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(139, 92, 246, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+            background: linear-gradient(90deg, var(--learner-primary), var(--accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .logo-icon {
+            font-size: 1.5rem;
+        }
+        
+        .user-menu {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .user-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--learner-primary);
+        }
+        
+        /* Main Content */
+        .dashboard-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .section-title {
+            color: var(--accent);
+            margin: 2rem 0 1rem;
+            font-weight: 600;
+            font-size: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .section-title i {
+            font-size: 1rem;
+        }
+        
+        /* Cards */
+        .card {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card-header h3 {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        /* Form Elements */
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--muted-text);
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+        
+        .input-field {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.75rem;
+            color: var(--light-text);
+            font-size: 0.95rem;
+            transition: all 0.2s;
+        }
+        
+        .input-field:focus {
+            outline: none;
+            border-color: var(--learner-primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+            background: rgba(99, 102, 241, 0.05);
+        }
+        
+        textarea.input-field {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: none;
+            gap: 0.5rem;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--learner-primary), var(--learner-secondary));
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            box-shadow: 0 5px 15px rgba(99, 102, 241, 0.4);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--learner-primary);
+            border: 1px solid var(--learner-primary);
+        }
+        
+        .btn-outline:hover {
+            background: rgba(99, 102, 241, 0.1);
+        }
+        
+        .btn-danger {
+            background: var(--error);
+            color: white;
+        }
+        
+        .btn-danger:hover {
+            background: #dc2626;
+        }
+        
+        .btn-warning {
+            background: var(--warning);
+            color: white;
+        }
+        
+        .btn-warning:hover {
+            background: #e67e22;
+        }
+        
+        .btn-success {
+            background: var(--success);
+            color: white;
+        }
+        
+        .btn-success:hover {
+            background: #0d9488;
+        }
+        
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+        }
+        
+        /* Job List */
+        .job-list {
+            display: grid;
+            gap: 1rem;
+        }
+        
+        .job-item {
+            background: var(--card-dark);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s;
+        }
+        
+        .job-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            border-color: rgba(99, 102, 241, 0.3);
+        }
+        
+        .job-item h3 {
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            font-size: 1.125rem;
+        }
+        
+        .job-item p {
+            color: var(--muted-text);
+            margin-bottom: 1rem;
+            font-size: 0.9375rem;
+        }
+        
+        .job-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .job-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--light-text);
+        }
+        
+        .job-meta-item i {
+            color: var(--accent);
+        }
+        
+        .job-actions {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+        
+        /* Applicants Table */
+        .applicant-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        
+        .applicant-table th, .applicant-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .applicant-table th {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.8125rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        .applicant-table tr:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+        
+        .applicant-table a {
+            color: var(--learner-primary);
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+        
+        .applicant-table a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+        
+        /* Status Badges */
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            gap: 0.25rem;
+        }
+        
+        .status-active {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+        }
+        
+        .status-closed {
+            background: rgba(239, 68, 68, 0.1);
+            color: var(--error);
+        }
+        
+        /* Empty States */
+        .empty-state {
+            text-align: center;
+            padding: 2rem;
+            color: var(--muted-text);
+        }
+        
+        .empty-state i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+            opacity: 0.5;
+        }
+        
+        .empty-state p {
+            margin-top: 0.5rem;
+        }
+        
+        /* Utility Classes */
+        .hidden {
+            display: none;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .dashboard-container {
+                padding: 1.5rem;
+            }
+            
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            
+            .job-meta {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            
+            .job-actions {
+                flex-wrap: wrap;
+            }
+            
+            .applicant-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .dashboard-container {
+                padding: 1rem;
+            }
+            
+            .job-actions {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-graduation-cap logo-icon"></i>
+            <span>SkillConnect</span>
+        </div>
+        <div class="user-menu">
+            <button class="btn btn-outline" onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+        <!-- Job Posting Section -->
+        <section class="job-post-section">
+            <h2 class="section-title">
+                <i class="fas fa-plus-circle"></i> Post New Job
+            </h2>
+            <div class="card">
+                <form id="jobForm">
+                    <div class="form-group">
+                        <label for="jobTitle">Job Title</label>
+                        <input type="text" id="jobTitle" class="input-field" placeholder="e.g. Senior Web Developer" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="jobDescription">Job Description</label>
+                        <textarea id="jobDescription" class="input-field" rows="4" placeholder="Describe the job responsibilities and requirements..." required></textarea>
+                    </div>
+                    
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="jobSkills">Required Skills</label>
+                            <input type="text" id="jobSkills" class="input-field" placeholder="e.g. JavaScript, React, Node.js" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="jobQualification">Qualification</label>
+                            <input type="text" id="jobQualification" class="input-field" placeholder="e.g. Bachelor's Degree in Computer Science" required>
+                        </div>
+                    </div>
+                    
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="jobExperience">Experience</label>
+                            <input type="text" id="jobExperience" class="input-field" placeholder="e.g. 3+ years" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="jobSalary">Salary (Optional)</label>
+                            <input type="text" id="jobSalary" class="input-field" placeholder="e.g. $80,000 - $100,000">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="jobLink">Application Link</label>
+                        <input type="url" id="jobLink" class="input-field" placeholder="https://yourcompany.com/apply" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="jobStatus">Job Status</label>
+                        <select id="jobStatus" class="input-field" required>
+                            <option value="active">Active</option>
+                            <option value="closed">Closed</option>
+                        </select>
+                    </div>
+                    
+                    <button type="button" class="btn btn-primary" onclick="saveJob()">
+                        <i class="fas fa-save"></i> Post Job
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Job Listings Section -->
+        <section class="job-list-section">
+            <h2 class="section-title">
+                <i class="fas fa-briefcase"></i> Your Job Posts
+            </h2>
+            
+            <div class="card">
+                <div class="card-header">
+                    <h3>Active Job Listings</h3>
+                    <span class="status-badge status-active" id="activeJobsCount">0 Active Jobs</span>
+                </div>
+                
+                <div class="job-list" id="jobList">
+                    <div class="empty-state">
+                        <i class="fas fa-briefcase"></i>
+                        <h4>No jobs posted yet</h4>
+                        <p>Post your first job to start receiving applications</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Applicants Section (Hidden by default) -->
+        <section class="applicants-section hidden" id="applicantsSection">
+            <h2 class="section-title">
+                <i class="fas fa-users"></i> Applicants for <span id="applicantJobTitle"></span>
+            </h2>
+            
+            <div class="card">
+                <div class="card-header">
+                    <h3>Applicant Details</h3>
+                    <span class="status-badge status-active" id="applicantsCount">0 Applicants</span>
+                </div>
+                
+                <div id="applicantsContainer">
+                    <table class="applicant-table" id="applicantTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Profile</th>
+                                <th>Applied On</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="applicantList">
+                            <!-- Applicants will be loaded here -->
+                        </tbody>
+                    </table>
+                    
+                    <div class="empty-state hidden" id="noApplicants">
+                        <i class="fas fa-user-times"></i>
+                        <h4>No applicants yet</h4>
+                        <p>This job hasn't received any applications yet</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Check authentication on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!sessionStorage.getItem('employerEmail')) {
+                alert('Please log in to access the dashboard.');
+                window.location.href = 'employer_login.html';
+                return;
+            }
+            fetchJobsFromServer();
+        });
+
+        const employerEmail = sessionStorage.getItem("employerEmail");
+        let currentEditingJobId = null;
+
+        // Helper: create job card element
+        function createJobElement(job, applicantsCount) {
+            const jobEl = document.createElement('div');
+            jobEl.className = 'job-item';
+            jobEl.innerHTML = `
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+                    <h3>${job.title}</h3>
+                    <span class="status-badge ${job.status === 'active' ? 'status-active' : 'status-closed'}">
+                        <i class="fas ${job.status === 'active' ? 'fa-check-circle' : 'fa-times-circle'}"></i>
+                        ${job.status.charAt(0).toUpperCase()+job.status.slice(1)}
+                    </span>
+                </div>
+                <p>${job.desc.substring(0,150)}${job.desc.length>150?'...':''}</p>
+                <div class="job-meta">
+                    <span class="job-meta-item"><i class="fas fa-code"></i> ${job.skills}</span>
+                    <span class="job-meta-item"><i class="fas fa-graduation-cap"></i> ${job.qualification}</span>
+                    <span class="job-meta-item"><i class="fas fa-clock"></i> ${job.experience}</span>
+                    ${job.salary ? `<span class="job-meta-item"><i class="fas fa-money-bill-wave"></i> ${job.salary}</span>` : ''}
+                </div>
+                <div class="job-actions">
+                    <button class="btn btn-warning btn-sm" onclick="editJob('${job.id}', ${JSON.stringify(job).replace(/"/g,'&quot;')})">
+                        <i class="fas fa-edit"></i> Edit
+                    </button>
+                    <button class="btn btn-danger btn-sm" onclick="deleteJob('${job.id}')">
+                        <i class="fas fa-trash"></i> Delete
+                    </button>
+                    <button class="btn btn-primary btn-sm" onclick="viewApplicants('${job.id}','${job.title.replace(/'/g,"\\'")}')">
+                        <i class="fas fa-users"></i> View Applicants (${applicantsCount})
+                    </button>
+                </div>`;
+            return jobEl;
+        }
+
+        // GET all jobs for this employer
+        async function fetchJobsFromServer() {
+            try {
+                const res = await fetch(`/api/employers/${encodeURIComponent(employerEmail)}/jobs`);
+                const jobs = await res.json();
+                const jobListEl = document.getElementById('jobList');
+
+                if (!jobs || jobs.length === 0) {
+                    jobListEl.innerHTML = `
+                        <div class="empty-state">
+                            <i class="fas fa-briefcase"></i>
+                            <h4>No jobs posted yet</h4>
+                            <p>Post your first job to get started</p>
+                        </div>`;
+                    updateActiveJobsCount(jobs);
+                    return;
+                }
+
+                jobListEl.innerHTML = '';
+                for (const job of jobs) {
+                    const applicantsRes = await fetch(`/api/employers/${encodeURIComponent(employerEmail)}/jobs/${job.id}/applicants`);
+                    const ap = await applicantsRes.json();
+                    const count = Array.isArray(ap.applicants) ? ap.applicants.length : 0;
+                    jobListEl.appendChild(createJobElement(job, count));
+                }
+
+                updateActiveJobsCount(jobs);
+            } catch (err) {
+                console.error('Error loading jobs:', err);
+                showNotification('Error loading job posts. Please try again.', 'error');
+            }
+        }
+
+        // CREATE or UPDATE job
+        async function saveJob() {
+            const job = {
+                id: currentEditingJobId,
+                title: document.getElementById('jobTitle').value.trim(),
+                desc: document.getElementById('jobDescription').value.trim(),
+                skills: document.getElementById('jobSkills').value.trim(),
+                qualification: document.getElementById('jobQualification').value.trim(),
+                experience: document.getElementById('jobExperience').value.trim(),
+                salary: document.getElementById('jobSalary').value.trim(),
+                link: document.getElementById('jobLink').value.trim(),
+                status: document.getElementById('jobStatus').value,
+                postedOn: new Date()
+            };
+
+            // Validate required fields
+            if (!job.title || !job.desc || !job.skills || !job.qualification || !job.experience || !job.link) {
+                showNotification('Please fill all required fields.', 'error');
+                return;
+            }
+
+            try {
+                const submitBtn = document.querySelector('.job-post-section .btn-primary');
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                submitBtn.disabled = true;
+
+                const res = await fetch(`/api/employers/${encodeURIComponent(employerEmail)}/jobs`, {
+                    method: 'POST',
+                    headers: {'Content-Type':'application/json'},
+                    body: JSON.stringify(job)
+                });
+                
+                const result = await res.json();
+                
+                if (!res.ok) {
+                    throw new Error(result.error || 'Error saving job.');
+                }
+
+                // Reset form and UI
+                currentEditingJobId = null;
+                document.getElementById('jobForm').reset();
+                submitBtn.innerHTML = '<i class="fas fa-save"></i> Post Job';
+                submitBtn.disabled = false;
+                
+                // Refresh job list
+                fetchJobsFromServer();
+                
+                // Show success message
+                showNotification(job.id ? 'Job updated successfully!' : 'Job posted successfully!', 'success');
+                
+            } catch (err) {
+                console.error('Error saving job:', err);
+                showNotification(err.message || 'Error saving job. Please try again.', 'error');
+                
+                const submitBtn = document.querySelector('.job-post-section .btn-primary');
+                submitBtn.innerHTML = job.id ? '<i class="fas fa-save"></i> Update Job' : '<i class="fas fa-save"></i> Post Job';
+                submitBtn.disabled = false;
+            }
+        }
+
+        // Prefill form for editing
+        function editJob(id, job) {
+            currentEditingJobId = id;
+            document.getElementById('jobTitle').value = job.title;
+            document.getElementById('jobDescription').value = job.desc;
+            document.getElementById('jobSkills').value = job.skills;
+            document.getElementById('jobQualification').value = job.qualification;
+            document.getElementById('jobExperience').value = job.experience;
+            document.getElementById('jobSalary').value = job.salary || '';
+            document.getElementById('jobLink').value = job.link;
+            document.getElementById('jobStatus').value = job.status;
+            
+            const submitBtn = document.querySelector('.job-post-section .btn-primary');
+            submitBtn.innerHTML = '<i class="fas fa-save"></i> Update Job';
+            
+            // Scroll to form
+            document.querySelector('.job-post-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // DELETE job
+        async function deleteJob(jobId) {
+            if (!confirm('Are you sure you want to delete this job posting?')) return;
+            
+            try {
+                const res = await fetch(`/api/employers/${encodeURIComponent(employerEmail)}/jobs/${jobId}`, { 
+                    method: 'DELETE',
+                     headers: {
+        'Content-Type': 'application/json'
+      }
+                });
+                
+                const result = await res.json();
+                
+                if (!res.ok) {
+                    throw new Error(result.error || 'Error deleting job.');
+                    return;
+                }
+                
+                // Refresh job list
+                fetchJobsFromServer();
+                
+                // Hide applicants section if viewing applicants for this job
+                document.getElementById('applicantsSection').classList.add('hidden');
+                
+                // Show success message
+                showNotification('Job deleted successfully!', 'success');
+                
+            } catch (err) {
+                console.error('Error deleting job:', err);
+                showNotification(err.message || 'Error deleting job. Please try again.', 'error');
+            }
+        }
+
+        // View applicants for a specific job
+        async function viewApplicants(jobId, jobTitle) {
+            try {
+                const res = await fetch(`/api/employers/${encodeURIComponent(employerEmail)}/jobs/${jobId}/applicants`);
+                const result = await res.json();
+                const apps = result.applicants || [];
+                
+                // Update UI
+                document.getElementById('applicantJobTitle').textContent = jobTitle;
+                document.getElementById('applicantsCount').textContent = `${apps.length} Applicant${apps.length !== 1 ? 's' : ''}`;
+
+                const tbody = document.getElementById('applicantList');
+                tbody.innerHTML = '';
+                
+                if (apps.length > 0) {
+                    apps.forEach(a => {
+                        const row = document.createElement('tr');
+                        row.innerHTML = `
+                            <td>${a.name || 'N/A'}</td>
+                            <td>${a.email || 'N/A'}</td>
+                            <td><a href="${a.profileLink || '#'}" target="_blank">View Profile</a></td>
+                            <td>${a.appliedOn ? new Date(a.appliedOn).toLocaleDateString() : 'N/A'}</td>
+                            <td>–</td>
+                            <td>
+                                <button class="btn btn-success btn-sm" onclick="contactApplicant('${a.email}')">
+                                    <i class="fas fa-envelope"></i> Contact
+                                </button>
+                            </td>`;
+                        tbody.appendChild(row);
+                    });
+                }
+
+                // Toggle empty state
+                document.getElementById('noApplicants').classList.toggle('hidden', apps.length > 0);
+                document.getElementById('applicantTable').classList.toggle('hidden', apps.length === 0);
+                
+                // Show section and scroll to it
+                document.getElementById('applicantsSection').classList.remove('hidden');
+                document.getElementById('applicantsSection').scrollIntoView({ behavior: 'smooth' });
+
+            } catch (err) {
+                console.error('Error loading applicants:', err);
+                showNotification('Error loading applicants. Please try again.', 'error');
+            }
+        }
+
+        // Contact applicant (placeholder function)
+        function contactApplicant(email) {
+            window.location.href = `mailto:${email}?subject=Regarding Your Job Application`;
+        }
+
+        // Count active jobs
+        function updateActiveJobsCount(jobs = []) {
+            const count = jobs.filter(j => j.status === 'active').length;
+            document.getElementById('activeJobsCount').textContent = `${count} Active Job${count !== 1 ? 's' : ''}`;
+        }
+
+        // Show notification
+        function showNotification(message, type) {
+            const notification = document.createElement('div');
+            notification.style.position = 'fixed';
+            notification.style.bottom = '20px';
+            notification.style.right = '20px';
+            notification.style.padding = '12px 20px';
+            notification.style.borderRadius = '8px';
+            notification.style.color = 'white';
+            notification.style.backgroundColor = type === 'success' ? 'var(--success)' : 'var(--error)';
+            notification.style.boxShadow = '0 4px 12px rgba(0,0,0,0.15)';
+            notification.style.zIndex = '1000';
+            notification.style.transition = 'all 0.3s ease';
+            notification.style.transform = 'translateY(20px)';
+            notification.style.opacity = '0';
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+        }
+        // Logout
+        function logout() {
+            sessionStorage.removeItem('employerEmail');
+            window.location.href = 'employer_login.html';
+        }
+    </script>
+</body>
+</html>

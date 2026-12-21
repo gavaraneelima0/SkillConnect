@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Developer Roadmap | SkillConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --deep-blue: #0f172a;
+            --card-dark: #1e293b;
+            --light-text: #f8fafc;
+            --muted-text: #94a3b8;
+            --android-primary: #61dafb;
+            --android-secondary: #4b9fe0 ;
+            --accent: #38bdf8;
+            --success: #10b981;
+            --error: #ef4444;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+
+        body {
+            background-color: var(--deep-blue);
+            color: var(--light-text);
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(61, 220, 132, 0.3);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--android-primary), var(--accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .back-link {
+            color: var(--muted-text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--android-primary);
+        }
+
+        /* Main Content */
+        .roadmap-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .roadmap-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .roadmap-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(to right, var(--android-primary), var(--android-secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .roadmap-subtitle {
+            color: var(--muted-text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Progress Meter */
+        .progress-section {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .progress-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .progress-percent {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--android-primary);
+        }
+
+        .speedmeter {
+            width: 100%;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .speedmeter-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--android-primary), var(--android-secondary));
+            border-radius: 10px;
+            width: 0%;
+            transition: width 0.5s ease-out;
+        }
+
+        .motivation {
+            text-align: center;
+            font-style: italic;
+            color: var(--muted-text);
+            margin-top: 1rem;
+            min-height: 24px;
+        }
+
+        /* Levels */
+        .levels-container {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .level {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .level-header {
+            background: linear-gradient(90deg, rgba(61, 220, 132, 0.1), transparent);
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .level-header:hover {
+            background: linear-gradient(90deg, rgba(61, 220, 132, 0.2), transparent);
+        }
+
+        .level-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(61, 220, 132, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--android-primary);
+            font-size: 1.25rem;
+        }
+
+        .level-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .level-content {
+            padding: 1.5rem;
+            display: none;
+        }
+
+        .level.active .level-content {
+            display: block;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s;
+        }
+
+        .skill-card:hover {
+            border-color: var(--android-primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(61, 220, 132, 0.1);
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .skill-score {
+            font-weight: 700;
+            color: var(--android-primary);
+        }
+
+        .skill-progress {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .skill-progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--android-primary), var(--android-secondary));
+            width: 0%;
+        }
+
+        .take-test {
+            background: rgba(61, 220, 132, 0.1);
+            color: var(--android-primary);
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: block;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .take-test:hover {
+            background: rgba(61, 220, 132, 0.2);
+        }
+
+        /* Courses Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 600px;
+            padding: 2rem;
+            border: 1px solid var(--android-primary);
+            position: relative;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            color: var(--muted-text);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--android-primary);
+        }
+
+        .course-list {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .course-item {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            border-left: 3px solid var(--android-primary);
+        }
+
+        .course-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .course-platform {
+            color: var(--muted-text);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .course-link {
+            display: inline-block;
+            margin-top: 0.5rem;
+            color: var(--android-primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: opacity 0.2s;
+        }
+
+        .course-link:hover {
+            opacity: 0.8;
+        }
+
+        /* Test Modal */
+        .test-modal {
+            display: none;
+            /* Same as courses modal */
+        }
+
+        .test-content {
+            background: var(--card-dark);
+            border-radius: 1rem;
+            width: 90%;
+            max-width: 600px;
+            padding: 2rem;
+            border: 1px solid var(--android-primary);
+        }
+
+        .test-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--android-primary);
+        }
+
+        .test-question {
+            margin-bottom: 1.5rem;
+        }
+
+        .test-options {
+            display: grid;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .test-option {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            padding: 0.75rem 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .test-option:hover {
+            background: rgba(61, 220, 132, 0.1);
+            border-color: var(--android-primary);
+        }
+
+        .test-option.selected {
+            background: rgba(61, 220, 132, 0.2);
+            border-color: var(--android-primary);
+        }
+
+        .test-navigation {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .test-btn {
+            background: var(--android-primary);
+            color: var(--deep-blue);
+            border: none;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .test-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .roadmap-container {
+                padding: 1.5rem;
+            }
+            
+            .roadmap-title {
+                font-size: 2rem;
+            }
+            
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar {
+                padding: 1rem;
+            }
+            
+            .roadmap-header {
+                margin-bottom: 2rem;
+            }
+            
+            .progress-section {
+                padding: 1.5rem;
+            }
+            
+            .level-header {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fab fa-android"></i>
+            <span>SkillConnect</span>
+        </div>
+        <a href="learner_dashboard.html" class="back-link">
+            <i class="fas fa-arrow-left"></i>
+            <span>Back to Dashboard</span>
+        </a>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="roadmap-container">
+        <div class="roadmap-header">
+            <h1 class="roadmap-title">Android Developer Roadmap</h1>
+            <p class="roadmap-subtitle">Master the skills needed to become a professional Android developer through this structured learning path</p>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <div class="progress-header">
+                <h2 class="progress-title">Your Android Mastery</h2>
+                <div class="progress-percent" id="overallProgress">0%</div>
+            </div>
+            <div class="speedmeter">
+                <div class="speedmeter-fill" id="speedmeterFill"></div>
+            </div>
+            <div class="motivation" id="motivationText">Take your first test to begin your journey!</div>
+        </div>
+
+        <!-- Levels -->
+        <div class="levels-container">
+            <!-- Beginner Level -->
+            <div class="level active" id="beginnerLevel">
+                <div class="level-header" onclick="toggleLevel('beginnerLevel')">
+                    <div class="level-icon">1</div>
+                    <h3 class="level-title">Foundations</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Kotlin -->
+                        <div class="skill-card" onclick="showCourses('kotlin')">
+                            <div class="skill-header">
+                                <div class="skill-name">Kotlin</div>
+                                <div class="skill-score" id="kotlinScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="kotlinProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('kotlin'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Android Basics -->
+                        <div class="skill-card" onclick="showCourses('android-basics')">
+                            <div class="skill-header">
+                                <div class="skill-name">Android Basics</div>
+                                <div class="skill-score" id="androidBasicsScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="androidBasicsProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('android-basics'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- UI/UX -->
+                        <div class="skill-card" onclick="showCourses('ui-ux')">
+                            <div class="skill-header">
+                                <div class="skill-name">UI/UX Principles</div>
+                                <div class="skill-score" id="uiUxScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="uiUxProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('ui-ux'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intermediate Level -->
+            <div class="level" id="intermediateLevel">
+                <div class="level-header" onclick="toggleLevel('intermediateLevel')">
+                    <div class="level-icon">2</div>
+                    <h3 class="level-title">Core Development</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Android Architecture -->
+                        <div class="skill-card" onclick="showCourses('android-architecture')">
+                            <div class="skill-header">
+                                <div class="skill-name">Android Architecture</div>
+                                <div class="skill-score" id="androidArchScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="androidArchProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('android-architecture'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Jetpack Components -->
+                        <div class="skill-card" onclick="showCourses('jetpack')">
+                            <div class="skill-header">
+                                <div class="skill-name">Jetpack Components</div>
+                                <div class="skill-score" id="jetpackScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="jetpackProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('jetpack'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Networking -->
+                        <div class="skill-card" onclick="showCourses('networking')">
+                            <div class="skill-header">
+                                <div class="skill-name">Networking</div>
+                                <div class="skill-score" id="networkingScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="networkingProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('networking'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Level -->
+            <div class="level" id="advancedLevel">
+                <div class="level-header" onclick="toggleLevel('advancedLevel')">
+                    <div class="level-icon">3</div>
+                    <h3 class="level-title">Advanced Topics</h3>
+                </div>
+                <div class="level-content">
+                    <div class="skills-grid">
+                        <!-- Performance Optimization -->
+                        <div class="skill-card" onclick="showCourses('performance')">
+                            <div class="skill-header">
+                                <div class="skill-name">Performance Optimization</div>
+                                <div class="skill-score" id="performanceScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="performanceProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('performance'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Testing -->
+                        <div class="skill-card" onclick="showCourses('testing')">
+                            <div class="skill-header">
+                                <div class="skill-name">Testing</div>
+                                <div class="skill-score" id="testingScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="testingProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('testing'); event.stopPropagation();">Take Test</button>
+                        </div>
+                        
+                        <!-- Security -->
+                        <div class="skill-card" onclick="showCourses('security')">
+                            <div class="skill-header">
+                                <div class="skill-name">Security</div>
+                                <div class="skill-score" id="securityScore">0%</div>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-progress-fill" id="securityProgress"></div>
+                            </div>
+                            <button class="take-test" onclick="startTest('security'); event.stopPropagation();">Take Test</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Courses Modal -->
+    <div class="modal" id="coursesModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('coursesModal')">&times;</button>
+            <h3 class="modal-title" id="coursesModalTitle">Recommended Courses</h3>
+            <div class="course-list" id="courseList">
+                <!-- Courses will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Test Modal -->
+    <div class="modal" id="testModal">
+        <div class="test-content">
+            <button class="modal-close" onclick="closeModal('testModal')">&times;</button>
+            <h3 class="test-title" id="testTitle">Kotlin Test</h3>
+            <div id="testContainer">
+                <!-- Test content will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+         document.addEventListener('DOMContentLoaded', () => {
+  const email = sessionStorage.getItem("learnerEmail");
+
+  if (!email) {
+    alert('Please log in first.');
+    window.location.href = 'learner_login.html';
+    return;
+  }
+});
+        // Data for courses and tests
+        const coursesData = {
+            'kotlin': [
+                { title: 'Kotlin for Android Developers', platform: 'Udacity', link: 'https://udacity.com/kotlin-android' },
+                { title: 'Kotlin Bootcamp for Programmers', platform: 'Google Developers', link: 'https://developer.android.com/kotlin/bootcamp' },
+                { title: 'Kotlin for Beginners', platform: 'Udemy', link: 'https://udemy.com/kotlin-beginners' }
+            ],
+            'android-basics': [
+                { title: 'Android Basics in Kotlin', platform: 'Google Developers', link: 'https://developer.android.com/courses/android-basics-kotlin' },
+                { title: 'Android Development for Beginners', platform: 'Udacity', link: 'https://udacity.com/android-beginners' },
+                { title: 'The Complete Android 12 & Kotlin Course', platform: 'Udemy', link: 'https://udemy.com/android12-kotlin' }
+            ],
+            'ui-ux': [
+                { title: 'Material Design for Android', platform: 'Google Developers', link: 'https://material.io/develop/android' },
+                { title: 'Android UI/UX Design', platform: 'Pluralsight', link: 'https://pluralsight.com/android-ui-ux' },
+                { title: 'Mobile App Design in Figma', platform: 'Udemy', link: 'https://udemy.com/mobile-app-design-figma' }
+            ],
+            'android-architecture': [
+                { title: 'Android App Architecture', platform: 'Google Developers', link: 'https://developer.android.com/jetpack/guide' },
+                { title: 'Advanced Android App Architecture', platform: 'Udacity', link: 'https://udacity.com/android-architecture' },
+                { title: 'Clean Architecture for Android', platform: 'Udemy', link: 'https://udemy.com/clean-architecture-android' }
+            ],
+            'jetpack': [
+                { title: 'Android Jetpack Masterclass', platform: 'Udemy', link: 'https://udemy.com/android-jetpack' },
+                { title: 'Using Jetpack Components', platform: 'Google Developers', link: 'https://developer.android.com/jetpack' },
+                { title: 'Jetpack Compose', platform: 'Android Developers', link: 'https://developer.android.com/jetpack/compose' }
+            ],
+            'networking': [
+                { title: 'Android Networking with Retrofit', platform: 'Udacity', link: 'https://udacity.com/android-networking' },
+                { title: 'REST API Consumption in Android', platform: 'Udemy', link: 'https://udemy.com/android-rest-api' },
+                { title: 'GraphQL for Android', platform: 'Pluralsight', link: 'https://pluralsight.com/graphql-android' }
+            ],
+            'performance': [
+                { title: 'Android Performance Optimization', platform: 'Google Developers', link: 'https://developer.android.com/topic/performance' },
+                { title: 'Advanced Android Performance', platform: 'Udacity', link: 'https://udacity.com/android-performance' },
+                { title: 'Memory Management in Android', platform: 'Pluralsight', link: 'https://pluralsight.com/android-memory' }
+            ],
+            'testing': [
+                { title: 'Android Testing with JUnit and Espresso', platform: 'Google Developers', link: 'https://developer.android.com/training/testing' },
+                { title: 'Advanced Android Testing', platform: 'Udacity', link: 'https://udacity.com/android-testing' },
+                { title: 'TDD for Android', platform: 'Udemy', link: 'https://udemy.com/tdd-android' }
+            ],
+            'security': [
+                { title: 'Android Security Best Practices', platform: 'Google Developers', link: 'https://developer.android.com/topic/security' },
+                { title: 'Securing Android Apps', platform: 'Pluralsight', link: 'https://pluralsight.com/android-security' },
+                { title: 'Encryption in Android', platform: 'Udemy', link: 'https://udemy.com/android-encryption' }
+            ]
+        };
+
+
+        // Local storage functions
+        function getScores() {
+            const scores = localStorage.getItem('androidScores');
+            return scores ? JSON.parse(scores) : {};
+        }
+
+        function saveScores(scores) {
+            localStorage.setItem('androidScores', JSON.stringify(scores));
+        }
+
+        // Update progress displays
+        function updateProgress() {
+            const scores = getScores();
+            let totalScore = 0;
+            let skillCount = 0;
+            
+            // Update each skill's progress
+            for (const skill in scores) {
+                const score = scores[skill];
+                document.getElementById(`${skill}Score`).textContent = `${score}%`;
+                document.getElementById(`${skill}Progress`).style.width = `${score}%`;
+                totalScore += score;
+                skillCount++;
+            }
+            
+            // Calculate and update overall progress
+            const overallScore = skillCount > 0 ? Math.round(totalScore / skillCount) : 0;
+            document.getElementById('overallProgress').textContent = `${overallScore}%`;
+            document.getElementById('speedmeterFill').style.width = `${overallScore}%`;
+            
+            // Update motivation text
+            updateMotivation(overallScore);
+        }
+
+        // Update motivation text based on score
+        function updateMotivation(score) {
+            const motivationText = document.getElementById('motivationText');
+            let text = '';
+            
+            if (score === 0) {
+                text = "Take your first test to begin your journey!";
+            } else if (score < 30) {
+                text = "You're building strong foundations! Keep learning and practicing.";
+            } else if (score < 60) {
+                text = "Great progress! You're developing valuable Android skills.";
+            } else if (score < 80) {
+                text = "Impressive work! You're becoming proficient in Android development.";
+            } else {
+                text = "Amazing! You're developing expert-level skills. Keep it up!";
+            }
+            
+            motivationText.textContent = text;
+        }
+
+        // Toggle level visibility
+        function toggleLevel(levelId) {
+            const level = document.getElementById(levelId);
+            level.classList.toggle('active');
+        }
+
+        // Show courses modal
+        function showCourses(skill) {
+            const modal = document.getElementById('coursesModal');
+            const title = document.getElementById('coursesModalTitle');
+            const courseList = document.getElementById('courseList');
+            
+            // Set title
+            const skillName = document.querySelector(`.skill-card[onclick="showCourses('${skill}')"] .skill-name`).textContent;
+            title.textContent = `Top Courses for ${skillName}`;
+            
+            // Clear previous courses
+            courseList.innerHTML = '';
+            
+            // Add courses to modal
+            coursesData[skill].forEach(course => {
+                const courseItem = document.createElement('div');
+                courseItem.className = 'course-item';
+                courseItem.innerHTML = `
+                    <h4 class="course-title">${course.title}</h4>
+                    <div class="course-platform">
+                        <i class="fas fa-laptop"></i>
+                        <span>${course.platform}</span>
+                    </div>
+                    <a href="${course.link}" target="_blank" class="course-link">
+                        View Course <i class="fas fa-external-link-alt"></i>
+                    </a>
+                `;
+                courseList.appendChild(courseItem);
+            });
+            
+            // Show modal
+            modal.style.display = 'flex';
+        }
+
+        // Start test
+        async function startTest(skill) {
+    const modal = document.getElementById('testModal');
+    const testTitle = document.getElementById('testTitle');
+    const testContainer = document.getElementById('testContainer');
+    const domain = "Full Stack Development";
+    const email = sessionStorage.getItem("learnerEmail");
+    testTitle.textContent = `${skill} Test`;
+    testContainer.innerHTML = "Loading questions...";
+
+    const res = await fetch(`/api/questions?domain=${domain}&skill=${skill}&email=${email}`);
+    const questions = await res.json();
+
+    if (!Array.isArray(questions) || questions.length === 0) {
+        testContainer.innerHTML = "No questions available for this skill.";
+        return;
+    }
+
+    let currentQuestion = 0;
+    const selectedAnswers = new Array(questions.length).fill(null);
+
+    function displayQuestion(index) {
+        const question = questions[index];
+        testContainer.innerHTML = '';
+
+        const questionEl = document.createElement('div');
+        questionEl.className = 'test-question';
+        questionEl.textContent = question.question;
+        testContainer.appendChild(questionEl);
+
+        const optionsEl = document.createElement('div');
+        optionsEl.className = 'test-options';
+
+        if (question.type === 'fill-blank') {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.className = 'test-option';
+            input.placeholder = 'Type your answer here...';
+            input.value = selectedAnswers[index] || '';
+            input.addEventListener('input', () => selectedAnswers[index] = input.value.trim());
+            optionsEl.appendChild(input);
+        } else {
+            question.options.forEach((option, i) => {
+                const optionEl = document.createElement('div');
+                optionEl.className = 'test-option';
+                optionEl.textContent = option;
+                if (selectedAnswers[index] === i) optionEl.classList.add('selected');
+                optionEl.addEventListener('click', () => {
+                    selectedAnswers[index] = i;
+                    optionsEl.querySelectorAll('.test-option').forEach(el => el.classList.remove('selected'));
+                    optionEl.classList.add('selected');
+                });
+                optionsEl.appendChild(optionEl);
+            });
+        }
+
+        testContainer.appendChild(optionsEl);
+
+        const navEl = document.createElement('div');
+        navEl.className = 'test-navigation';
+
+        const prevBtn = document.createElement('button');
+        prevBtn.className = 'test-btn';
+        prevBtn.textContent = 'Previous';
+        prevBtn.disabled = index === 0;
+        prevBtn.addEventListener('click', () => displayQuestion(index - 1));
+
+        const nextBtn = document.createElement('button');
+        nextBtn.className = 'test-btn';
+        nextBtn.textContent = index === questions.length - 1 ? 'Submit' : 'Next';
+        nextBtn.addEventListener('click', async () => {
+            if (question.type !== 'fill-blank' && selectedAnswers[index] === null) {
+                alert('Please select an answer');
+                return;
+            }
+
+            if (index === questions.length - 1) {
+    let score = 0;
+    questions.forEach((q, i) => {
+        const correct = q.answer;
+        const userAnswer = selectedAnswers[i];
+
+        if (q.type === 'fill-blank') {
+            if (
+                typeof correct === 'string' &&
+                typeof userAnswer === 'string' &&
+                correct.toLowerCase().trim() === userAnswer.toLowerCase().trim()
+            ) {
+                score++;
+            }
+        } else if (Array.isArray(correct)) {
+            // For multi-select or checkbox-type answers
+            if (correct.includes(q.options[userAnswer])) {
+                score++;
+            }
+        } else {
+            // For single-choice MCQs
+            if (q.options[userAnswer] === correct) {
+                score++;
+            }
+        }
+    });
+
+
+
+                const percentage = Math.round((score / questions.length) * 100);
+                alert(`You scored ${percentage}% on the ${skill} test!`);
+                const scores = getScores();
+                scores[skill.toLowerCase()] = percentage;
+                saveScores(scores);
+                updateProgress();
+                closeModal('testModal');
+
+                await fetch('/api/test-submission', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        email,
+                        domain,
+                        skill,
+                        score,
+                        total: questions.length,
+                        answers: selectedAnswers,
+                        timestamp: new Date().toISOString()
+                    })
+                });
+
+                await fetch(`/api/learner/${email}/update-skill`, {
+  method: 'PUT',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ skill, domain, percentage, verified: percentage >=0 })
+});
+
+            } else {
+                displayQuestion(index + 1);
+            }
+        });
+
+        navEl.appendChild(prevBtn);
+        navEl.appendChild(nextBtn);
+        testContainer.appendChild(navEl);
+    }
+
+    displayQuestion(currentQuestion);
+    modal.style.display = 'flex';
+}
+
+
+
+        // Close modal
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            updateProgress();
+            
+            // Close modals when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target.classList.contains('modal')) {
+                    e.target.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
